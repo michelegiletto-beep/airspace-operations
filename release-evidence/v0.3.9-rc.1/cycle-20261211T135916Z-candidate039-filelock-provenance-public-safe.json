@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-11T14:09:16.692919+00:00",
+  "success": true,
+  "package": "filelock",
+  "version": "4.3.0",
+  "upstream_commit": "54e61ea35b50a067274d6a04300dad86b341cc5a",
+  "github_tag_matches_commit": true,
+  "official_pypi_metadata": "https://pypi.org/pypi/filelock/4.3.0/json",
+  "official_github_release": "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
+  "official_pypi_provenance": "https://pypi.org/integrity/filelock/4.3.0/filelock-4.3.0-py3-none-any.whl/provenance",
+  "official_upstream_license": "https://raw.githubusercontent.com/tox-dev/filelock/54e61ea35b50a067274d6a04300dad86b341cc5a/LICENSE",
+  "pypi_yanked": false,
+  "license_expression": "MIT",
+  "requires_python": ">=3.11",
+  "published_artifact_hashes_exact_in_lock": true,
+  "wheel_bytes": 244553,
+  "wheel_sha256": "f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979",
+  "wheel_license_exact_upstream": true,
+  "license_sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48",
+  "prior_filelock_findings": 30,
+  "pypi_current_version_vulnerabilities": 0,
+  "advisory_primary_examples": [
+    "https://github.com/tox-dev/filelock/security/advisories/GHSA-jcf5-mpj4-xfg8",
+    "https://github.com/tox-dev/filelock/security/advisories/GHSA-386w-3w6q-9c53"
+  ],
+  "provenance_scope": "Official PyPI provenance record identifies the GitHub publisher and reviewed source commit. Artifact hashes and licence bytes were independently compared; no separate cryptographic revalidation of the PyPI attestation signature is claimed.",
+  "packages_changed_by_verifier": false,
+  "model_calls": 0
+}

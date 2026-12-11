@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-11T14:16:36.523250+00:00",
+  "package": "ws",
+  "version": "8.23.2",
+  "official_registry": "https://registry.npmjs.org/ws",
+  "official_release_notes": "https://github.com/websockets/ws/releases/tag/8.23.2",
+  "tarball_url": "https://registry.npmjs.org/ws/-/ws-8.23.2.tgz",
+  "tarball_bytes": 36600,
+  "sha512_integrity_matches": true,
+  "license": "MIT",
+  "license_exact_upstream": true,
+  "latest_release_fixes": [
+    "GHSA-rx28-c24h-x234",
+    "GHSA-w7p6-25gg-jppr"
+  ],
+  "original_advisory_minimum_patch": "8.23.0",
+  "model_calls": 0
+}

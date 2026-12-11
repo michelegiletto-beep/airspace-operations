@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-11T14:15:40.272256+00:00",
+  "success": true,
+  "mode": "worker",
+  "version": "0.3.9-rc.1",
+  "scope": "Development preview from current reviewed working source; no public039archive or browser verification claimed",
+  "source_files_verified": 48,
+  "source_manifest_sha256": "5c0b12f8ba0a934c9b821f3a03cfb6aa16996588707e0d403efc6027fe7f92c7",
+  "api": [
+    {
+      "path": "/api/v1/health",
+      "status": 200,
+      "authenticated": false,
+      "health": {
+        "version": "0.3.9-rc.1",
+        "status": "ok",
+        "deployment_profile": "sqlite-portable",
+        "operational_acceptance": false
+      }
+    },
+    {
+      "path": "/api/v1/me",
+      "status": 401,
+      "authenticated": false
+    },
+    {
+      "path": "/api/v1/companion/tasks",
+      "status": 401,
+      "authenticated": false
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "authenticated": false,
+      "exact_built_index": true
+    }
+  ],
+  "worker": {
+    "healthy": true,
+    "scope": "Process liveness only; queue progress is not verified",
+    "age_seconds": 0.253639
+  },
+  "persistent_state": {
+    "records": 20,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 6
+    },
+    "audit_count": 50,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+  },
+  "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+  "primary_and_preview_tables_equal": true,
+  "primary_unchanged": true,
+  "primary_pointer_unchanged": true,
+  "original_audit_key_preserved": true,
+  "actor_and_approval_policy_preserved": true,
+  "fresh_process_identities_verified": true,
+  "model_calls": 0,
+  "authentication_performed": false,
+  "training_runs": 0,
+  "primary_promoted": false,
+  "operational_acceptance": false,
+  "process_family_counts": {
+    "api": 2,
+    "worker": 2
+  }
+}

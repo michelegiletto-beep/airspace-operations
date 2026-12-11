@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-11T20:05:29.648161+00:00",
+  "files_checked": 1222,
+  "matched_files": [],
+  "scope": "Existing bounded credential-pattern scan; not comprehensive secret or security assurance",
+  "release_archive_created": false,
+  "approval_requirements_changed": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false
+}

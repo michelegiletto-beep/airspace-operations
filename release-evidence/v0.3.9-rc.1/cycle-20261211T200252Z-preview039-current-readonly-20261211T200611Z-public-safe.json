@@ -1,0 +1,162 @@
+{
+  "at": "2026-12-11T20:06:12.925438+00:00",
+  "success": true,
+  "scope": "Fresh read-only recovery of one prior actual039evaluation and current data/process/API/source inspection; no new login, model call, confirmation, restart or pointer change",
+  "saved_evaluation": {
+    "original_harness_success": false,
+    "original_harness_error": "AssertionError: ",
+    "diagnosis": "The original executing harness incorrectly expected two tasks in the new conversation detail. That endpoint scopes tasks to this conversation; zero is correct before Save. The script file was corrected after the process loaded it. This read-only reconstruction preserves the original failed receipt.",
+    "original_wrong_assertion": "len(detail[\"tasks\"]) == 2",
+    "actual_conversation_task_count": 0,
+    "correct_conversation_task_assertion": true,
+    "request": "Prepare a reminder to review the installed runtime dependency report before the next software release.",
+    "model_request_posts": 1,
+    "confirm_posts": 0,
+    "reply_kind": "local_llm",
+    "model_status": {
+      "state": "Ready",
+      "mode": "local_causal",
+      "version": "Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "message": "A local reply passed the advisory output and reference checks.",
+      "hosted_provider": false,
+      "generative_model_used": true
+    },
+    "actual_model_attempts": 1,
+    "durable_reservations": 1,
+    "typed_task_preview_count": 1,
+    "task_preview_awaiting_confirmation": true,
+    "preview_description_matches_exact_request": true,
+    "current_actor_scope_bound": true,
+    "request_max_model_calls": 1,
+    "conversation_version": 5,
+    "action_version": 1,
+    "rule_version": "companion/1.3",
+    "job_terminal": true,
+    "saved_reply_and_action_match_current_database": true,
+    "model_attempts": [
+      {
+        "mode": "local_causal",
+        "version": "Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "generative_model_used": true,
+        "hosted_provider": false,
+        "input_tokens": 579,
+        "output_tokens": 45,
+        "seconds": 21.849231800064445,
+        "model_load_seconds": 68.78885840019211,
+        "prompt_checksum": "98c3426ca118405715b3987786f4d8c2584e60a2212995acc21a96ea19bb5a30",
+        "response_checksum": "9cb9e8eb4d1e5e3505731f1f0e2d6f8daf35bee94cc73c224b4decfd4f87ede6",
+        "remote_code": false,
+        "thinking_output_requested": false
+      }
+    ]
+  },
+  "prior_launch_source_changes": [],
+  "current_source_manifest_sha256": "5c0b12f8ba0a934c9b821f3a03cfb6aa16996588707e0d403efc6027fe7f92c7",
+  "current_disk_companion_policy_version": "companion/1.3",
+  "primary": {
+    "records": 20,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 6
+    },
+    "audit_count": 50,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+  },
+  "preview": {
+    "records": 24,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 7
+    },
+    "audit_count": 56,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "8badb9ea60c3823c31d5fc04153d530ec71aec594f73e53649702a11ce6df4cc"
+  },
+  "preview_all_tables_sha256": "9983d71008dbbf313af3ceea0142cf8302d764c9261907e7d14c1b62571c35f3",
+  "original_primary_tables_exact": true,
+  "original_primary_records_jobs_audit_preserved_in_preview": true,
+  "primary_pointer_unchanged": true,
+  "original_audit_key_preserved": true,
+  "both_databases_unchanged_during_check": true,
+  "actor_and_approval_shell_policy_matches_snapshot": true,
+  "worker": {
+    "healthy": true,
+    "scope": "Process liveness only; queue progress is not verified",
+    "age_seconds": 1.380529
+  },
+  "heartbeat_pid_matches_owned_worker": true,
+  "api": [
+    {
+      "route": "/api/v1/health",
+      "expected_status": 200,
+      "authenticated": false,
+      "status": 200,
+      "expected_status_observed": true,
+      "health": {
+        "version": "0.3.9-rc.1",
+        "status": "ok",
+        "deployment_profile": "sqlite-portable",
+        "operational_acceptance": false
+      }
+    },
+    {
+      "route": "/api/v1/me",
+      "expected_status": 401,
+      "authenticated": false,
+      "status": 401,
+      "expected_status_observed": true
+    },
+    {
+      "route": "/api/v1/companion/tasks",
+      "expected_status": 401,
+      "authenticated": false,
+      "status": 401,
+      "expected_status_observed": true
+    },
+    {
+      "route": "/",
+      "expected_status": 200,
+      "authenticated": false,
+      "status": 200,
+      "expected_status_observed": true,
+      "matches_current_dist_index": true
+    }
+  ],
+  "current_owned_services_available": true,
+  "new_preview_record_kinds": {
+    "companion_conversation": 1,
+    "companion_message": 2,
+    "companion_action": 1
+  },
+  "new_model_calls": 0,
+  "new_authentications": 0,
+  "action_confirmations": 0,
+  "new_operational_records": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "operational_acceptance": false,
+  "process_checks": {
+    "api": {
+      "exact_prior_python_identities_match": true,
+      "expected_count": 2,
+      "current_count": 2
+    },
+    "worker": {
+      "exact_prior_python_identities_match": true,
+      "expected_count": 2,
+      "current_count": 2
+    }
+  },
+  "current_source_file_count": 48
+}

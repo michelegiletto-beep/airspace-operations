@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-11T14:10:02.537166+00:00",
+  "reviewer": "review_publication_1211",
+  "success": true,
+  "scope": "Independent review of the new reminder intent branch and isolated companion software boundaries, plus fresh anonymous existing-publication continuity. This does not establish a new release, real-model task success, installed-preview acceptance or operational acceptance.",
+  "public_continuity_receipt": "public-destinations-independent-readonly.json",
+  "comparison_public_main": "9bec8e3df5df48e34eb25b3abe5ce082560f952e",
+  "reviewed_file": "work/candidate-0.3.9/backend/airspace/assistant.py",
+  "reviewed_source_sha256": "e2659171885057514356ac7ce84b4e19612e4795e4a82b727921146be620eb52",
+  "reviewed_new_tests_sha256": "f7f2095ee420649dd2c58973bfdaf12af85f013d5c0f83ac33fabdf3e3a603bc",
+  "only_changed_assistant_ast_node": "_intent",
+  "downstream_tenant_current_actor_context_version_admission_confirmation_storage_unchanged": true,
+  "requirements": {
+    "rows": 198,
+    "all_rows_match_public_main": true,
+    "all_workspace_rows_match_candidate": false,
+    "workspace_differing_columns": [
+      "tests_evidence"
+    ],
+    "all_workspace_texts_and_statuses_match_candidate": true,
+    "all_texts_and_statuses_preserved": true,
+    "specification_bytes_unchanged": true
+  },
+  "independent_probes": {
+    "passed": 33,
+    "total": 33,
+    "receipt": "reminder-independent-probes-20261211T140749Z.json"
+  },
+  "independent_isolated_suite": {
+    "passed": 137,
+    "failures": 0,
+    "reported_seconds": 32.39,
+    "source_unchanged_during_tests": true,
+    "receipt": "independent-companion-20261211T140850Z.json",
+    "junit": "independent-companion-20261211T140850Z.xml"
+  },
+  "addressed_findings": [
+    "Initial lexical veto suppressed valid reminder content containing never save a task; clause-scoped veto preserves the personal reminder body.",
+    "Trailing do-not-save instructions with any/actually and not-a-task now abstain.",
+    "Trailing veto across period/newline boundaries now abstains."
+  ],
+  "preserved_earlier_attempts": [
+    "reminder-independent-probes-20261211T140514Z.json (27 of31)",
+    "independent-companion-20261211T140715Z.json (135 passed, source changed during that test interval; superseded by137 tests on unchanged final source)"
+  ],
+  "remaining_blocking_findings_in_reviewed_scope": [],
+  "actual_model_calls": 0,
+  "training_runs": 0,
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "operational_records_created": 0,
+  "operational_acceptance": false
+}

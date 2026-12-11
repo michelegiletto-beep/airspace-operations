@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-11T20:16:12.348471+00:00",
+  "success": true,
+  "scope": "One actual root-driven browser request under policy1.4, independently verified through read-only database and audit inspection. Browser visuals are recorded separately by root.",
+  "version": "0.3.9-rc.1",
+  "companion_version": "companion/1.4",
+  "request": "Prepare a reminder to review the installed runtime dependency report before the next software release.",
+  "reply_kind": "local_llm",
+  "model_status": {
+    "state": "Ready",
+    "mode": "local_causal",
+    "version": "Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "message": "A local reply passed the advisory output and reference checks.",
+    "hosted_provider": false,
+    "generative_model_used": true
+  },
+  "actual_current_model_attempts": 1,
+  "durable_current_reservations": 1,
+  "request_max_model_calls": 2,
+  "typed_personal_task_preview_count": 1,
+  "preview_requires_confirmation": true,
+  "task_created": false,
+  "action_confirmations": 0,
+  "actor_tenant_role_scope_verified": true,
+  "conversation_version": 5,
+  "action_version": 1,
+  "new_job_state": "Completed",
+  "preview": {
+    "records": 28,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 8
+    },
+    "audit_count": 62,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "5876c820d6bbbc448fca5095f77f841fe41e1629280fe78e2d8d26918d41c6ff"
+  },
+  "preview_all_tables_sha256": "34bb2a3993164905aa318badd22235c1eeb0e6549a284781a93a86e5379d84ab",
+  "primary": {
+    "records": 20,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 6
+    },
+    "audit_count": 50,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+  },
+  "original_primary_records_unchanged_in_preview": true,
+  "all_pre_ui_records_unchanged": true,
+  "changed_existing_conversation_count": 0,
+  "historical_jobs_and_audit_entries_unchanged": true,
+  "primary_unchanged": true,
+  "primary_pointer_unchanged": true,
+  "original_audit_key_preserved": true,
+  "new_audit_actions": {
+    "identity.login": 1,
+    "companion.created": 1,
+    "companion.message.queued": 1,
+    "companion.generation.reserved": 1,
+    "companion.reply.completed": 1,
+    "job.finished": 1
+  },
+  "new_record_kinds": {
+    "companion_conversation": 1,
+    "companion_message": 2,
+    "companion_action": 1
+  },
+  "source_manifest_sha256": "61daad5f6e3f94e1b9f5d5830524482361852f3e2dc7b11ad62260d6df0ffe9b",
+  "source_assistant_sha256": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e",
+  "new_model_calls_by_capture_helper": 0,
+  "new_authentications_by_capture_helper": 0,
+  "external_actions": 0,
+  "training_runs": 0,
+  "operational_acceptance": false,
+  "actual_model_attempts": [
+    {
+      "mode": "local_causal",
+      "version": "Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "generative_model_used": true,
+      "hosted_provider": false,
+      "input_tokens": 579,
+      "output_tokens": 45,
+      "seconds": 28.87338350014761,
+      "model_load_seconds": 89.33608440030366,
+      "prompt_checksum": "98c3426ca118405715b3987786f4d8c2584e60a2212995acc21a96ea19bb5a30",
+      "response_checksum": "9cb9e8eb4d1e5e3505731f1f0e2d6f8daf35bee94cc73c224b4decfd4f87ede6",
+      "remote_code": false,
+      "thinking_output_requested": false
+    }
+  ]
+}

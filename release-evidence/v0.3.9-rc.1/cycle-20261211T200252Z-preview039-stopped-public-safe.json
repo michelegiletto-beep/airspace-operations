@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-11T20:07:52.834846+00:00",
+  "success": true,
+  "scope": "039preview stopped through freshly identity-bound kernel handles; restart awaits final source-stable signal",
+  "reviewed_application_identities": 4,
+  "remaining_owned_application_identities": 0,
+  "preview8797_listener_released": true,
+  "other_cli_services_unchanged": true,
+  "preview_all_tables_sha256": "9983d71008dbbf313af3ceea0142cf8302d764c9261907e7d14c1b62571c35f3",
+  "preview": {
+    "records": 24,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 7
+    },
+    "audit_count": 56,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "8badb9ea60c3823c31d5fc04153d530ec71aec594f73e53649702a11ce6df4cc"
+  },
+  "primary": {
+    "records": 20,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 6
+    },
+    "audit_count": 50,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+  },
+  "primary_unchanged": true,
+  "primary_pointer_unchanged": true,
+  "original_audit_key_preserved": true,
+  "preview_data_unchanged": true,
+  "stale_pid_numeric_termination_used": false,
+  "native_held_process_handles_used": true,
+  "new_model_calls": 0,
+  "new_authentications": 0,
+  "action_confirmations": 0,
+  "primary_promoted": false,
+  "operational_acceptance": false
+}

@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-11T20:22:37.559839+00:00",
+  "version": "0.3.9-rc.1",
+  "policy": "companion/1.4",
+  "browser": "Existing installed official Chrome, opened through ordinary Computer Use startup",
+  "journey": "Ordinary sign-in, Administration, new conversation, exact engineering reminder, one Send, local reply, unconfirmed typed personal-task preview, reload preserves preview",
+  "actual_model_calls": 1,
+  "new_task_saved": false,
+  "external_actions": 0,
+  "responsive_css_viewport": {
+    "width": 430,
+    "height": 1000
+  },
+  "horizontal_overflow": false,
+  "keyboard_tab_reaches_conversation_tab": true,
+  "temporary_viewport_reset": true,
+  "normal_motion_observed": true,
+  "pause_observed": true,
+  "resume_observed": true,
+  "initial_normal_motion_preference_restored": true,
+  "system_reduced_motion": false,
+  "reduced_motion_emulation_performed": false,
+  "forced_renderer_outage_performed": false,
+  "normal_changed_pixels": 1534,
+  "paused_changed_pixels": 0,
+  "pixel_measurement": {
+    "region": [
+      38,
+      150,
+      95,
+      207
+    ],
+    "pixels": 3249,
+    "threshold_max_channel_difference": 8,
+    "scope": "Read-only comparison of actual native JPEG captures, not a frame-rate benchmark"
+  },
+  "preserved_initial_observation": "After a clipped capture timed out, last-draw motion remained off while controls showed enabled. Reload plus a new native-capture pause/resume sequence passed; no cause or product defect was established and no speculative renderer code changed.",
+  "screenshot": "publication/media/0.3.9-rc.1/reminder-preview-mobile.jpg",
+  "screenshot_sha256": "6f95653a1227774fd4210e7234abdabcd0800172bff4b76ebbae8c0eb0732c4c",
+  "screenshot_status": "Actual isolated engineering request, not an aircraft operation or authority approval",
+  "artwork_rights": "Existing reserved System Lab companion rights remain unchanged",
+  "stable_release_allowed": false,
+  "operational_acceptance": false
+}

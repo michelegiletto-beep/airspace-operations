@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-11T20:05:14.698575+00:00",
+  "exit_code": 0,
+  "seconds": 6.443092300090939,
+  "packages_changed": false,
+  "model_calls": 0,
+  "distributions_reported": 66,
+  "advisory_checked_distributions": 65,
+  "findings": 0,
+  "skipped": [
+    {
+      "name": "system-lab-airspace-operations",
+      "skip_reason": "Dependency not found on PyPI and could not be audited: system-lab-airspace-operations (0.3.9rc1)"
+    }
+  ],
+  "audit": "candidate039-new-installed-environment-after-private-application-install",
+  "scope": "Advisory lookup covers the reported public distributions. The unpublished local application is not covered by the advisory service; its source tests and checks are separate.",
+  "ignore_vulnerability_flags_used": false
+}

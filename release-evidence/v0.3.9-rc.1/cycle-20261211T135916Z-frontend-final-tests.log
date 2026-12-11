@@ -1,0 +1,14 @@
+[The local absolute checkout path is redacted. The unmodified private command output is retained.]
+
+> @system-lab/airspace-operations-ui@0.3.9-rc.1 test
+> vitest run
+
+
+ RUN  v4.1.12 <candidate-0.3.9>/frontend
+
+
+ Test Files  27 passed (27)
+      Tests  205 passed (205)
+   Start at  15:15:48
+   Duration  21.59s (transform 2.04s, setup 0ms, import 13.67s, tests 20.43s, environment 40.43s)
+

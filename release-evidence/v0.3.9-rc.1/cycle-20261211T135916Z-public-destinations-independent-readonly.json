@@ -1,0 +1,232 @@
+{
+  "at": "2026-12-11T14:01:47.947927+00:00",
+  "success": true,
+  "scope": "Fresh anonymous GitHub release/tag/main and nine asset metadata, HF three heads/cards, Site105 authored page and eight release assets plus retained image. ZIP is checked from its preserved previously downloaded bytes, not downloaded again.",
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "weights_loaded": false,
+  "operational_acceptance": false,
+  "reviewer": "independent review_publication_1211",
+  "adapted_from": "runtime/checkpoints/cycle-20261130T181027Z/verify_public_destinations.py",
+  "historical_helper_sha256": "11a43e94214bdf34b77f80fd4b4c67af3769d48d8aa7808f2f7f7877e129edcd",
+  "github": {
+    "main": "9bec8e3df5df48e34eb25b3abe5ce082560f952e",
+    "main_application_version": "0.3.8-rc.1",
+    "tag_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
+    "release_id": 445053869,
+    "fresh_asset_metadata_count": 9,
+    "fresh_download_of_zip": false,
+    "assets": [
+      {
+        "name": "ci-verification.json",
+        "bytes": 25383,
+        "digest": "sha256:e4ebd91ebc9bd7152e7ac097ae6e5d5d5a42520ae770a6bb88013611d0ee61c8",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "LICENSE",
+        "bytes": 11358,
+        "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "release-gates.json",
+        "bytes": 1046,
+        "digest": "sha256:50f9f5f11263880e071d18ed647dbc75b29dcecbf06048f7edc04996e7f4f397",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "RELEASE_PROVENANCE.json",
+        "bytes": 159040,
+        "digest": "sha256:b369f09f065df39586408c12eb1664bfa5711f6a49e53ceefd201b97cbdb251d",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "SBOM.cdx.json",
+        "bytes": 80300,
+        "digest": "sha256:6aa1ff3470f87534076283428d7724b8b251d45df6db967bbb861cafa2baf113",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 112,
+        "digest": "sha256:ee7a2e0411201dc73c948d5aa8feb423b19560b475653415775619759826237f",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "standalone-archive-verification.json",
+        "bytes": 9644,
+        "digest": "sha256:de5df27cdae6a0036f183c262ebd3a64a323ffa1374f4392f0ac515f3217baca",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "System-Lab-Airspace-Operations-0.3.8-rc.1.zip",
+        "bytes": 17715262,
+        "digest": "sha256:c75ac401d6bafef7d858aa8b055c7f6c1d07cf75155b0df691c30e83b45ca857",
+        "metadata_unchanged": true
+      },
+      {
+        "name": "THIRD_PARTY_NOTICES.md",
+        "bytes": 13971,
+        "digest": "sha256:b6d25fa98ecd2ed3363c9a17b4ca5f41adb83f4a68be01795c20f198418dd32c",
+        "metadata_unchanged": true
+      }
+    ]
+  },
+  "huggingface": {
+    "checks": [
+      {
+        "kind": "model",
+        "repository": "Magic51/system-lab-airspace-shall-router",
+        "head": "71e2db138bd2713535ed89151090467b82535bc9",
+        "card_bytes": 27410,
+        "card_sha256": "1714edfbb37b5cf444a5f07db62edaae66629159eb0aeb0936ed3f9bbd0fe102",
+        "matches_staged_card": true,
+        "same_immutable_head_as_prior_full_tree_verification": true
+      },
+      {
+        "kind": "dataset",
+        "repository": "Magic51/system-lab-airspace-source-annotations",
+        "head": "2cd6f2720097592ab4aaea8fd3944a6607387b38",
+        "card_bytes": 22860,
+        "card_sha256": "75a85ff1fadfdb311392a06853be08035b07fa42084e26d765db512963b996f7",
+        "matches_staged_card": true,
+        "same_immutable_head_as_prior_full_tree_verification": true
+      },
+      {
+        "kind": "space",
+        "repository": "Magic51/system-lab-airspace-evaluation",
+        "head": "073e54c89ec3f5184dc31a412c61a641235f5858",
+        "card_bytes": 22608,
+        "card_sha256": "e64c248cf6f6bc960f538c3c6b45da4b4da46f5637e5c5135ee6167dee3cbf15",
+        "matches_staged_card": true,
+        "same_immutable_head_as_prior_full_tree_verification": true
+      }
+    ],
+    "no_head_or_card_drift": true,
+    "prior_complete_tree_and22file_receipt": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json"
+  },
+  "system_lab": {
+    "page_url": "https://giletto-systems-lab.michele-giletto.chatgpt.site/projects/airspace-operations",
+    "matches_previously_deployed_site_version": 105,
+    "prior_native_site_source": "afa269b12e67bbf8218f6343712dd0f12f117746",
+    "fresh_native_version_lookup_performed": false,
+    "strict_authored_page_sha256": "282cd3f3e2ed68fd36768df277bef2a22836a174bd26508ec24825f1dfffedc0",
+    "authored_page_matches_prior_bytes": true,
+    "release_assets_verified": 8,
+    "retained_historical_image_verified": 1,
+    "checks": [
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/ci-verification.json",
+        "bytes": 25383,
+        "sha256": "e4ebd91ebc9bd7152e7ac097ae6e5d5d5a42520ae770a6bb88013611d0ee61c8",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/release-gates.json",
+        "bytes": 1046,
+        "sha256": "50f9f5f11263880e071d18ed647dbc75b29dcecbf06048f7edc04996e7f4f397",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/RELEASE_PROVENANCE.json",
+        "bytes": 159040,
+        "sha256": "b369f09f065df39586408c12eb1664bfa5711f6a49e53ceefd201b97cbdb251d",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/SBOM.cdx.json",
+        "bytes": 80300,
+        "sha256": "6aa1ff3470f87534076283428d7724b8b251d45df6db967bbb861cafa2baf113",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/SHA256SUMS.txt",
+        "bytes": 112,
+        "sha256": "ee7a2e0411201dc73c948d5aa8feb423b19560b475653415775619759826237f",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/standalone-archive-verification.json",
+        "bytes": 9644,
+        "sha256": "de5df27cdae6a0036f183c262ebd3a64a323ffa1374f4392f0ac515f3217baca",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/releases/0.3.8-rc.1/THIRD_PARTY_NOTICES.md",
+        "bytes": 13971,
+        "sha256": "b6d25fa98ecd2ed3363c9a17b4ca5f41adb83f4a68be01795c20f198418dd32c",
+        "verified": true
+      },
+      {
+        "path": "/airspace-operations/media/0.3.7-rc.1/restored-tasks.jpg",
+        "bytes": 35868,
+        "sha256": "7ddd8b4a761aaa6c7a46da90ae51fe22f0a7be0a2fdb7c623d26ad90e4edb973",
+        "verified": true
+      }
+    ]
+  },
+  "frozen_model_metadata": {
+    "scope": "Declared licence and lineage in exact frozen published ZIP only; no legal certification, runtime load, new inference or evaluation",
+    "components": [
+      {
+        "component": "controller",
+        "path": "models/pretrained/controller/provenance.json",
+        "provenance_sha256": "8af92487fd1707f8d92d9e3aa5f1f504473c4308f2de2203c082abece933e52c",
+        "model_id": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "declared_licence": "Apache-2.0; upstream LICENSE applies",
+        "remote_code": false,
+        "foundation_weights_in_archive": false,
+        "upstream_license_file_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "upstream_license_file_matches_recorded_provenance": true
+      },
+      {
+        "component": "encoder",
+        "path": "models/pretrained/encoder/provenance.json",
+        "provenance_sha256": "854d817f1362e6860b2289f4201fb47714f34e810f456eca62eb1a9d26cdc2d0",
+        "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "declared_licence": "Apache-2.0",
+        "remote_code": false,
+        "foundation_weights_in_archive": false
+      },
+      {
+        "component": "reranker",
+        "path": "models/pretrained/reranker/provenance.json",
+        "provenance_sha256": "887e345952fc47d6f55b1e624d5c3d3cd200fb697b7de54ba13159f06d7ceaef",
+        "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+        "declared_licence": "Apache-2.0",
+        "remote_code": false,
+        "foundation_weights_in_archive": false
+      },
+      {
+        "component": "teacher-base",
+        "path": "models/pretrained/teacher-base/provenance.json",
+        "provenance_sha256": "e96d9e342024305687c75b7ddf4274c3cb4943e38fa12c84ea2664ee43fc4e2f",
+        "model_id": "google/flan-t5-base",
+        "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+        "declared_licence": "Apache-2.0",
+        "remote_code": false,
+        "foundation_weights_in_archive": false
+      }
+    ],
+    "student_run_id": "explicit-shall-20261027-4",
+    "student_status": "Training and held-out machine-agreement evaluation completed",
+    "student_promotion_status": "Experimental \u2014 Not promoted",
+    "student_trainable_parameters": 12386,
+    "actual_runtime_weights_or_license_changes_inspected": false
+  },
+  "drift_detected": false,
+  "publication_needed_for_unchanged_code": false,
+  "conclusion": "No destination drift detected within this explicit read-only scope. No duplicate upload or new software release is needed for unchanged code; primary installation/promotion acceptance remains separate."
+}

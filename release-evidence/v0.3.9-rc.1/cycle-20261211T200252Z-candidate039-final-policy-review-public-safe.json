@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-11T20:11:35.659964+00:00",
+  "success": true,
+  "reviewed_source_sha256": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e",
+  "changed_functions_vs_exact_frozen038": [
+    "_intent",
+    "run_companion_reply"
+  ],
+  "other_changed_constant": "COMPANION_VERSION companion/1.3 tocompanion/1.4",
+  "protected_functions_ast_unchanged": [
+    "_actor",
+    "_own",
+    "_new",
+    "_save",
+    "_context",
+    "_admit_candidate",
+    "_reserve_generation",
+    "CompanionRepository.message",
+    "CompanionRepository.get",
+    "CompanionRepository.decide",
+    "CompanionRepository.update_task",
+    "mark_companion_job_failure"
+  ],
+  "queued_policy_guard_after_existing_reply_idempotent_return": true,
+  "queued_policy_guard_before_progress_or_model_reservation": true,
+  "focused_tests_exit_code": 0,
+  "focused_tests_seconds": 8.403562400024384,
+  "focused_tests_stdout": ".........                                                                [100%]\n9 passed in 5.98s\n",
+  "scope": "Seven policy-version regressions plus two existing ownership and explicit-confirmation regressions, using isolated databases and stub reply services. Existing68 reminder tests and the full source suite were read or left to the separately running verifier.",
+  "findings": [],
+  "review_conclusion": "No actionable regression found in the reviewed change. Current-user/tenant/owner controls and typed confirmation are unchanged. Old or unversioned queued requests fail before new progress, reservations, drafts or replies. Existing replies are returned without rewriting historical messages or tasks; stale action confirmation remains rejected by the existing policy admission check.",
+  "source_changes": false,
+  "model_calls": 0,
+  "training_runs": 0,
+  "operator_runtime_changes": false,
+  "service_changes": false,
+  "public_changes": false,
+  "operational_acceptance": false
+}

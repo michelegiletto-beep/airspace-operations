@@ -1,3 +1,19 @@
+## Browser verification completed, 11 December 2026 evening
+
+The final policy 1.4 source passed 719 Windows tests with 21 skipped. An actual browser request used the local model once and produced an unconfirmed personal-task preview; all earlier records and tasks are preserved. Responsive layout and keyboard focus passed the recorded checks. Normal companion frames changed 1,534 pixels in the measured region, paused frames changed none, and resume returned both canvases to full motion. The initial capture interruption is retained without claiming a proven renderer defect. Read `release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json`. Source, container, exact archive and publication gates remain separate. Earlier entries retain their timestamps and scope.
+
+## 11 December 2026, 20:02 UTC: verify and publish the policy source checkpoint
+
+The companion policy bump and universal pre-effect guard passed 719 full-suite tests with 21 skips and one warning, plus 147 focused checks. Preserve the earlier policy 1.3 measurements as historical evidence. Browser access has been restored and the actual 0.3.9 sign-in page opened; final policy 1.4 interaction/model proof is pending.
+
+Reconcile the current owned preview restart against its real-record baseline, then finish the actual UI, actor/tenant/version/confirmation and persistence checks. Review the exact development source file list and publish only the reviewed source checkpoint with real CI receipts. Source upload does not establish a downloadable release. Keep final model, CI/container/PostgreSQL/restoration, clean-archive, installation, rollback and destination publication results separate until verified. Read `improvement/cycles/2026-12-11T200252Z-policy-version.json`; earlier plans and failed checks remain preserved.
+
+## 11 December 2026: finish the 0.3.9 reminder verification
+
+The bounded reminder recognition fix and isolated regressions are implemented. The final Windows suite passed 712 tests with 21 skips and one warning; independent companion review passed 137 tests and 33 probes. Keep the 0.3.9 preview, dependency repair, current CI, actual local-model interaction and visual checks separate until their receipts exist. No browser is currently available, so visual acceptance and a new release remain blocked.
+
+Next, complete the real-record 0.3.9 loopback preview and permitted-browser proof before release gates. Preserve the unavailable earlier services and their unchanged databases; do not infer recovery, promote a primary or use stale PIDs/recovery scripts. Then inspect exact dependency, container/PostgreSQL, archive, rollback and publication receipts. Read `improvement/cycles/2026-12-11T141421Z-reminder-intent.json` for the bounded continuation. Earlier plan entries retain their dates and scope.
+
 ## Publication completion, 21 November 2026 afternoon cycle
 
 All five presentation destinations for version 0.3.8 are independently retrieved. GitHub retains frozen source `dc43fa6856fc256ad0c16ca6d9b3ff79353d185e`, run 43563061620, nine assets and the exact public ZIP. Hugging Face current and historical files and rights notices passed 22 exact checks; weights, datasets and measured student results are unchanged. System Lab version 105 and its exact nine resources passed strict authored-page and rendered-Space verification, including all eight referenced Space assets. The original and revision requirements remain incomplete; stable and operational acceptance remain false.

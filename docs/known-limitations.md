@@ -1,4 +1,20 @@
+## Browser verification completed, 11 December 2026 evening
+
+The final policy 1.4 source passed 719 Windows tests with 21 skipped. An actual browser request used the local model once and produced an unconfirmed personal-task preview; all earlier records and tasks are preserved. Responsive layout and keyboard focus passed the recorded checks. Normal companion frames changed 1,534 pixels in the measured region, paused frames changed none, and resume returned both canvases to full motion. The initial capture interruption is retained without claiming a proven renderer defect. Read `release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json`. Source, container, exact archive and publication gates remain separate. Earlier entries retain their timestamps and scope.
+
 # Known limitations and acceptance blockers
+
+## Policy 1.4 checkpoint, 11 December 2026, 20:02 UTC
+
+Current 0.3.9 source uses `companion/1.4` and rejects old or unversioned pending turns before new reply effects, including procedure-only turns. Historical completed replies/tasks remain readable; old previews require a fresh request before confirmation. The final source suite passed 719 tests with 21 skips and one warning; 147 focused checks passed. These results supersede the earlier 712-test policy 1.3 software result only for current-source validation and do not replace its historical receipt.
+
+Normal launch of the already installed official Chrome browser restored access and opened the actual 0.3.9 sign-in page. Final policy 1.4 UI/model verification, current CI, clean archive, installation and publication remain pending separately. The earlier successful local-model call used 579 input and 45 output tokens under the prior policy; the initial harness failure and corrected read-only recovery remain preserved. The primary is still unavailable with its database preserved. The separate preview is being restarted under current ownership from its 24-record/two-task/audit-56 baseline. No new release, primary promotion, general model-quality or operational acceptance is claimed. See `../improvement/cycles/2026-12-11T200252Z-policy-version.json`; all earlier limitations retain their dated scope.
+
+## 0.3.9 development and verification boundary, 11 December 2026
+
+The observed personal-reminder wording now reaches a task preview that requires explicit confirmation in isolated software tests. This is bounded English request recognition, not a general language-understanding or model-quality guarantee. A preview is unsaved; original actor, tenant, role, input-version and confirmation checks remain authoritative. The final source suite passed 712 tests with 21 skips and one warning; independent companion review passed 137 tests and 33 probes. These checks do not replace actual browser, model, installation or operational evidence.
+
+Earlier primary and preview services currently time out, while their preserved databases retain their recorded counts and audits. A separate real-record 0.3.9 loopback preview is under preparation; its runtime, model and persistence checks are pending. Computer Use reported no available browser, so actual visual verification is blocked. Current dependency repair, CI, container/PostgreSQL, exact-archive and publication gates need their own receipts. No 0.3.9 release, primary promotion, new model result or operational acceptance is inferred. All original requirements and prior limitations remain open at their existing statuses. Read `../improvement/cycles/2026-12-11T141421Z-reminder-intent.json` for the checkpoint; earlier entries below retain their dated scope.
 
 ## PyPDF dependency advisories found on 1 November 2026
 

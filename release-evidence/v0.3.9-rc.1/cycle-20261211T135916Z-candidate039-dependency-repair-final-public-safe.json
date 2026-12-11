@@ -1,0 +1,205 @@
+{
+  "at": "2026-12-11T14:17:13.297190+00:00",
+  "state": "Candidate039 filelock/ws dependency repairs, exact pin diffs, isolated Python environment and refreshed metadata verified",
+  "changed_candidate_files": {
+    "requirements-neural.txt": "deaa3b501eff125f5f378dd4868ea050b5543f30cd03bbdf8a884294d517ce06",
+    "requirements-neural.lock.txt": "56584cff1235071846ee5640f46b63d716f1676d895873221a4b63a0563130e5",
+    "uv.lock": "60f94a3d6b93866f7add36f4b0a4318dce018876b7ae20d797190fb099253c22",
+    "requirements-dev.lock.txt": "b8be8272b967a7a68c707228092e5a6c2ce782dce907511e76f0dd4e2399b6a6",
+    "frontend/package-lock.json": "fd8f5bea794fd17bbd7cad30edde930206da224cadd14ab39343354a6f0082ed",
+    "SBOM.cdx.json": "d5cbb017613e72c930d4e944fa3cbb729189a30f681eafb0bde9d36f5cd22388",
+    "THIRD_PARTY_NOTICES.md": "89de511cbbb98f1c5a05cd4cc4b30266c352fb3b627a2f370889cbfe7c463302",
+    "release-evidence/v0.3.9-rc.1/sbom-validation.json": "b708166ab90beaf7e359e75ce5cf7ea6275b2a9ee5e3a3bf7d1d233aeb709754"
+  },
+  "neural_lock_change": {
+    "filelock": {
+      "before": "4.2.4",
+      "after": "4.3.0"
+    }
+  },
+  "neural_lock_packages": 35,
+  "dev_and_uv_lock_change": {
+    "uv.lock": {
+      "packages_before": 70,
+      "packages_after": 70,
+      "version_delta": {
+        "filelock": {
+          "before": "4.2.4",
+          "after": "4.3.0"
+        },
+        "system-lab-airspace-operations": {
+          "before": "0.3.8rc1",
+          "after": "0.3.9rc1"
+        }
+      },
+      "all_other_versions_preserved": true,
+      "sha256": "60f94a3d6b93866f7add36f4b0a4318dce018876b7ae20d797190fb099253c22"
+    },
+    "requirements-dev.lock.txt": {
+      "packages_before": 69,
+      "packages_after": 69,
+      "version_delta": {
+        "filelock": {
+          "before": "4.2.4",
+          "after": "4.3.0"
+        },
+        "opentelemetry-api": {
+          "before": "1.45.1",
+          "after": "1.45.2"
+        }
+      },
+      "all_other_versions_preserved": true,
+      "sha256": "b8be8272b967a7a68c707228092e5a6c2ce782dce907511e76f0dd4e2399b6a6"
+    },
+    "preexisting_dev_export_inconsistency": {
+      "before_dev_lock": "opentelemetry-api==1.45.1",
+      "before_and_after_uv_lock": "opentelemetry-api==1.45.2",
+      "current_pyproject": "opentelemetry-api==1.45.2",
+      "resolution": "Unmodified uv export aligned generated dev lock with already-required1.45.2",
+      "new_environment_opentelemetry_changed": false,
+      "root_notified": true
+    },
+    "initial_strict_delta_assertion": {
+      "exit_code": 1,
+      "reason": "Previously stale development lock OTel pin differed from canonical uv lock before this repair; initial allowlist deliberately rejected unexpected diff for review"
+    }
+  },
+  "new_python_environment_change": {
+    "filelock": {
+      "before": "4.2.4",
+      "after": "4.3.0"
+    }
+  },
+  "new_python_environment_distribution_count": 65,
+  "new_python_environment_other_distributions_preserved": true,
+  "pip_check": {
+    "exit_code": 0,
+    "checked_packages": 65,
+    "result": "All installed packages are compatible"
+  },
+  "fresh_python_audits": {
+    "core": {
+      "at": "2026-12-11T14:07:46.657002+00:00",
+      "exit_code": 0,
+      "seconds": 3.889815100003034,
+      "packages_changed": false,
+      "model_calls": 0,
+      "dependencies": 37,
+      "findings": 0,
+      "skipped": [],
+      "audit": "candidate039-core-lock"
+    },
+    "neural": {
+      "at": "2026-12-11T14:07:47.605122+00:00",
+      "exit_code": 0,
+      "seconds": 4.837209899909794,
+      "packages_changed": false,
+      "model_calls": 0,
+      "dependencies": 35,
+      "findings": 0,
+      "skipped": [],
+      "audit": "candidate039-neural-lock"
+    },
+    "dev": {
+      "at": "2026-12-11T14:12:33.841664+00:00",
+      "exit_code": 0,
+      "seconds": 6.004690700210631,
+      "packages_changed": false,
+      "model_calls": 0,
+      "dependencies": 69,
+      "findings": 0,
+      "skipped": [],
+      "audit": "candidate039-dev-lock"
+    },
+    "installed": {
+      "at": "2026-12-11T14:07:50.265117+00:00",
+      "exit_code": 0,
+      "seconds": 7.485815600026399,
+      "packages_changed": false,
+      "model_calls": 0,
+      "dependencies": 65,
+      "findings": 0,
+      "skipped": [],
+      "audit": "candidate039-new-installed-environment"
+    }
+  },
+  "frontend_lock_change": {
+    "node_modules/ws": {
+      "before": "8.22.0",
+      "after": "8.23.2"
+    }
+  },
+  "all_other_frontend_lock_records_exact": true,
+  "frontend_package_json_exact": true,
+  "fresh_frontend_lock_audit": {
+    "exit_code": 0,
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 4,
+      "dev": 130,
+      "optional": 27,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 133
+    },
+    "scope": "Exact final package lock; frontend installation/tests/build are separately owned by root"
+  },
+  "metadata_regeneration": {
+    "components": 240,
+    "only_component_identity_changes": [
+      "pkg:npm/ws@8.23.2",
+      "pkg:pypi/filelock@4.3.0"
+    ],
+    "other_component_fields_exact": true,
+    "license_properties_refreshed_from_installed_metadata": true,
+    "notice_legal_prose_unchanged": true,
+    "remaining_noassertion_components": 8,
+    "licence_clearance_claimed": false,
+    "official_cyclonedx_validation": {
+      "checked_at": "2026-12-11T14:15:51.370795+00:00",
+      "valid": true,
+      "sbom_sha256": "d5cbb017613e72c930d4e944fa3cbb729189a30f681eafb0bde9d36f5cd22388",
+      "components": 240,
+      "validator": "jsonschema 4.26.0",
+      "official_schema_sha256": {
+        "https://raw.githubusercontent.com/CycloneDX/specification/e833d732337dd33aceb45ff1991f896796f1e5e7/schema/bom-1.6.schema.json": "18f57f7482593bad9f21b4feed09084640cbeff419d62ad5090c5ceccca5b37d",
+        "https://raw.githubusercontent.com/CycloneDX/specification/e833d732337dd33aceb45ff1991f896796f1e5e7/schema/spdx.schema.json": "c41917196639055e9f9670811bac23ef777732144f3ff5a2f39686f61580dbe6"
+      },
+      "scope": "CycloneDX JSON format validation; not a licence clearance or vulnerability assessment"
+    }
+  },
+  "publisher_scripts_changed": false,
+  "old_environment_or_runtime_changes": false,
+  "service_or_pointer_changes": false,
+  "model_calls": 0,
+  "training_runs": 0,
+  "public_writes": false,
+  "full_release_acceptance": false,
+  "evidence": [
+    "candidate039-neural-lock-change.json",
+    "candidate039-dev-lock-change.json",
+    "candidate039-environment-repair-public-safe.json",
+    "candidate039-core-audit-public-safe.json",
+    "candidate039-neural-audit-public-safe.json",
+    "candidate039-dev-audit-public-safe.json",
+    "candidate039-installed-audit-public-safe.json",
+    "candidate039-filelock-provenance-public-safe.json",
+    "candidate039-ws-lock-change.json",
+    "candidate039-ws-provenance-public-safe.json",
+    "candidate039-frontend-audit-after-ws.json",
+    "candidate039-metadata-regeneration-public-safe.json"
+  ],
+  "failures_preserved": [
+    "Stale development requirements export OTel1.45.1 rejected initial strict diff; canonical uv/project1.45.2 alignment reviewed and recorded",
+    "Initial provenance harness incorrectly expected unencoded commit text in PyPI attestation; decoded statement/certificate verification passed",
+    "Initial metadata script equality used older workspace rather than frozen038 source; exact frozen038 helper comparison passed",
+    "Initial ws exact8.23.0 assumption rejected npm-selected8.23.2; root explicitly accepted current8.23.2 after official release/integrity verification; preserved interim lock and failure receipt"
+  ]
+}

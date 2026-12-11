@@ -1,0 +1,100 @@
+{
+  "at": "2026-12-11T20:06:36.045740+00:00",
+  "scope": "Fresh read-only current039 dependency/metadata continuity, after the private application was installed. No new lock generation, package installation, source edit or model load.",
+  "current_version": "0.3.9-rc.1",
+  "published_version": "0.3.8-rc.1",
+  "candidate039_published": false,
+  "current_dependency_metadata_hashes": {
+    "requirements-neural.txt": "deaa3b501eff125f5f378dd4868ea050b5543f30cd03bbdf8a884294d517ce06",
+    "requirements-neural.lock.txt": "56584cff1235071846ee5640f46b63d716f1676d895873221a4b63a0563130e5",
+    "uv.lock": "60f94a3d6b93866f7add36f4b0a4318dce018876b7ae20d797190fb099253c22",
+    "requirements-dev.lock.txt": "b8be8272b967a7a68c707228092e5a6c2ce782dce907511e76f0dd4e2399b6a6",
+    "frontend/package-lock.json": "fd8f5bea794fd17bbd7cad30edde930206da224cadd14ab39343354a6f0082ed",
+    "SBOM.cdx.json": "d5cbb017613e72c930d4e944fa3cbb729189a30f681eafb0bde9d36f5cd22388",
+    "THIRD_PARTY_NOTICES.md": "89de511cbbb98f1c5a05cd4cc4b30266c352fb3b627a2f370889cbfe7c463302",
+    "release-evidence/v0.3.9-rc.1/sbom-validation.json": "b708166ab90beaf7e359e75ce5cf7ea6275b2a9ee5e3a3bf7d1d233aeb709754"
+  },
+  "matches_afternoon_final_dependency_metadata_receipt": true,
+  "dependency_metadata_hash_differences": {},
+  "current_installed_distributions": 66,
+  "changes_since_before_local_application_install": {
+    "system-lab-airspace-operations": {
+      "before": null,
+      "current": "0.3.9rc1"
+    }
+  },
+  "other_65_installed_distributions_unchanged": true,
+  "installed_versions": {
+    "system-lab-airspace-operations": "0.3.9rc1",
+    "filelock": "4.3.0",
+    "opentelemetry-api": "1.45.2",
+    "torch": "2.14.1",
+    "transformers": "5.21.0",
+    "huggingface-hub": "2.3.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "numpy": "2.5.4"
+  },
+  "current_source_dependency_versions": {
+    "uv_filelock": "4.3.0",
+    "neural_filelock": "4.3.0",
+    "dev_filelock": "4.3.0",
+    "uv_opentelemetry_api": "1.45.2",
+    "dev_opentelemetry_api": "1.45.2",
+    "frontend_ws": "8.23.2"
+  },
+  "fresh_installed_audit": {
+    "at": "2026-12-11T20:05:14.698575+00:00",
+    "exit_code": 0,
+    "seconds": 6.443092300090939,
+    "packages_changed": false,
+    "model_calls": 0,
+    "distributions_reported": 66,
+    "advisory_checked_distributions": 65,
+    "findings": 0,
+    "skipped": [
+      {
+        "name": "system-lab-airspace-operations",
+        "skip_reason": "Dependency not found on PyPI and could not be audited: system-lab-airspace-operations (0.3.9rc1)"
+      }
+    ],
+    "audit": "candidate039-new-installed-environment-after-private-application-install",
+    "scope": "Advisory lookup covers the reported public distributions. The unpublished local application is not covered by the advisory service; its source tests and checks are separate.",
+    "ignore_vulnerability_flags_used": false
+  },
+  "afternoon_source_lock_audit_scope": "Earlier dated core37/neural35/dev69 audits had zero findings and zero skips. They were not rerun or relabelled as fresh this evening.",
+  "rights_and_original_baseline": {
+    "files_compared_with_exact_frozen038_archive": 34,
+    "files_preserved": 34,
+    "different_or_missing_files": [],
+    "includes": "Model provenance, retained model-run artifacts, model and asset licences, project licence/notices, original specification and requirement CSV",
+    "notice_legal_preface_unchanged": true,
+    "remaining_noassertion_components": [
+      "pkg:pypi/colorama@0.4.6",
+      "pkg:pypi/markdown-it-py@4.2.0",
+      "pkg:pypi/mdurl@0.1.2",
+      "pkg:pypi/pip-audit@2.10.1",
+      "pkg:pypi/tomli-w@1.2.0",
+      "pkg:pypi/jinja2@3.1.6",
+      "pkg:pypi/safetensors@0.8.0",
+      "pkg:pypi/tokenizers@0.23.3"
+    ],
+    "licence_clearance_claimed": false,
+    "foundation_weights_loaded": false,
+    "runtime_cached_foundation_weight_bytes_reverified": false
+  },
+  "prior_dependency_repairs_retained": {
+    "filelock": "4.2.4 to4.3.0; official PyPI hashes, publisher identity and exact MIT licence bytes verified in the preserved afternoon receipt",
+    "ws": "8.22.0 to8.23.2; official npm integrity, upstream release notes and exact MIT licence bytes verified in the preserved afternoon receipt",
+    "dev_export": "Pre-existing stale OTel1.45.1 development export aligned to the already-required1.45.2 canonical uv/project pin"
+  },
+  "new_model_calls": 0,
+  "training_runs": 0,
+  "packages_changed": false,
+  "source_changes": false,
+  "remote_mutations": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "operational_acceptance": false,
+  "success": true
+}

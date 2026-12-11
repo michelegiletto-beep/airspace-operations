@@ -3,11 +3,11 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-14T05:51:04.443163+00:00",
+    "timestamp": "2026-12-11T14:15:50.377548+00:00",
     "component": {
       "type": "application",
       "name": "System Lab Airspace Operations",
-      "version": "0.3.8-rc.1"
+      "version": "0.3.9-rc.1"
     }
   },
   "components": [
@@ -139,7 +139,7 @@
       "properties": [
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (locked dependency, not installed in build environment)"
+          "value": "NOASSERTION"
         }
       ]
     },
@@ -206,8 +206,8 @@
     {
       "type": "library",
       "name": "filelock",
-      "version": "4.2.4",
-      "purl": "pkg:pypi/filelock@4.2.4",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/filelock@4.3.0",
       "properties": [
         {
           "name": "upstream-licence-metadata",
@@ -852,7 +852,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD-3-Clause"
         }
       ]
     },
@@ -869,7 +869,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "Apache-2.0"
         }
       ]
     },
@@ -886,7 +886,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD-3-Clause"
         }
       ]
     },
@@ -903,7 +903,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD-3-Clause"
         }
       ]
     },
@@ -920,7 +920,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "Apache-2.0"
         }
       ]
     },
@@ -937,7 +937,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "NOASSERTION"
         }
       ]
     },
@@ -954,7 +954,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD-3-Clause"
         }
       ]
     },
@@ -971,7 +971,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD"
         }
       ]
     },
@@ -988,7 +988,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD-3-Clause"
         }
       ]
     },
@@ -1005,7 +1005,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "Apache-2.0 AND CNRI-Python"
         }
       ]
     },
@@ -1039,7 +1039,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "NOASSERTION"
         }
       ]
     },
@@ -1056,7 +1056,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1073,7 +1073,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "ISC License"
         }
       ]
     },
@@ -1090,7 +1090,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "BSD"
         }
       ]
     },
@@ -1107,7 +1107,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "NOASSERTION"
         }
       ]
     },
@@ -1124,7 +1124,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT"
         }
       ]
     },
@@ -1141,7 +1141,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MPL-2.0 AND MIT"
         }
       ]
     },
@@ -1158,7 +1158,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "Apache 2.0 License"
         }
       ]
     },
@@ -1175,7 +1175,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1192,7 +1192,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1209,7 +1209,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1226,7 +1226,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1243,7 +1243,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1260,7 +1260,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT-CMU"
         }
       ]
     },
@@ -1277,7 +1277,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -1294,7 +1294,7 @@
         },
         {
           "name": "upstream-licence-metadata",
-          "value": "NOASSERTION (optional locked dependency, not installed)"
+          "value": "MIT"
         }
       ]
     },
@@ -3169,8 +3169,8 @@
     {
       "type": "library",
       "name": "ws",
-      "version": "8.22.0",
-      "purl": "pkg:npm/ws@8.22.0",
+      "version": "8.23.2",
+      "purl": "pkg:npm/ws@8.23.2",
       "scope": "optional",
       "properties": [
         {

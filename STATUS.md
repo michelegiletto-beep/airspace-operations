@@ -1,3 +1,27 @@
+## Browser verification completed, 11 December 2026 evening
+
+The final policy 1.4 source passed 719 Windows tests with 21 skipped. An actual browser request used the local model once and produced an unconfirmed personal-task preview; all earlier records and tasks are preserved. Responsive layout and keyboard focus passed the recorded checks. Normal companion frames changed 1,534 pixels in the measured region, paused frames changed none, and resume returned both canvases to full motion. The initial capture interruption is retained without claiming a proven renderer defect. Read `release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json`. Source, container, exact archive and publication gates remain separate. Earlier entries retain their timestamps and scope.
+
+## Companion policy checkpoint, 11 December 2026, 20:02 UTC
+
+Candidate 0.3.9 now identifies the reminder rules as `companion/1.4`. Old or unversioned pending turns fail before progress, generation reservations, procedure-only guidance or new replies/actions. Existing completed reply recovery remains idempotent; historical conversations, replies and tasks stay readable. Old previews can be explicitly rejected but cannot be confirmed under the new policy.
+
+The final source suite passed **719 tests, 21 skipped and one warning in 157.85 seconds**. Focused companion tests passed 147 in 37.77 seconds; the new policy regressions first recorded five failures and two passes in 4.92 seconds. The earlier 712-test result belongs to the dated policy 1.3 checkpoint. One earlier actual local-model call succeeded with 579 input and 45 output tokens; it does not establish a final policy 1.4 model result. The initial harness failure and corrected read-only recovery remain preserved.
+
+The installed official Chrome browser had been closed. Normal Computer Use launch restored browser access and opened the actual 0.3.9 sign-in page. Final policy 1.4 UI/model checks, current CI, clean-archive verification and publication remain pending separately. The primary remains unavailable with its preserved 20 records, two tasks and audit 50. The separate 0.3.9 preview baseline has 24 records, two tasks and audit 56 and is being restarted under current ownership. No 0.3.9 release or primary promotion is claimed; frozen 0.3.8, the specification and all 198 requirement texts/statuses and source CSV bytes remain unchanged.
+
+Read `improvement/cycles/2026-12-11T200252Z-policy-version.json` and the actual destination/runtime receipts before continuing. Earlier entries retain their dated scope and failures.
+
+## Reminder preview development checkpoint, 11 December 2026
+
+Development candidate 0.3.9-rc.1 fixes the observed request, "Prepare a reminder to review the installed runtime dependency report before the next software release." It now prepares a typed personal-task preview that requires confirmation. Informational questions, negated requests, quoted/source-only commands and explicit example or no-save clauses remain excluded. Nested case or workflow wording in a reminder cannot start that work. Server actor, tenant, input-version and confirmation checks are unchanged.
+
+The final Windows source suite passed **712 tests, 21 skipped and one deprecation warning in 185.56 seconds**. Independent review passed 137 companion/privacy/confirmation/budget tests and 33 request probes. The initial expected regression failures and a missing generated-corpus failure remain recorded; the permitted offline preparation resolved the latter. These are isolated software checks, not model-quality or operational acceptance evidence.
+
+Current checks timed out on the earlier primary and preview services. Their preserved databases still contain 20 records/two tasks/audit 50 and 26 records/two tasks/audit 63 respectively. A separate 0.3.9 loopback preview on port 8797 is being prepared from real preserved records. Its current runtime, local-model and persistence receipts remain pending. Computer Use reported no available browser, so actual visual verification is blocked. New dependency fixes, current CI, archive and publication checks retain their own pending receipts. No new release or primary promotion is claimed. Original specification and all 198 requirement texts/statuses and source CSV bytes remain unchanged; full original, stable and operational acceptance remain false.
+
+Read `improvement/cycles/2026-12-11T141421Z-reminder-intent.json`. Next: finish actual 0.3.9 service and UI verification through a permitted browser before any gated release. Preserve every previous release, original runtime, model and data artifact. Earlier sections retain their dated scope.
+
 ## Publication completion, 21 November 2026 afternoon cycle
 
 All five presentation destinations for version 0.3.8 are independently retrieved. GitHub retains frozen source `dc43fa6856fc256ad0c16ca6d9b3ff79353d185e`, run 43563061620, nine assets and the exact public ZIP. Hugging Face current and historical files and rights notices passed 22 exact checks; weights, datasets and measured student results are unchanged. System Lab version 105 and its exact nine resources passed strict authored-page and rendered-Space verification, including all eight referenced Space assets. The original and revision requirements remain incomplete; stable and operational acceptance remain false.

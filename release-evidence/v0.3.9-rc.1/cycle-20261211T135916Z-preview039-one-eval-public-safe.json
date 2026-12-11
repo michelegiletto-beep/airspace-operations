@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-11T14:16:58.352667+00:00",
+  "success": false,
+  "request": "Prepare a reminder to review the installed runtime dependency report before the next software release.",
+  "budget": {
+    "model_timeout_seconds": 90,
+    "max_new_tokens": 256,
+    "max_model_calls": 1
+  },
+  "model_request_posts": 1,
+  "confirm_posts": 0,
+  "training_runs": 0,
+  "external_actions": 0,
+  "primary_promoted": false,
+  "operational_acceptance": false,
+  "error": "AssertionError: "
+}

@@ -16,7 +16,9 @@
     "cycles/2026-11-02T011950Z-draft-boundaries.json",
     "cycles/2026-11-02T072227Z-windows-and-draft-verification.json",
     "cycles/2026-11-05T155456Z-workflow-guidance.json",
-    "cycles/2026-11-07T133659Z-context-verification.json"
+    "cycles/2026-11-07T133659Z-context-verification.json",
+    "cycles/2026-12-11T141421Z-reminder-intent.json",
+    "cycles/2026-12-11T200252Z-policy-version.json"
   ],
   "future_cycles": "Unlisted cycle files are excluded from release payloads until reviewed and deliberately added. Do not list private records, credentials, correspondence or operational customer data."
 }

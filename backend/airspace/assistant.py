@@ -27,7 +27,7 @@ from .orchestration import TASK_ROLES, WorkflowRequest, WorkflowRepository, dige
 from systemlab_agentic import AgentBudget, AgentScope, Capability, TaskContract, admit
 
 ROOT = Path(__file__).resolve().parents[2]
-COMPANION_VERSION = "companion/1.3"
+COMPANION_VERSION = "companion/1.4"
 PRIVATE_KINDS = {"companion_conversation", "companion_message", "companion_action", "companion_task"}
 WORKSPACES = {
     "operations": "Operations", "scheduling": "Scheduling", "airspace": "Airspace planning",
@@ -244,6 +244,26 @@ def _intent(text):
             break
         value = shortened
     requested = set()
+    # Match the requested object, not reminder templates/services/workflows.
+    reminder_request = re.match(
+        r"(?:prepare|create|add|save|set(?:\s+up)?)\s+"
+        r"(?:(?:a|this|my)\s+)?(?:personal\s+)?reminder"
+        r"(?=\s+(?:to|about|for|that|saying)\b|\s*[.!?]?$)", value)
+    if reminder_request:
+        # A leading command can still be an explicitly unsaved example or carry
+        # a later veto. Abstain rather than turning that text into an action.
+        veto = re.search(
+            r"(?:[.,;\n]\s*(?:but\s+)?|\b(?:but|and)\s+)(?:please\s+)?"
+            r"(?:do not|don't|never)\s+(?:actually\s+)?"
+            r"(?:prepare|create|add|save|set(?:\s+up)?)\s+"
+            r"(?:(?:a|any|the|this|my)\s+)?(?:personal\s+)?(?:reminders?|tasks?|it|one)\b"
+            r"|\bwithout\s+(?:actually\s+)?(?:preparing|creating|adding|saving|setting(?:\s+up)?)\s+"
+            r"(?:(?:a|any|the|this|my)\s+)?(?:personal\s+)?(?:reminders?|tasks?|it|one)\b"
+            r"|(?:[.,;\n]\s*|\b(?:but|and)\s+)not\s+(?:a\s+)?(?:personal\s+)?task\b", value)
+        example = re.search(
+            r"\b(?:as|for)\s+(?:(?:a|an|the)\s+)?"
+            r"(?:(?:documentation|usage|source|quoted|text)\s+)?(?:example|sample|quotation|quote)\b", value)
+        return set() if veto or example else {"task_draft"}
     if re.match(r"(?:remember to|remind me|keep track|(?:add|save|create|make) (?:a |this )?task)\b", value):
         # A reminder about future work is not an instruction to start that work.
         return {"task_draft"}
@@ -727,6 +747,10 @@ def run_companion_reply(store, job, actor, services=None):
         if existing:
             done = existing["data"]["reply_kind"] in {"local_llm", "procedure_guidance"}
             return {"conversation_id": conversation_id, "message_id": message_id, "reply_id": existing["id"], "conversation_version": conversation["version"], "success": done, "state": "Completed" if done else "Failed", "external_actions": []}
+        # Procedure-only turns bypass model reservations, so reject old policy
+        # captures here before any progress, reply or draft can be recorded.
+        if message["data"].get("rule_version") != COMPANION_VERSION:
+            raise HTTPException(409, "The companion guidance policy changed. Start a new companion request.")
         if _cancelled(store, job) or conversation["data"].get("active_message_id") != message_id:
             raise InterruptedError("The pending reply is no longer current")
         rows, snapshot = _context(conn, actor, message["data"]["scope"]["record_versions"])

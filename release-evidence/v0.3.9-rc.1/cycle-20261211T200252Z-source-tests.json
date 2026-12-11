@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-11T20:22:37.543640+00:00",
+  "source_version": "0.3.9-rc.1",
+  "policy": "companion/1.4",
+  "platform": "Windows",
+  "passed": 719,
+  "skipped": 21,
+  "warnings": 1,
+  "seconds_reported": 157.85,
+  "command": "PYTHONPATH=<new-039-checkout>/backend <existing-038-core-python> -m pytest -q --junitxml=<private-checkpoint>/companion-policy-full.xml",
+  "junit_sha256": "870d261091c6be928c08aaeeef8376fa7ce7de73b47d933e4fc64f1f96faae70",
+  "focused_passed": 147,
+  "focused_seconds": 37.77,
+  "initial_regression": {
+    "failed": 5,
+    "passed": 2,
+    "seconds": 4.92
+  },
+  "scope": "Isolated software tests; no model, aviation certification or operational acceptance claim"
+}

@@ -1,0 +1,104 @@
+{
+  "at": "2026-12-11T14:02:23.173756+00:00",
+  "state": "Runtime services unavailable; source and persisted data verified unchanged",
+  "availability": {
+    "primary_health_verified": false,
+    "preview_health_verified": false,
+    "protected_route_401_verified": false,
+    "matching_python_service_processes": 0,
+    "port_8787_8795_listeners": 0,
+    "current_worker_identities_verified": false,
+    "both_worker_heartbeats_healthy": false,
+    "request_outcome": "All six unauthenticated route reads timed out"
+  },
+  "source_exact": {
+    "0.3.7-rc.1": true,
+    "0.3.8-rc.1": true
+  },
+  "source_files_verified": {
+    "0.3.7-rc.1": 1179,
+    "0.3.8-rc.1": 1203
+  },
+  "persistent_state": {
+    "primary": {
+      "records": 20,
+      "tasks": 2,
+      "operational_records": 0,
+      "jobs": {
+        "Completed": 6
+      },
+      "audit_count": 50,
+      "audit_valid": true,
+      "integrity": [
+        "ok"
+      ],
+      "foreign_key_errors": 0,
+      "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+    },
+    "preview": {
+      "records": 26,
+      "tasks": 2,
+      "operational_records": 0,
+      "jobs": {
+        "Completed": 8
+      },
+      "audit_count": 63,
+      "audit_valid": true,
+      "integrity": [
+        "ok"
+      ],
+      "foreign_key_errors": 0,
+      "records_raw_sha256": "2f3361fd516ca397fead1f930d0b3912b0c1932794b4596666c2cec4c03209c8"
+    }
+  },
+  "primary_matches_preserved_initial_tables": true,
+  "preview_matches_nov30_final_tables": true,
+  "both_databases_unchanged_during_check": true,
+  "both_audit_keys_match_original_preserved_backup": true,
+  "current_shell_actor_and_approval_policy_matches_snapshot": true,
+  "actual_process_environment_reinspected": false,
+  "stale_pointer_unchanged": true,
+  "installed_clone_metadata": {
+    "system-lab-airspace-operations": "0.3.8rc1",
+    "opentelemetry-api": "1.45.2",
+    "torch": "2.14.1",
+    "transformers": "5.21.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3"
+  },
+  "fresh_installed_clone_advisory_audit": {
+    "exit_code": 1,
+    "installed_distributions_reported": 97,
+    "vulnerability_findings": 30,
+    "affected_packages": [
+      {
+        "name": "filelock",
+        "version": "4.2.4",
+        "finding_count": 30,
+        "reported_fix_versions": [
+          "4.2.12",
+          "4.3.0"
+        ]
+      }
+    ],
+    "scope": "Advisory lookup only; no exploitability determination or dependency change"
+  },
+  "no_service_or_pointer_changes": true,
+  "packages_changed": false,
+  "model_calls": 0,
+  "training_runs": 0,
+  "new_operational_records": 0,
+  "authentication_performed": false,
+  "primary_promoted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "preserved_failure": "Initial copied worker inventory parser failed on an empty process list; read-only helper corrected with strict verification retained and failure receipt preserved",
+  "evidence": [
+    "current-readonly-public-safe.json",
+    "current-worker-identity-verified-public-safe.json",
+    "current-optional-audit-public-safe.json",
+    "current-optional-audit-findings-public-safe.json",
+    "runtime-readonly-harness-failure.json"
+  ],
+  "recommended_next_action": "Keep primary promotion and operational acceptance blocked. Prepare a new source fix and reviewed dependency repair candidate separately; restore services only through current reviewed recovery ownership evidence, never historical mains or stale PIDs."
+}

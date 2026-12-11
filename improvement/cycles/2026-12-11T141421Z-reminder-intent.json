@@ -1,0 +1,97 @@
+{
+  "cycle_id": "2026-12-11T141421Z-reminder-intent",
+  "checkpoint_at": "2026-12-11T14:14:21Z",
+  "state": "0.3.9 development fix verified in isolated software tests; runtime, model, CI and visual gates retain pending receipts",
+  "completed_at": null,
+  "source_base": "9bec8e3df5df48e34eb25b3abe5ce082560f952e",
+  "candidate_version": "0.3.9-rc.1",
+  "current_public_software_release": "0.3.8-rc.1",
+  "new_software_release_published": false,
+  "primary_promoted": false,
+  "requirement_ids": ["ASO3-004", "ASO3-005", "ASO3-006", "ASO3-011", "ASO3-012"],
+  "requirement_evidence_scope": "Bounded reminder recognition, explicit typed preview, isolated actor/tenant/version/confirmation tests and an inspectable continuation only. No original or revision requirement status is changed.",
+  "issue": {
+    "observed_request": "Prepare a reminder to review the installed runtime dependency report before the next software release.",
+    "before": "The prior actual local-model UI interaction reached Ready without a typed action because deterministic request recognition returned no intent.",
+    "baseline_reproduction": "The initial new regression file failed 13 tests and passed 26. The exact observed request produced zero action previews. Nested case/workflow reminder wording incorrectly selected workflow_draft.",
+    "after": "The observed request produces only a personal-task draft preview awaiting explicit confirmation; no task, case or workflow is automatically saved."
+  },
+  "implementation": {
+    "files": ["backend/airspace/assistant.py", "tests/test_companion_reminder_intent.py"],
+    "changed_function": "airspace.assistant._intent",
+    "assistant_sha256": "e2659171885057514356ac7ce84b4e19612e4795e4a82b727921146be620eb52",
+    "tests_sha256": "f7f2095ee420649dd2c58973bfdaf12af85f013d5c0f83ac33fabdf3e3a603bc",
+    "request_scope": "Leading prepare/create/add/save/set [up] reminder requests, existing polite request prefixes, and personal reminder objects. Reminder subjects cannot initiate nested case/workflow work.",
+    "exclusions": "Informational questions, leading negation, whole quoted/source-only commands, reminder templates/services/workflows, documentation examples and explicit trailing no-save clauses do not become new reminder actions.",
+    "unchanged_boundaries": "All non-_intent assistant AST nodes, server actor/tenant/role/input-version/admission/confirmation checks and actual execution paths remain unchanged.",
+    "data_and_rights": "New code follows the existing Apache-2.0 project licence. Original source documents, owned assets, model weights, datasets and notices retain their existing rights and bytes. Offline expansion of packaged historical data is not new training."
+  },
+  "verification": {
+    "path_redactions": "Absolute private checkout/interpreter and XML paths are retained in private receipts. Commands below preserve actual argument structure with descriptive path placeholders.",
+    "environment": "Existing 0.3.8 core interpreter, PYTHONPATH pointing exclusively to the new 0.3.9 backend. No environment synchronisation or original optional-runtime modification.",
+    "source_provenance": "Read-only imports reported version 0.3.9-rc.1 and resolved both airspace.assistant and systemlab_agentic from the new candidate backend.",
+    "baseline": {"failed": 13, "passed": 26, "warnings": 1, "seconds": 8.47},
+    "focused_final": {"passed": 68, "warnings": 1, "seconds": 5.25},
+    "independent_companion": {"passed": 137, "seconds": 32.39, "source_hash_unchanged_during_tests": true},
+    "independent_request_probes": {"passed": 33, "total": 33},
+    "final_full_source": {
+      "argv": ["<existing-0.3.8-core-python>", "-m", "pytest", "-q", "--junitxml=<private-evidence>/reminder-final-full-tests.xml"],
+      "environment": {"PYTHONPATH": "<new-0.3.9-checkout>/backend"},
+      "passed": 712,
+      "skipped": 21,
+      "warnings": 1,
+      "warning": "StarletteDeprecationWarning for the existing httpx TestClient integration",
+      "seconds": 185.56,
+      "exit_code": 0
+    },
+    "interim_failure_preserved": {
+      "failed": 1,
+      "passed": 705,
+      "skipped": 21,
+      "warnings": 1,
+      "seconds": 179.56,
+      "cause": "Fresh checkout lacked generated sources/corpus.json; the official-source-row oracle failed. Reminder code was refined while this interim run was active, so it is not final-source validation.",
+      "repair": "Read the unchanged offline preparation code and existing source rights record, then ran scripts/prepare_corpus.py in the new checkout only. It expanded 9,833 actual permitted passages and preserved packaged historical experiment lineage. The previously failing oracle then passed one test in 0.55 seconds."
+    },
+    "pending_receipts": {
+      "actual_039_runtime": "Pending root integration receipt",
+      "actual_local_model_interaction": "Pending root integration receipt; this implementation used zero actual model calls",
+      "browser_to_api_to_persistent_data": "Blocked by no available browser; no new visual evidence",
+      "frontend_checks": "Pending actual receipt",
+      "dependency_security": "filelock 4.3.0 and frontend ws 8.23.0 repair work requires its own final lock/audit receipts",
+      "current_ci_and_container_postgresql_restore": "Pending actual run receipt",
+      "exact_new_archive_installation_and_publication": "Held until preceding gates pass"
+    }
+  },
+  "current_runtime_checkpoint": {
+    "earlier_primary_service": "Unavailable in current checks: all requests to loopback port 8787 timed out",
+    "earlier_primary_database_preserved": {"records": 20, "personal_tasks": 2, "audit_entries": 50},
+    "earlier_preview_service": "Unavailable in current checks: all requests to loopback port 8795 timed out",
+    "earlier_preview_database_preserved": {"records": 26, "personal_tasks": 2, "audit_entries": 63},
+    "new_candidate_preview": "Separate loopback port 8797 preview from real preserved records is under preparation; readiness and verification remain pending",
+    "ownership": "No stale PID termination, historical recovery main, primary cutover or ownership-pointer change is authorised by this checkpoint"
+  },
+  "browser_checkpoint": {
+    "inventory": "No browsers were available",
+    "actual_url_selection_result": "No browser is available",
+    "visual_gate": "Blocked",
+    "policy": "Resume only with a permitted browser. Do not retry a rejected mechanism or bypass browser policy."
+  },
+  "preservation": {
+    "SPECIFICATION.md_sha256": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+    "REQUIREMENTS_TRACEABILITY.csv_sha256": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+    "all_198_requirement_texts_and_statuses_unchanged": true,
+    "source_specification_and_csv_bytes_unchanged": true,
+    "frozen_releases_and_old_source_checkouts_preserved": true,
+    "original_optional_environment_preserved": true,
+    "model_weights_and_dataset_rows_unchanged": true,
+    "no_new_training": true,
+    "no_operational_records_created_by_this_implementation": true
+  },
+  "release_decision": "Hold new release and primary promotion. Isolated tests and any later CI success do not satisfy the blocked actual visual gate or pending installation, rights, security and publication verification.",
+  "retrospective": "Reproduced the exact recorded friction before editing code. A narrow reminder-object rule fixes the missing preview and prevents nested work from being mistaken for an execution request. Independent adversarial checks exposed ambiguous veto clauses; scoped guards were refined without changing downstream authority checks. The fresh-checkout corpus preparation failure was retained and repaired through the existing offline workflow. Software, database preservation, runtime availability, local-model output and browser evidence remain distinct.",
+  "next_action": "Read this checkpoint, current publication/status.json and the actual new runtime/model/CI receipts before acting. Within at most 45 active minutes and two actual local-model evaluations, first finish actual 0.3.9 service and UI proof using a permitted browser and the separate real-record loopback preview. Verify the observed reminder as an unsaved typed personal-task preview, current actor/tenant/input-version and explicit confirmation checks, failure recovery, saved-task persistence, actual companion motion, pause/reduced-motion preferences and responsive/keyboard behaviour. Do not infer visual success from API tests or CI. Preserve original unavailable services, databases, actor policy, audit key, optional interpreter, original specification, all 198 requirement texts/statuses and every frozen release/model/data artifact. Never kill stale PIDs, run historical recovery mains or change the ownership pointer without a reviewed recovery record. Inspect real dependency, container/PostgreSQL/worker/restoration, exact archive/installation and rollback gates before any distinct release, then independently retrieve every changed authorised publication. If the browser remains unavailable, retain the blocker and new candidate without release or cutover. No email, human contact, purchases, aircraft commands, external operational tools, authority decisions, self-approval or permission expansion. Record exact commands, failures, actual model calls and one bounded next action.",
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false
+}

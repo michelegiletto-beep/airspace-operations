@@ -1,0 +1,159 @@
+{
+  "cycle_id": "2026-12-11T200252Z-policy-version",
+  "triggered_at": "2026-12-11T20:02:52Z",
+  "checkpoint_at": "2026-12-11T20:12:20Z",
+  "completed_at": null,
+  "state": "Policy 1.4 source tests passed; final UI/model, CI, clean archive and publication retain separate pending receipts",
+  "candidate_version": "0.3.9-rc.1",
+  "source_base": "9bec8e3df5df48e34eb25b3abe5ce082560f952e",
+  "prior_policy": "companion/1.3",
+  "current_policy": "companion/1.4",
+  "current_public_software_release": "0.3.8-rc.1",
+  "new_software_release_published": false,
+  "primary_promoted": false,
+  "requirement_ids": [
+    "ASO3-004",
+    "ASO3-005",
+    "ASO3-006",
+    "ASO3-010",
+    "ASO3-011",
+    "ASO3-012"
+  ],
+  "requirement_evidence_scope": "Rule provenance, stale-policy fail-closed behavior, preserved historical reads and isolated software checks. No requirement text or status is changed.",
+  "issue": "The reminder admission behavior changed while COMPANION_VERSION still identified policy 1.3. Generation reservations and action confirmation already reject stale policy, but procedure-only turns bypass model reservations and could produce a reply without checking the captured policy.",
+  "implementation": {
+    "files": [
+      "backend/airspace/assistant.py",
+      "tests/test_companion_rule_version.py"
+    ],
+    "assistant_sha256": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e",
+    "tests_sha256": "6679773521373b3c592a7f366eca28ea469564c510dca825c60501fd3cbd2fc4",
+    "change": "Bump the companion policy to 1.4 and reject mismatched or absent captured policy after existing-reply idempotent recovery and before new progress, reservations, procedure guidance, replies or actions.",
+    "historical_behavior": "Do not rewrite historical messages, replies or tasks. Keep existing reply recovery idempotent and historical records readable. Old previews remain explicitly rejectable but confirmation requires a fresh request under the current policy.",
+    "unchanged_reminder_test_sha256": "f7f2095ee420649dd2c58973bfdaf12af85f013d5c0f83ac33fabdf3e3a603bc"
+  },
+  "tests": {
+    "environment": "Existing 0.3.8 core interpreter with PYTHONPATH pointing to the new 0.3.9 backend only. No environment synchronisation or original optional-runtime modification.",
+    "path_scope": "Exact absolute commands and XML receipts are retained privately; public commands below use descriptive path placeholders.",
+    "baseline": {
+      "failed": 5,
+      "passed": 2,
+      "warnings": 1,
+      "seconds": 4.92
+    },
+    "focused": {
+      "argv": [
+        "<existing-core-python>",
+        "-m",
+        "pytest",
+        "tests/test_companion_rule_version.py",
+        "tests/test_companion_reminder_intent.py",
+        "tests/test_companion.py",
+        "tests/test_companion_budget.py",
+        "tests/test_companion_boundaries.py",
+        "tests/test_companion_reply_text.py",
+        "-q",
+        "--junitxml=<private-receipt>"
+      ],
+      "passed": 147,
+      "warnings": 1,
+      "seconds": 37.77
+    },
+    "final_full_source": {
+      "argv": [
+        "<existing-core-python>",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=<private-receipt>"
+      ],
+      "environment": {
+        "PYTHONPATH": "<new-0.3.9-checkout>/backend"
+      },
+      "passed": 719,
+      "skipped": 21,
+      "warnings": 1,
+      "warning": "Existing StarletteDeprecationWarning for the httpx TestClient integration",
+      "seconds": 157.85,
+      "exit_code": 0
+    },
+    "coverage": "New catalog/request/reply policy provenance; old and missing policy in ordinary and procedure-only queued work; no generation reservation or model-service call for rejected turns; old preview confirmation rejection and explicit safe rejection; unchanged historical completed replies/tasks and idempotent recovery.",
+    "earlier_source_result": {
+      "cycle": "2026-12-11T141421Z-reminder-intent",
+      "policy": "companion/1.3",
+      "passed": 712,
+      "skipped": 21,
+      "warnings": 1,
+      "seconds": 185.56,
+      "scope": "Preserved dated result, not a result for the final policy 1.4 source"
+    }
+  },
+  "model_evidence": {
+    "earlier_successful_evaluation": {
+      "policy": "companion/1.3",
+      "actual_model_calls": 1,
+      "input_tokens": 579,
+      "output_tokens": 45
+    },
+    "earlier_harness_failure": "Preserved without replacement",
+    "corrected_read_only_recovery": "Recorded in private receipts",
+    "actual_model_calls_for_this_policy_implementation": 0,
+    "final_policy_1_4_model_result": "Pending separate actual receipt",
+    "new_training_runs": 0,
+    "quality_claim": "No general model-quality, training improvement or operational-acceptance claim"
+  },
+  "browser_checkpoint": {
+    "earlier_inventory": "Reported no browser while the already installed official Chrome browser was closed",
+    "recovery": "Normal Computer Use launch restored access and opened the actual 0.3.9 sign-in page",
+    "scope": "Browser availability and access only",
+    "final_policy_1_4_ui_journey": "Pending actual receipt"
+  },
+  "runtime_checkpoint": {
+    "primary": {
+      "availability": "Unavailable",
+      "preserved_records": 20,
+      "preserved_personal_tasks": 2,
+      "preserved_audit_entries": 50
+    },
+    "candidate_preview": {
+      "availability": "Being restarted under current ownership",
+      "preserved_baseline_records": 24,
+      "preserved_baseline_personal_tasks": 2,
+      "preserved_baseline_audit_entries": 56
+    },
+    "current_policy_1_4_runtime_verification": "Pending separate actual receipt",
+    "recovery_boundary": "No stale PID termination, historical recovery main, primary cutover or ownership-pointer change follows from this checkpoint"
+  },
+  "pending_gates": {
+    "reviewed_development_source_upload": "Pending actual commit and retrieval receipt",
+    "current_ci_container_postgresql_worker_restoration": "Pending actual run receipt",
+    "clean_archive_installation_and_rollback": "Pending exact-source receipt",
+    "final_policy_1_4_ui_and_model": "Pending actual receipts",
+    "rights_security_and_publication": "Require current destination-specific receipts before a distinct release"
+  },
+  "preservation": {
+    "SPECIFICATION.md_sha256": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+    "REQUIREMENTS_TRACEABILITY.csv_sha256": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+    "all_198_requirement_texts_and_statuses_unchanged": true,
+    "source_specification_and_csv_bytes_unchanged": true,
+    "earlier_cycle_and_failures_preserved": true,
+    "frozen_0_3_8_and_all_prior_releases_preserved": true,
+    "original_optional_environment_preserved": true,
+    "model_weights_and_dataset_rows_unchanged": true,
+    "historical_private_data_rewritten": false
+  },
+  "release_decision": "No new software release or primary promotion. A reviewed development source upload and any later CI success remain distinct from final UI/model, exact archive/installation and release-publication acceptance.",
+  "retrospective": "Versioned the changed reminder admission policy and closed the procedure-only policy-check gap without changing the historical read or idempotent recovery contract. Reproduced failures before the fix and retained both negative and passing receipts. Correctly reclassified the earlier browser absence after normal launch restored the installed browser, while keeping final interaction evidence pending.",
+  "next_action": "Finish exact-source container, dependency, rights, secrets and clean-archive gates for this distinct candidate, then independently retrieve changed releases and publications. Preserve prior source tags/assets and all original requirements. Check actual run state before retrying. Keep qualified domain, stable-release and operational acceptance gaps explicit. Maximum 45 active minutes and two actual local-model evaluations; no additional call is needed for packaging. No email, people contact, purchases, aircraft commands, authority decisions, self-approval or expanded permissions. Record actual failures and the next bounded action.",
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "browser_milestone": {
+    "at": "2026-12-11T20:24:53.927676+00:00",
+    "verified": true,
+    "actual_model_calls": 1,
+    "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json",
+    "new_release_published": false,
+    "primary_promoted": false
+  }
+}
