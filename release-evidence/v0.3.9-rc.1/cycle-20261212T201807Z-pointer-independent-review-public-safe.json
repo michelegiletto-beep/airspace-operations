@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-12T20:26:37.425885+00:00",
+  "review_result": "PASS",
+  "reviewed_helper_sha256": "56f6748f6f6ba0c63a63504968724eca81931dd70a1644ae9e935ca5759a7809",
+  "reviewed_helper_bytes": 25395,
+  "review_scope": "Independent full static source and gate-schema review only. No import/main or pointer execution by reviewer.",
+  "current_proof_sha256": "a0c7e5902a3bcee75db94b5fd0b97ec25ebadbe16386f1d4cf01e8e4e91806e4",
+  "current_proof_at": "2026-12-12T20:24:08.506084+00:00",
+  "checks": {
+    "pinned_historical_helpers_profile_and_ownership": true,
+    "exact_actual_historical_and_current_browser_state_bound": true,
+    "fresh_proof_ten_minute_gate_at_start_and_final": true,
+    "actual_api_schema_normalization_compatible": true,
+    "five_anonymous_api_checks_repeated_no_cookies_or_redirects": true,
+    "exact_1250_source_member_tree_hashes_and_reparse_safety_repeated": true,
+    "native_current_family_creation_executable_liveness_bound": true,
+    "query_only_native_process_rights": true,
+    "heartbeat_and_original_stores_key_policy_environment_metadata_rechecked": true,
+    "new_database_writer_reservation_without_row_changing_sql_or_commit": true,
+    "observed_old_pointer_identity_and_bytes_guarded_before_replace": true,
+    "exclusive_new_evidence_and_prior_pointer_manifest_bytes_preserved": true,
+    "failure_retains_new_state_and_does_not_retry_or_rollback": true,
+    "services_login_model_calls_and_source_mutations_absent": true
+  },
+  "execution_owner": "Root; this review did not execute promotion",
+  "reviewer_model_calls": 0,
+  "reviewer_pointer_changes": false,
+  "reviewer_service_changes": false,
+  "findings": [],
+  "operational_acceptance": false,
+  "public_copy_redaction_notice": "Explicit public copy: private local user/home paths are redacted recursively; credential, actor/session/email values are forbidden. The exact signed-off original remains in the private checkpoint.",
+  "private_original_sha256": "3976cfb128e1ffd847b31287db7054d188bb222fc64cd0db546ae898a7275667"
+}

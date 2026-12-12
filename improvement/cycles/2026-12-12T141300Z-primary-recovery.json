@@ -1,0 +1,220 @@
+{
+  "cycle_id": "2026-12-12T141300Z-primary-recovery",
+  "triggered_at": "2026-12-12T14:13:00Z",
+  "checkpoint_at": "2026-12-12T14:31:04.604951+00:00",
+  "state": "Preparation completed; live service, authenticated UI, cutover, pointer and rollback acceptance remain pending",
+  "recovery_complete": false,
+  "release": "0.3.9-rc.1",
+  "frozen_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "deployment_only": true,
+  "new_candidate_version": false,
+  "scope": "Bounded local deployment recovery using unchanged exact public039 software and unchanged existing audited optional interpreter. No original requirement or release acceptance change.",
+  "requirement_ids": [
+    "ASO3-004",
+    "ASO3-006",
+    "ASO-05-04",
+    "ASO-05-06",
+    "ASO-09-02",
+    "ASO-20-04",
+    "ASO-22-02",
+    "ASO-24-02",
+    "ASO2-004"
+  ],
+  "requirement_evidence_scope": "Persistence, recovery preparation, restoration integrity and operator-access continuity only; complete paragraph acceptance and production resilience are not established.",
+  "requirement_statuses_preserved": {
+    "ASO3-004": "Verified - exercised software privacy and persistence",
+    "ASO3-006": "Partial - recorded task completion and guidance",
+    "ASO-05-04": "Partial \u00e2\u20ac\u201d Requires Acceptance Review",
+    "ASO-05-06": "Partial \u00e2\u20ac\u201d Requires Acceptance Review",
+    "ASO-09-02": "Partial \u00e2\u20ac\u201d Requires Acceptance Review",
+    "ASO-20-04": "Partial \u00e2\u20ac\u201d Requires Acceptance Review",
+    "ASO-22-02": "Partial \u00e2\u20ac\u201d Requires Acceptance Review",
+    "ASO-24-02": "Partial \u00e2\u20ac\u201d Requires Acceptance Review",
+    "ASO2-004": "Implemented - verification and publication states recorded separately"
+  },
+  "completed_milestones": {
+    "readonly_runtime": {
+      "at": "2026-12-12 T 14:15:14.233038+00:00",
+      "primary": "Unavailable on port 8787;20 records,2 tasks and valid audit count 50 preserved.",
+      "preview": "Healthy on port 8797;28 records,2 tasks and valid audit count 62 preserved.",
+      "original_keys_actor_approval_policy_pointer_unchanged": true
+    },
+    "reconciliation": {
+      "at": "2026-12-12T14:16:27.430953+00:00",
+      "original_primary_stable_records": 20,
+      "original_primary_tasks": 2,
+      "original_primary_jobs": 6,
+      "original_primary_audit": 50,
+      "all_original_records_jobs_audit_exact_in_preview": true,
+      "preview_additions": {
+        "companion_records": 8,
+        "completed_jobs": 2,
+        "audit_entries": 12
+      },
+      "merge_performed": false,
+      "unsaved_expired_previews": "Preserved as historical unconfirmed data; no action confirmed"
+    },
+    "dependency_gate": {
+      "at": "2026-12-12T14:18:31.690892+00:00",
+      "exit_code": 0,
+      "distributions_reported": 66,
+      "public_dependencies_checked": 65,
+      "findings": 0,
+      "unpublished_local_application_skips": 1,
+      "ignore_flags_used": false,
+      "existing_interpreter_unchanged": true,
+      "scope": "Installed public dependency advisory lookup; unpublished local application is not covered by that service"
+    },
+    "independent_preparation_review": {
+      "at": "2026-12-12 T 14:23:46.468491+00:00",
+      "helper_sha256": "dfc 91 da 2 b 267 dc 53612867 cba 102259 a 8167375115 a 249 ca 33412819 f 26 ac 3 d 0",
+      "success": true,
+      "initial_encoding_failure_retained": true,
+      "encoding_fix": "Explicit strict UTF-8 reads; all 66 metadata files independently parsed."
+    },
+    "actual_preparation": {
+      "at": "2026-12-12 T 14:24:27.366558+00:00",
+      "command": {
+        "shell": "PowerShell",
+        "cwd": "Product root",
+        "argv": [
+          "work/candidate-0.3.8/.venv/Scripts/python.exe",
+          "-B",
+          "runtime/checkpoints/cycle-20261212T141300Z/prepare_primary039.py",
+          "--dependency-receipt",
+          "runtime/checkpoints/cycle-20261212T141300Z/candidate039-installed-audit-public-safe.json",
+          "--dependency-sha256",
+          "a3b499e98e744a02a288c5a6da94db98c1dca295c6ca813be025870f59f6563a"
+        ],
+        "exact_shell_command_from_executor": "& 'work/candidate-0.3.8/.venv/Scripts/python.exe' -B 'runtime/checkpoints/cycle-20261212T141300Z/prepare_primary039.py' --dependency-receipt 'runtime/checkpoints/cycle-20261212T141300Z/candidate039-installed-audit-public-safe.json' --dependency-sha256 a3b499e98e744a02a288c5a6da94db98c1dca295c6ca813be025870f59f6563a",
+        "executor_confirmed": true,
+        "exit_code": 0,
+        "wall_seconds": 9.16
+      },
+      "archive_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+      "archive_entries": 1250,
+      "archive_uncompressed_bytes": 67416873,
+      "source_manifest_files_verified": 1249,
+      "source_target": "Dedicated039p1212/airspace-operations",
+      "runtime_target": "Dedicated039d1212",
+      "snapshot_source": "Live separate 0.3.9 preview with 28 records; consistent SQLite online backup, no merge.",
+      "staged_state": {
+        "records": 28,
+        "tasks": 2,
+        "jobs": {
+          "Completed": 8
+        },
+        "audit_count": 62,
+        "audit_valid": true
+      },
+      "separate_original_primary20_backup_verified": true,
+      "original_primary_and_preview_databases_keys_objects_sources_unchanged": true,
+      "optional_interpreter_metadata_unchanged": true,
+      "disk_free_after": 223080448,
+      "minimum_remaining_bytes": 209715200,
+      "service_or_pointer_changes": false
+    },
+    "public_continuity": {
+      "at": "2026-12-12T14:16:18.491645+00:00",
+      "success": true,
+      "github_main": "b6ab4f9306d6d30f377f9b1d41888fcef7484cca",
+      "frozen_tag_source_unchanged": true,
+      "all9release_asset_metadata_match_prior_independent_download": true,
+      "fresh_full_zip_download": false,
+      "fresh_full_asset_tree_download": false,
+      "hf_model_dataset_space_heads_and_current_authored_copy": "Independently checked unchanged at039",
+      "site": "Retained public038page; prepared039update remains security-blocked",
+      "scope": "Fresh anonymous main/tag/release-asset metadata, exact HF heads/cards/current Space root and retained038Site page. No fullZIP or fullasset-tree redownload, native Site version lookup, authentication, runtime or working-tree action."
+    }
+  },
+  "pending_acceptance_gates": [
+    {
+      "gate": "Temporary8799service",
+      "state": "Pending actual root-owned launch/verification receipt",
+      "required": "Exact source/PYTHONPATH, runtime/DB, companion1.4, server actor/tenant/approval/offline environment, current native process family, listener and worker heartbeat attestation"
+    },
+    {
+      "gate": "Authenticated browser/API/persistence",
+      "state": "Pending",
+      "required": "Actual operator sign-in/history/tasks at staged service; verify actor/tenant permissions, original tasks and28record baseline. Reconcile only actual expected session/login-audit deltas; no task confirmation/model generation"
+    },
+    {
+      "gate": "Controlled8787cutover",
+      "state": "Pending",
+      "required": "Stop only newly owned staging family with freshly bound kernel identities; revalidate source/data/policy/key/free-space and vacant8787. Keep preview8797 unchanged"
+    },
+    {
+      "gate": "Ownership pointer",
+      "state": "Pending",
+      "required": "Reviewed current recovery manifest and rollback record; atomic pointer update only after actual primary health/process/API/data gates. Never reuse historical PIDs/mains"
+    },
+    {
+      "gate": "Rollback acceptance",
+      "state": "Pending",
+      "required": "Verify restoration/key/audit/object baseline and current owned stop/restart controls; preserve original20backup, livepreview28 and any new sessions/audits separately. No overwrite, silent downgrade or merge"
+    }
+  ],
+  "evidence": {
+    "primary039-prepared-public-safe.json": {
+      "checkpoint_receipt": "primary039-prepared-public-safe.json",
+      "sha256": "c626448088da099f47d3b56927c8ad6088e407032efed77c397ba94cfd1e6c8b"
+    },
+    "primary039-preparation-independent-review-public-safe.json": {
+      "checkpoint_receipt": "primary039-preparation-independent-review-public-safe.json",
+      "sha256": "6a8b7b1f9ea24b3bd8d6b77caf9b95f554fbe54df05bd0546d13dadc76933b7c"
+    },
+    "primary-preview-reconciliation-public-safe.json": {
+      "checkpoint_receipt": "primary-preview-reconciliation-public-safe.json",
+      "sha256": "773133ea0bb21ac58615253bdfe218c4039e30da4b75cd790472f60741c2da11"
+    },
+    "candidate039-installed-audit-public-safe.json": {
+      "checkpoint_receipt": "candidate039-installed-audit-public-safe.json",
+      "sha256": "a3b499e98e744a02a288c5a6da94db98c1dca295c6ca813be025870f59f6563a"
+    },
+    "public-destinations-readonly-public-safe.json": {
+      "checkpoint_receipt": "public-destinations-readonly-public-safe.json",
+      "sha256": "d864d3a6dde31a1688f74d58755bac375577818b92da0c57229888e981b4919c"
+    },
+    "all-table-preservation-public-safe.json": {
+      "checkpoint_receipt": "all-table-preservation-public-safe.json",
+      "sha256": "e34d77fa2bb40ec021e4c44961a88841f2279244cd0c7becfa23c9e38fca67ed"
+    },
+    "recovery-readonly-summary-public-safe.json": {
+      "checkpoint_receipt": "recovery-readonly-summary-public-safe.json",
+      "sha256": "b8d637815a046f4d4d465972eab9c9e9e72871f11ca0d320fe563bff912cf2d8"
+    }
+  },
+  "public_receipt_attachment": "Current private checkpoint retains actual signed-off receipts. New public-safe evidence copies and installed_primary ledger update await final gate receipts. No pending result is inferred.",
+  "preservation": {
+    "original_requirement_rows": 198,
+    "all198texts_and_statuses_unchanged": true,
+    "root_and_canonical_original_text_statuses_match": true,
+    "specification_and_csv_sha256": {
+      "root": {
+        "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+        "REQUIREMENTS_TRACEABILITY.csv": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a"
+      },
+      "canonical": {
+        "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+        "REQUIREMENTS_TRACEABILITY.csv": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7"
+      }
+    },
+    "prior_root_canonical_evidence_cell_differences": "Twelve historical test-evidence cells remain distinct; neither CSV byte set was overwritten",
+    "source_and_release_assets_unchanged": true,
+    "old_releases_models_datasets_reserved_artwork_rights_preserved": true,
+    "preview8797_untouched": true
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "task_confirmations": 0,
+  "operational_actions": 0,
+  "aircraft_commands": 0,
+  "external_messages_or_purchases": 0,
+  "new_model_quality_or_training_claims": false,
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "all_five_destinations_complete_at_039": false,
+  "continuation": "Within this 45 minute cycle and zero new model calls, root must finish actual staged service, current process identity, authenticated browser and persistent-state proof before controlled cutover to port 8787, pointer update and rollback acceptance. Retain all failed attempts and original/preview copies. Whole-Site framework security remediation remains separately scoped; do not waive 37 findings, including 3 critical entries, or publish the prepared page.",
+  "retrospective": "Exact-public source and consistent latest real work were prepared without altering either original runtime, optional interpreter or ownership pointer. The independent review caught a Windows default-encoding defect before execution; its failure and strict UTF-8 correction remain recorded. Successful preparation does not establish service recovery or operational acceptance."
+}

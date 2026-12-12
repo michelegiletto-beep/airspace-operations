@@ -1,0 +1,247 @@
+{
+  "cycle_id": "2026-12-12T201807Z-recovery-continuation",
+  "triggered_at": "2026-12-12T20:18:07Z",
+  "checkpoint_at": "2026-12-12T20:28:44.156550+00:00",
+  "deadline_utc": "2026-12-12T21:03:00Z",
+  "state": "Bounded controlled primary deployment recovery verified; Site security and original/operational acceptance remain separate",
+  "recovery_complete": true,
+  "release": "0.3.9-rc.1",
+  "frozen_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "deployment_only": true,
+  "new_candidate_version": false,
+  "prior_cycle": "improvement/cycles/2026-12-12T141300Z-primary-recovery.json",
+  "prior_cycle_preserved_sha256": "393557928c03b765234ae9aca2c96b70e641cccb0909429a7e3a974d96b2dcc6",
+  "interruption": {
+    "cause": "The 14:13 cycle was interrupted by a usage limit after actual primary browser/data proof; CAS had not executed.",
+    "exact_interruption_timestamp_recorded": false,
+    "prior_cycle_not_marked_complete": true,
+    "compression_executed": false,
+    "automatic_recovery_or_pointer_change_inferred": false
+  },
+  "historical_actual_results": {
+    "scope": "Dated 14:13 work only; this does not establish current 20:18 availability or ownership acceptance.",
+    "preparation_at": "2026-12-12T14:24:27.366558+00:00",
+    "exact_public_source_files": 1249,
+    "source_zip_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+    "staged28record_snapshot_contains_all_original20": true,
+    "separate_original_primary_backup_verified": true,
+    "stage_browser_at": "2026-12-12T14:35:11.176391+00:00",
+    "primary_browser_at": "2026-12-12T14:38:08.474171+00:00",
+    "primary_browser_result": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+      "audit_valid": true
+    },
+    "browser_api_capture_scope": "Actual root-captured browser DOM correlated with read-only SQLite values and the prior anonymous API-boundary/startup receipt. No authenticated HTTP/network capture was performed by this verifier.",
+    "authenticated_http_network_capture_performed": false,
+    "only_actual_login_deltas": {
+      "audit": 2,
+      "sessions": 2,
+      "outbox": 2,
+      "organisation_audit_sequence": 2
+    },
+    "existing_actor_and_two_saved_tasks_verified": true,
+    "non_login_tables_unchanged": true,
+    "original_primary_and_live_preview_unchanged": true,
+    "task_confirmations": 0,
+    "model_calls": 0,
+    "training_runs": 0
+  },
+  "current_reported_state": {
+    "disk_free_reported_by_root_bytes_approx": 6150000000,
+    "disk_scope": "Root reported external free-space change; no compression/cleanup was performed by this continuation. Fresh exact disk measurement and runtime acceptance are pending receipts.",
+    "CAS_executed_at_trigger": false
+  },
+  "requirement_ids": [
+    "ASO3-004",
+    "ASO3-006",
+    "ASO-05-04",
+    "ASO-05-06",
+    "ASO-09-02",
+    "ASO-20-04",
+    "ASO-22-02",
+    "ASO-24-02",
+    "ASO2-004"
+  ],
+  "requirement_evidence_scope": "Continuation of bounded deployment recovery; no original requirement status or operational acceptance change.",
+  "preservation": {
+    "all198texts_and_statuses_preserved": true,
+    "spec_csv_and_historical_cycle_sha256": {
+      "canonical": {
+        "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+        "REQUIREMENTS_TRACEABILITY.csv": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+        "improvement/cycles/2026-12-12T141300Z-primary-recovery.json": "393557928c03b765234ae9aca2c96b70e641cccb0909429a7e3a974d96b2dcc6"
+      },
+      "root": {
+        "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+        "REQUIREMENTS_TRACEABILITY.csv": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a",
+        "improvement/cycles/2026-12-12T141300Z-primary-recovery.json": "393557928c03b765234ae9aca2c96b70e641cccb0909429a7e3a974d96b2dcc6"
+      }
+    },
+    "prior14cycle_recovery_complete_remains_false": true,
+    "frozen_releases_source_models_datasets_artwork_preserved": true,
+    "existing_optional_interpreter_not_changed": true,
+    "preview8797_retained": true
+  },
+  "evidence": {
+    "historical_primary_browser": {
+      "checkpoint_receipt": "cycle-20261212T141300Z/primary-browser-api-data-public-safe.json",
+      "sha256": "8741d6e474aaa37e5be4d2d2bc4bf55b1786a11927c4c1dc3d0d647505d4dbfb"
+    },
+    "historical_preparation": {
+      "checkpoint_receipt": "cycle-20261212T141300Z/primary039-prepared-public-safe.json",
+      "sha256": "c626448088da099f47d3b56927c8ad6088e407032efed77c397ba94cfd1e6c8b"
+    },
+    "old_unexecuted_finalizer": {
+      "bytes": 18518,
+      "sha256": "a43c0a8372b8df8976fc3ee36768409ef2971382977716dcb4221fe7c7bd4904",
+      "execution": "Not executed; requires new-cycle and freshness corrections before use"
+    },
+    "actual_final_recovery": {
+      "preparation": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-preparation-public-safe.json",
+      "stage_browser": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-historical-stage-browser-public-safe.json",
+      "recovery": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-post-promotion-current-public-safe.json",
+      "primary_browser": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-current-browser-public-safe.json",
+      "pointer": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-post-promotion-current-public-safe.json",
+      "preservation": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-post-promotion-current-public-safe.json",
+      "rollback": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-current-primary-backup-public-safe.json"
+    }
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "task_confirmations": 0,
+  "operational_actions": 0,
+  "aircraft_commands": 0,
+  "external_messages_or_purchases": 0,
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "all_five_destinations_complete_at_039": false,
+  "site_state": "Site 105 remains public at 0.3.8. The prepared 0.3.9 page remains held behind a separate framework security gate with 37 findings, including 3 critical entries. No waiver or publication is inferred.",
+  "continuation": "Within 45 active minutes in the next cycle, inspect the observed novice UI count: Tasks (1) represents one open task while two saved tasks are displayed. Propose a clear Tasks (1 open) label in a distinct new candidate. Preserve frozen 0.3.9 and all prior data, then require meaningful UI regression tests, actual browser proof and normal release gates before publication. No model call is needed for this UI wording task. Do not implement it in this recovery cycle. Whole-Site security maintenance remains separately scoped and blocked; no waiver or publication is authorized.",
+  "completed_at": "2026-12-12T20:28:44.156550+00:00",
+  "completion_scope": "This 20:18 continuation completed only after actual current verification. The interrupted 14:13 cycle remains unchanged and incomplete. No completion of all five destinations, stable release, full original specification or operational acceptance is claimed.",
+  "final_verified_milestones": {
+    "at": "2026-12-12T20:28:44.156550+00:00",
+    "semantic_gates": {
+      "preparation": {
+        "success": true,
+        "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "source_files": 1249,
+        "records": 28,
+        "tasks": 2,
+        "audit_valid": true,
+        "originals_unchanged": true,
+        "interpreter_unchanged": true
+      },
+      "stage_browser": {
+        "success": true,
+        "records": 28,
+        "tasks": 2,
+        "audit_valid": true,
+        "actor_matches": true,
+        "non_login_tables_exact": true,
+        "originals_unchanged": true,
+        "model_calls": 0,
+        "task_confirmations": 0
+      },
+      "recovery": {
+        "success": true,
+        "version": "0.3.9-rc.1",
+        "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "companion_version": "companion/1.4",
+        "port": 8787,
+        "api_healthy": true,
+        "worker_healthy": true,
+        "current_identities_verified": true,
+        "source_files": 1249,
+        "current_state_matches_historical_browser": true,
+        "model_calls": 0
+      },
+      "primary_browser": {
+        "success": true,
+        "port": 8787,
+        "records": 28,
+        "tasks": 2,
+        "audit_valid": true,
+        "current_browser_proof_success": true,
+        "existing_session_reused": true,
+        "non_login_tables_exact": true,
+        "model_calls": 0,
+        "task_confirmations": 0
+      },
+      "pointer": {
+        "success": true,
+        "updated": true,
+        "version": "0.3.9-rc.1",
+        "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "expected_previous_sha256": "121c9a98cee06e745cebf3257f2fe4820d3f4eb973f8543307a9fb0be8fa6442",
+        "current_manifest_matches": true
+      },
+      "preservation": {
+        "success": true,
+        "original_primary_unchanged": true,
+        "live_preview_unchanged": true,
+        "audit_keys_unchanged": true,
+        "actor_approval_policy_unchanged": true
+      },
+      "rollback": {
+        "success": true,
+        "accepted": true,
+        "stage_stop_identity_bound": true,
+        "original_backup_verified": true,
+        "primary_rollback_executed": false
+      }
+    },
+    "final_primary": {
+      "version": "0.3.9-rc.1",
+      "port": 8787,
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "audit_valid": true,
+      "jobs": {
+        "Completed": 8
+      }
+    },
+    "disk_free_after": 5901131776,
+    "browser_api_scope": "Actual selected current browser proof: Fresh actual root-captured DOM, anonymous loopback API, read-only SQLite, source hashes and current native process identity correlation. No authenticated HTTP network capture. Post-promotion continuation proof: Fresh actual root-captured DOM, anonymous loopback API, read-only SQLite, source hashes and current native process identity correlation. No authenticated HTTP network capture. Launch policy attestation and current native identities were checked; current process environment was not re-inspected. Snapshot restoration, verified backups and handle-bound staging stop were exercised; no postcutover primary rollback or failure drill was executed.",
+    "pointer_and_rollback_proofs_required_and_passed": true,
+    "prior14cycle_preserved_incomplete": true,
+    "source_profile_sha256": "83c67f7866c691f88fef68b170e166b2cb174fe91278a1f8920160c47916966c"
+  },
+  "pending_acceptance_gates": [
+    {
+      "gate": "Site whole-framework security remediation/publication",
+      "state": "Blocked; separately scoped; no waiver"
+    },
+    {
+      "gate": "Original/stable/operational acceptance",
+      "state": "Not accepted; unchanged"
+    }
+  ],
+  "historical_pending_gates_before_final_verification": [
+    "Fresh current native process, source, runtime, PYTHONPATH, actor policy, worker and listener checks, with 28 records, 2 tasks and valid audit 64; verify keys, objects and source preservation.",
+    "Fresh pointer/CAS review tied to the actual old pointer and immutable prepared profile; never use stale PIDs or historical recovery mains.",
+    "Actual root-owned CAS and newly verified recovery-manifest/pointer match, with original pointer backup and a verified recovery checkpoint.",
+    "Correlate the dated 14:38 browser/SQLite proof with fresh current state. Record new UI results only when actually performed.",
+    "After current checks pass, finalize only deployment metadata and evidence. Public source publication and retrieval require separate review."
+  ],
+  "pending_gates": [
+    {
+      "gate": "Site whole-framework security remediation/publication",
+      "state": "Blocked; separately scoped; no waiver"
+    },
+    {
+      "gate": "Original/stable/operational acceptance",
+      "state": "Not accepted; unchanged"
+    }
+  ],
+  "public_receipt_attachment": "Reviewed preparation, staging, current primary browser/API/data, pointer, preservation and recovery-checkpoint summaries are attached with explicit path-redaction notices. Private originals remain preserved.",
+  "retrospective": " Actual current primary identity, browser/data and pointer checks passed as recorded in the reviewed receipts. A verified recovery checkpoint and reviewed engineering recovery plan were retained; no postcutover primary rollback or failure drill ran. The exact public software and existing interpreter were reused, with no model call, training, task confirmation or operational action. The 14:13 usage-limit interruption and its dated UI proof remain historical; only this 20:18 continuation records current completion. This metadata commit has no claimed self-hash or independent public retrieval."
+}

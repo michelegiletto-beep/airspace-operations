@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-12T14:38:08.474171+00:00",
+  "success": true,
+  "profile_sha256": "83c67f7866c691f88fef68b170e166b2cb174fe91278a1f8920160c47916966c",
+  "model_calls": 0,
+  "tasks_and_operational_records_unchanged": true,
+  "scope": "Actual root-captured browser DOM correlated with read-only SQLite values and the prior anonymous API-boundary/startup receipt. No authenticated HTTP/network capture was performed by this verifier.",
+  "authenticated_http_network_capture_performed": false,
+  "additional_authentications_by_verifier": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "errors": [],
+  "records_jobs_versions_users_schema_and_other_non_login_tables_exact": true,
+  "stage_snapshot_preserved_before_primary_login": true,
+  "only_login_deltas": {
+    "audit": 2,
+    "sessions": 2,
+    "outbox": 2,
+    "organisation_audit_sequence": 2
+  },
+  "existing_actor_matches_private_login_email": true,
+  "task_status_counts": {
+    "Open": 1,
+    "Completed": 1
+  },
+  "tasks_tab_open_count": 1,
+  "saved_task_total": 2,
+  "operational_records": 0,
+  "original_primary_and_live_preview_unchanged": true,
+  "objects_sources_and_original_audit_key_exact": true,
+  "prior_anonymous_api_boundary_verified": true,
+  "prior_primary_api_receipt": "primary-verification-private.json",
+  "actual_dom_files_sha256": {
+    "visible": "1dd911ddf435df2746ad6ab49dfc457dfe6528f3942ce686adead091d55f1d33",
+    "dom": "64e06812a8a80d63b14ab6fcd981eb252edc926212d37886ad4b934e8779a4b0"
+  },
+  "root_performed_actual_login_count": 2,
+  "primary_phase_additional_login_count": 1,
+  "model_attempts_or_reservations_added": 0,
+  "task_confirmations": 0,
+  "operational_acceptance": false,
+  "completed_at": "2026-12-12T14:38:08.549286+00:00",
+  "persistent_state": {
+    "records": 28,
+    "tasks": 2,
+    "audit_count": 64,
+    "jobs": {
+      "Completed": 8
+    },
+    "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+    "audit_valid": true
+  },
+  "private_task_titles_actor_ids_email_session_values_excluded": true,
+  "public_copy_redaction_notice": "Explicit public copy: private local user/home paths are redacted recursively; credential, actor/session/email values are forbidden. The exact signed-off original remains in the private checkpoint.",
+  "private_original_sha256": "8741d6e474aaa37e5be4d2d2bc4bf55b1786a11927c4c1dc3d0d647505d4dbfb"
+}

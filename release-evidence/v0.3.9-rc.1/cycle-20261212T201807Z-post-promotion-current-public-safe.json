@@ -1,0 +1,260 @@
+{
+  "at": "2026-12-12T20:28:39.453526+00:00",
+  "success": true,
+  "phase": "primary",
+  "port": 8787,
+  "scope": "Fresh actual root-captured DOM, anonymous loopback API, read-only SQLite, source hashes and current native process identity correlation. No authenticated HTTP network capture.",
+  "authenticated_http_network_capture_performed": false,
+  "model_calls": 0,
+  "authentications": 0,
+  "additional_authentications_by_verifier": 0,
+  "root_reused_existing_authenticated_session": true,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "database_writes": false,
+  "training_runs": 0,
+  "task_confirmations": 0,
+  "operational_acceptance": false,
+  "errors": [],
+  "profile_sha256": "83c67f7866c691f88fef68b170e166b2cb174fe91278a1f8920160c47916966c",
+  "ownership_sha256": "d45e9eacbe654ed97864721c958b50a458b1cd51151a28bbfde4f93510bc5ce0",
+  "historical_primary_browser_proof_sha256": "1999a3bca41d3e2c695e13286df0bfa136be205253cccb5b60fac7c1adf95590",
+  "tasks_and_operational_records_unchanged": true,
+  "all_tables_exact_historical_primary_browser_receipt": true,
+  "original_primary_and_live_preview_unchanged": true,
+  "original_backup_exact": true,
+  "all_original_rows_preserved_by_table": {
+    "audit": true,
+    "fleet_reservations": true,
+    "idempotency": true,
+    "jobs": true,
+    "outbox": true,
+    "record_versions": true,
+    "records": true,
+    "resource_locks": true,
+    "resource_reservations": true,
+    "schema_versions": true,
+    "sessions": true,
+    "sharing_agreements": true,
+    "users": true
+  },
+  "schema_exact": true,
+  "objects_sources_and_original_audit_key_exact": true,
+  "audit_key_unchanged": true,
+  "updated": true,
+  "expected_previous_sha256": "121c9a98cee06e745cebf3257f2fe4820d3f4eb973f8543307a9fb0be8fa6442",
+  "current_manifest_matches": true,
+  "current_pointer_sha256": "edbcedacc7b4b58bf658359762d5c5f47e229e1ddec4bbb6ede1d829447c6a25",
+  "current_manifest_sha256": "c407f465d102ba195fa103ba647f630c8b6a278b6ab575b6a875cc4295068c7e",
+  "previous_pointer_bytes_preserved": true,
+  "previous_manifest_bytes_preserved": true,
+  "version": "0.3.9-rc.1",
+  "rollback_checkpoint_prepared": true,
+  "primary_rollback_executed": false,
+  "rollback_requires_fresh_identity_bound_plan": true,
+  "fresh_current_backup_exact": true,
+  "fresh_backup_database_sha256": "eff5ca528ac76a76a6fcc3a539a4faee12854d5be3b7cda8d384b39baf249e47",
+  "source_actual_file_total": 1250,
+  "source_exact_member_set": true,
+  "source_reparse_points": 0,
+  "source_files_verified": 1249,
+  "source_differences": [],
+  "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "release_provenance_sha256": "acab15235ef7e66644507ed1d701af84ab0f3d535fa5f5635abe28e5f76a705e",
+  "source_assistant_sha256": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e",
+  "companion_policy": "companion/1.4",
+  "installed_assistant_matches_source": true,
+  "interpreter_metadata_matches": true,
+  "installed_distributions": 66,
+  "metadata_scope": "Interpreter/pyvenv and all distribution METADATA/RECORD hashes; not a full package-payload attestation",
+  "actor_and_approval_policy_unchanged": true,
+  "current_process_environment_reinspected": false,
+  "launch_actor_policy_attestation_preserved": true,
+  "current_owned_identities_match": true,
+  "primary_owned_process_count": 4,
+  "preview_owned_process_count": 4,
+  "stage_8799_absent": true,
+  "api": [
+    {
+      "port": 8787,
+      "path": "/api/v1/health",
+      "status": 200,
+      "expected_status": 200,
+      "authenticated": false,
+      "health": {
+        "version": "0.3.9-rc.1",
+        "status": "ok",
+        "deployment_profile": "sqlite-portable",
+        "operational_acceptance": false
+      }
+    },
+    {
+      "port": 8787,
+      "path": "/api/v1/me",
+      "status": 401,
+      "expected_status": 401,
+      "authenticated": false
+    },
+    {
+      "port": 8787,
+      "path": "/api/v1/companion/tasks",
+      "status": 401,
+      "expected_status": 401,
+      "authenticated": false
+    },
+    {
+      "port": 8787,
+      "path": "/api/v1/companion/catalog",
+      "status": 401,
+      "expected_status": 401,
+      "authenticated": false
+    },
+    {
+      "port": 8787,
+      "path": "/",
+      "status": 200,
+      "expected_status": 200,
+      "authenticated": false,
+      "exact_built_index": true
+    },
+    {
+      "port": 8797,
+      "path": "/api/v1/health",
+      "status": 200,
+      "expected_status": 200,
+      "authenticated": false,
+      "health": {
+        "version": "0.3.9-rc.1",
+        "status": "ok",
+        "deployment_profile": "sqlite-portable",
+        "operational_acceptance": false
+      }
+    },
+    {
+      "port": 8797,
+      "path": "/api/v1/me",
+      "status": 401,
+      "expected_status": 401,
+      "authenticated": false
+    },
+    {
+      "port": 8797,
+      "path": "/api/v1/companion/tasks",
+      "status": 401,
+      "expected_status": 401,
+      "authenticated": false
+    },
+    {
+      "port": 8797,
+      "path": "/api/v1/companion/catalog",
+      "status": 401,
+      "expected_status": 401,
+      "authenticated": false
+    },
+    {
+      "port": 8797,
+      "path": "/",
+      "status": 200,
+      "expected_status": 200,
+      "authenticated": false,
+      "exact_built_index": true
+    }
+  ],
+  "databases_unchanged_during_check": true,
+  "previous_pointer_sha256": "121c9a98cee06e745cebf3257f2fe4820d3f4eb973f8543307a9fb0be8fa6442",
+  "current_browser_proof_success": true,
+  "task_status_counts": {
+    "Open": 1,
+    "Completed": 1
+  },
+  "saved_task_total": 2,
+  "tasks_tab_open_count": 1,
+  "operational_records": 0,
+  "actual_dom_files_sha256": {
+    "visible": "007d79f383cb8f33f138728d88474be17dcbe44bd553f9b7f66085024dd4739a",
+    "dom": "439628b79e2510db55f188927d9339f9927ad8d73f49ef130f795e05d9525e6b"
+  },
+  "current_browser_correlates_to_historical_actual_two_login_proof": true,
+  "additional_login_events_since_1438": 0,
+  "model_attempts_or_reservations_added": 0,
+  "task_state_changes": 0,
+  "disk_free_bytes": 5901131776,
+  "compression_executed": false,
+  "completed_at": "2026-12-12T20:28:44.156550+00:00",
+  "persistent_state": {
+    "records": 28,
+    "tasks": 2,
+    "audit_count": 64,
+    "jobs": {
+      "Completed": 8
+    },
+    "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+    "audit_valid": true
+  },
+  "preserved_database_states": {
+    "primary": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+      "audit_valid": true
+    },
+    "preview": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 62,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "34bb2a3993164905aa318badd22235c1eeb0e6549a284781a93a86e5379d84ab",
+      "audit_valid": true
+    },
+    "original_primary": {
+      "records": 20,
+      "tasks": 2,
+      "audit_count": 50,
+      "jobs": {
+        "Completed": 6
+      },
+      "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+      "audit_valid": true
+    },
+    "original_backup": {
+      "records": 20,
+      "tasks": 2,
+      "audit_count": 50,
+      "jobs": {
+        "Completed": 6
+      },
+      "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+      "audit_valid": true
+    },
+    "fresh_current_backup": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+      "audit_valid": true
+    }
+  },
+  "workers": {
+    "primary": {
+      "healthy": true,
+      "age_seconds": 3.88553
+    },
+    "preview": {
+      "healthy": true,
+      "age_seconds": 0.778236
+    }
+  },
+  "private_paths_process_ids_actor_ids_email_task_titles_tokens_excluded": true,
+  "public_copy_redaction_notice": "Explicit public copy: private local user/home paths are redacted recursively; credential, actor/session/email values are forbidden. The exact signed-off original remains in the private checkpoint.",
+  "private_original_sha256": "50c509e671e6d31dbfce7273bc6b05b4acedf6316bfc0908d56871a10d652b98"
+}

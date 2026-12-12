@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-12T14:35:11.176391+00:00",
+  "success": true,
+  "profile_sha256": "83c67f7866c691f88fef68b170e166b2cb174fe91278a1f8920160c47916966c",
+  "model_calls": 0,
+  "tasks_and_operational_records_unchanged": true,
+  "scope": "Actual root-captured browser DOM correlated with read-only SQLite values and the prior anonymous API-boundary/startup receipt. No authenticated HTTP/network capture was performed by this verifier.",
+  "authenticated_http_network_capture_performed": false,
+  "additional_authentications_by_verifier": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "errors": [],
+  "records_jobs_versions_users_schema_and_other_non_login_tables_exact": true,
+  "only_login_deltas": {
+    "audit": 1,
+    "sessions": 1,
+    "outbox": 1,
+    "organisation_audit_sequence": 1
+  },
+  "existing_actor_matches_private_login_email": true,
+  "task_status_counts": {
+    "Open": 1,
+    "Completed": 1
+  },
+  "tasks_tab_open_count": 1,
+  "saved_task_total": 2,
+  "operational_records": 0,
+  "original_primary_and_live_preview_unchanged": true,
+  "objects_sources_and_original_audit_key_exact": true,
+  "prior_anonymous_api_boundary_verified": true,
+  "prior_stage_api_receipt": "stage-verification-private.json",
+  "actual_dom_files_sha256": {
+    "visible": "ede53396f4d344231e02847afb758732e7758a1aec9e39ea70b1222d6eb6e6c8",
+    "dom": "d9aecb4728fd3a29fe981c63b81f38ba2757b6466f99cf0c72d9464c5777a8da"
+  },
+  "root_performed_actual_login_count": 1,
+  "model_attempts_or_reservations_added": 0,
+  "task_confirmations": 0,
+  "operational_acceptance": false,
+  "completed_at": "2026-12-12T14:35:11.246968+00:00",
+  "persistent_state": {
+    "records": 28,
+    "tasks": 2,
+    "audit_count": 63,
+    "jobs": {
+      "Completed": 8
+    },
+    "all_tables_sha256": "8fafaa6722e42f957a17f8d9c49fec064856338f1f7105ce8212e5942e3bc7cc",
+    "audit_valid": true
+  },
+  "private_task_titles_actor_ids_email_session_values_excluded": true,
+  "public_copy_redaction_notice": "Explicit public copy: private local user/home paths are redacted recursively; credential, actor/session/email values are forbidden. The exact signed-off original remains in the private checkpoint.",
+  "private_original_sha256": "60ed0f2aac7126fa527eae6b4d457973db0cc8b5f9493df9d3abd4e1c6d3409a"
+}

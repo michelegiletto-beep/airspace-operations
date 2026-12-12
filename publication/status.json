@@ -266,41 +266,81 @@
     }
   ],
   "installed_primary": {
-    "version": "0.3.7-rc.1",
-    "source_commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
-    "records_unchanged": true,
+    "version": "0.3.9-rc.1",
+    "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "companion_version": "companion/1.4",
+    "state": "Available; controlled recovery verified",
+    "available": true,
+    "current_health_verified": true,
+    "verified_at": "2026-12-12T20:28:44.156550+00:00",
+    "port": 8787,
+    "records": 28,
+    "tasks": 2,
+    "audit_count": 64,
+    "audit_valid": true,
+    "jobs": {
+      "Completed": 8
+    },
+    "source_manifest_files_verified": 1249,
+    "source_archive_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
     "actor_and_operator_policy_unchanged": true,
     "audit_key_unchanged": true,
-    "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-runtime039-current-summary-public-safe.json",
-    "previous_verified": {
-      "version": "0.3.5-rc.1",
-      "source_commit": "9eead371e8afb5d38293e35d6e4ffef588ae7951",
-      "records_unchanged": true
+    "original_primary_backup_and_live_preview_preserved": true,
+    "snapshot_origin": "Whole reconciled preview with 28 records; all original primary 20 records preserved, no merge",
+    "model_calls_this_recovery": 0,
+    "verification_scope": "Actual selected current browser proof: Fresh actual root-captured DOM, anonymous loopback API, read-only SQLite, source hashes and current native process identity correlation. No authenticated HTTP network capture. Post-promotion continuation proof: Fresh actual root-captured DOM, anonymous loopback API, read-only SQLite, source hashes and current native process identity correlation. No authenticated HTTP network capture. Launch policy attestation and current native identities were checked; current process environment was not re-inspected. Snapshot restoration, verified backups and handle-bound staging stop were exercised; no postcutover primary rollback or failure drill was executed.",
+    "current_process_environment_reinspected": false,
+    "primary_rollback_executed": false,
+    "rollback_scope": "Reviewed engineering recovery plan and verified checkpoint; snapshot restoration and handle-bound staging stop exercised. No postcutover primary rollback or failure drill ran.",
+    "hardware_and_local_inference_scope": "Existing hardware and local model profile preserved; no new generation, evaluation, training or capability claim.",
+    "evidence": {
+      "preparation": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-preparation-public-safe.json",
+      "stage_browser": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-historical-stage-browser-public-safe.json",
+      "recovery": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-post-promotion-current-public-safe.json",
+      "primary_browser": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-current-browser-public-safe.json",
+      "pointer": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-post-promotion-current-public-safe.json",
+      "preservation": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-post-promotion-current-public-safe.json",
+      "rollback": "release-evidence/v0.3.9-rc.1/cycle-20261212T201807Z-current-primary-backup-public-safe.json"
     },
-    "verification_scope": "Backend and persistent-state verification. The separate browser receipt covers only the 0.3.7 sign-in boundary; no authenticated task read was performed.",
     "previous_verified_record": {
       "version": "0.3.7-rc.1",
       "source_commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
       "records_unchanged": true,
       "actor_and_operator_policy_unchanged": true,
       "audit_key_unchanged": true,
-      "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-primary-promotion.json",
+      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-runtime039-current-summary-public-safe.json",
       "previous_verified": {
         "version": "0.3.5-rc.1",
         "source_commit": "9eead371e8afb5d38293e35d6e4ffef588ae7951",
         "records_unchanged": true
       },
-      "verification_scope": "Actual cutover, API health, worker liveness and persistent-data equivalence; no new primary browser review claimed"
+      "verification_scope": "Backend and persistent-state verification. The separate browser receipt covers only the 0.3.7 sign-in boundary; no authenticated task read was performed.",
+      "previous_verified_record": {
+        "version": "0.3.7-rc.1",
+        "source_commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+        "records_unchanged": true,
+        "actor_and_operator_policy_unchanged": true,
+        "audit_key_unchanged": true,
+        "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-primary-promotion.json",
+        "previous_verified": {
+          "version": "0.3.5-rc.1",
+          "source_commit": "9eead371e8afb5d38293e35d6e4ffef588ae7951",
+          "records_unchanged": true
+        },
+        "verification_scope": "Actual cutover, API health, worker liveness and persistent-data equivalence; no new primary browser review claimed"
+      },
+      "state": "Unavailable; preserved database verified",
+      "current_health_verified": true,
+      "promoted_to_038": false,
+      "verified_at": "2026-11-21T15:18:25.943373+00:00",
+      "available": false,
+      "records": 20,
+      "tasks": 2,
+      "audit_count": 50,
+      "primary_promoted": false
     },
-    "state": "Unavailable; preserved database verified",
-    "current_health_verified": true,
-    "promoted_to_038": false,
-    "verified_at": "2026-11-21T15:18:25.943373+00:00",
-    "available": false,
-    "records": 20,
-    "tasks": 2,
-    "audit_count": 50,
-    "primary_promoted": false
+    "primary_promoted": true,
+    "operational_acceptance": false
   },
   "local_model_calls_this_cycle": 0,
   "training_runs_this_cycle": 0,
