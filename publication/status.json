@@ -340,10 +340,57 @@
   },
   "publication_complete": false,
   "main_branch_handover": {
-    "state": "Prepared documentation handover; root owns commit and independent retrieval",
-    "software_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "state": "Independently Retrieved; actual first-handover CI passed",
+    "commit": "f1f484bfec89f8355ec64d4c339ed77b06b5775b",
+    "tree": "2a65351b1b47174d41dfbf4e0d7eb083a2505fce",
+    "frozen_release_parent": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "verified_at": "2026-12-12T08:25:15.046159+00:00",
+    "verification_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-main039-handover-independent-public-safe.json",
+    "verified_files": 30,
+    "verified_bytes": 668461,
+    "ci": {
+      "run_id": 48951974862,
+      "source_commit": "f1f484bfec89f8355ec64d4c339ed77b06b5775b",
+      "status": "completed",
+      "conclusion": "success",
+      "verified_at": "2026-12-12T08:27:05.736438+00:00",
+      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-main039-ci-completed-public-safe.json",
+      "full_software_suite": {
+        "passed": 720,
+        "skipped": 20,
+        "warnings": 3,
+        "seconds": 63.61,
+        "observed_summary": "2026-12-12T08:25:03.5886225Z 720 passed, 20 skipped, 3 warnings in 63.61s (0:01:03)"
+      },
+      "postgresql_suite": {
+        "passed": 19,
+        "skipped": 0,
+        "warnings": 1,
+        "seconds": 5.95,
+        "observed_summary": "2026-12-12T08:26:00.4098718Z 19 passed, 1 warning in 5.95s"
+      },
+      "actual_container_health": {
+        "status": "ok",
+        "version": "0.3.9-rc.1",
+        "deployment_profile": "postgresql",
+        "operational_acceptance": false
+      },
+      "actual_authenticated_worker_api": {
+        "completed_job": true,
+        "audit_valid": true,
+        "external_actions": []
+      },
+      "actual_postgresql_restoration": {
+        "postgresql_restoration_verified": true,
+        "audit_count": 2,
+        "audit_valid": true,
+        "operational_acceptance": false
+      },
+      "isolated_deployment_cleanup_passed": true,
+      "publisher_job_conclusion": "skipped"
+    },
     "software_changed": false,
-    "cycle": "improvement/cycles/2026-12-12T081025Z-release-handover.json"
+    "completion_scope": "This records the independently verified FIRST handover commit. This final metadata commit has no claimed self-hash and still requires its own separate retrieval if published."
   },
   "completion_scope": "GitHub and all three Hugging Face presentations independently retrieved at 0.3.9. Site 105 remains 0.3.8; prepared 0.3.9 Site source is security-blocked. No primary promotion or full original/stable/operational acceptance.",
   "states_reached_scope": "Software GitHub release only; destination states below remain individual",

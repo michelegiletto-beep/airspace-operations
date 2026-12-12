@@ -1,0 +1,136 @@
+{
+  "at": "2026-12-12T08:27:05.736438+00:00",
+  "success": true,
+  "scope": "Actual completed main-handover engineering run. These fresh measurements are separate from frozen039 release-source, public archive and earlier local results.",
+  "main_commit": "f1f484bfec89f8355ec64d4c339ed77b06b5775b",
+  "run_id": 48951974862,
+  "run_attempt": 1,
+  "run_url": "https://github.com/michelegiletto-beep/airspace-operations/actions/runs/48951974862",
+  "event": "push",
+  "branch": "main",
+  "status": "completed",
+  "conclusion": "success",
+  "engineering_job_id": 150561104325,
+  "engineering_job_conclusion": "success",
+  "full_software_suite": {
+    "passed": 720,
+    "skipped": 20,
+    "warnings": 3,
+    "seconds": 63.61,
+    "observed_summary": "2026-12-12T08:25:03.5886225Z 720 passed, 20 skipped, 3 warnings in 63.61s (0:01:03)"
+  },
+  "postgresql_suite": {
+    "passed": 19,
+    "skipped": 0,
+    "warnings": 1,
+    "seconds": 5.95,
+    "observed_summary": "2026-12-12T08:26:00.4098718Z 19 passed, 1 warning in 5.95s"
+  },
+  "command_statuses": [
+    {
+      "name": "Prepare isolated ephemeral configuration",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:23:47Z",
+      "completed_at": "2026-12-12T08:23:56Z"
+    },
+    {
+      "name": "Full software suite",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:23:56Z",
+      "completed_at": "2026-12-12T08:25:04Z"
+    },
+    {
+      "name": "Build actual application and spatial database containers",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:25:04Z",
+      "completed_at": "2026-12-12T08:25:31Z"
+    },
+    {
+      "name": "Reject incomplete database initialization",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:25:31Z",
+      "completed_at": "2026-12-12T08:25:33Z"
+    },
+    {
+      "name": "Start and verify container health",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:25:33Z",
+      "completed_at": "2026-12-12T08:25:50Z"
+    },
+    {
+      "name": "Actual running container worker and authenticated API",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:25:50Z",
+      "completed_at": "2026-12-12T08:25:53Z"
+    },
+    {
+      "name": "PostgreSQL extensions, concurrency and workflow isolation",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:25:53Z",
+      "completed_at": "2026-12-12T08:26:00Z"
+    },
+    {
+      "name": "Actual PostgreSQL backup and restoration",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:26:00Z",
+      "completed_at": "2026-12-12T08:26:02Z"
+    },
+    {
+      "name": "Stop this isolated verification deployment",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-12T08:26:02Z",
+      "completed_at": "2026-12-12T08:26:12Z"
+    }
+  ],
+  "incomplete_bootstrap_negative_control": {
+    "success": true,
+    "initial_sql_failure_injected": true,
+    "exact_health_exit": 2,
+    "cleanup_exit": 0,
+    "application_records_created": 0,
+    "no_published_ports": true
+  },
+  "actual_container_health": {
+    "status": "ok",
+    "version": "0.3.9-rc.1",
+    "deployment_profile": "postgresql",
+    "operational_acceptance": false
+  },
+  "actual_authenticated_worker_api": {
+    "completed_job": true,
+    "audit_valid": true,
+    "external_actions": []
+  },
+  "actual_postgresql_restoration": {
+    "postgresql_restoration_verified": true,
+    "audit_count": 2,
+    "audit_valid": true,
+    "operational_acceptance": false
+  },
+  "failure_diagnostics_skipped": true,
+  "isolated_deployment_cleanup_passed": true,
+  "publisher_job": {
+    "id": 150561877622,
+    "status": "completed",
+    "conclusion": "skipped",
+    "scope": "Main branch correctly skipped push-only release publication"
+  },
+  "decoded_job_log_sha256": "1e026b4f63d331ef422de41ca588a77e56bf317fa2e259e366463ffeaec36791",
+  "no_local_paths_or_secret_values_in_this_summary": true,
+  "workflow_reruns_requested": 0,
+  "remote_mutations": 0,
+  "model_calls": 0,
+  "primary_changed": false,
+  "operational_acceptance": false,
+  "public_copy_redaction_notice": "Public-safe completed-CI summary: local private checkpoint paths and credential values are excluded; the original signed-off private checkpoint receipt and full job logs are preserved.",
+  "private_original_sha256": "a8a4269217fd101e508954a9733f8715997cdfaedb2b89afe8dec56132694c5e"
+}

@@ -1,8 +1,8 @@
 {
   "cycle_id": "2026-12-12T081025Z-release-handover",
   "triggered_at": "2026-12-12T08:10:25Z",
-  "checkpoint_at": "2026-12-12T08:15:59.952665+00:00",
-  "state": "0.3.9 GitHub and all three Hugging Face presentations independently retrieved; Site publication security-blocked; primary unavailable with preserved data",
+  "checkpoint_at": "2026-12-12T08:31:11.343185+00:00",
+  "state": "Bounded release/documentation handover completed and independently verified; Site security and primary recovery remain explicit next actions",
   "frozen_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
   "release": "0.3.9-rc.1",
   "release_id": 478806398,
@@ -161,10 +161,69 @@
   "training_runs_this_cycle": 0,
   "primary_promoted": false,
   "all_five_destinations_complete_at_039": false,
-  "public_receipt_attachment": "All 12 named public-safe receipt copies are attached in this checkout, with explicit recursive path-redaction notices; unmodified private originals remain preserved.",
-  "retrospective": "Reconciled the completed release and three Hugging Face presentations with actual independent receipts while keeping the Site framework security failure and primary availability separate. Preserved whole prior ledgers before advancing current pointers. Historical measurements, failed harness/capture attempts and frozen release documentation remain dated rather than overwritten.",
+  "public_receipt_attachment": "The previous 12 public-safe copies remain; two explicitly redacted first-handover verification/CI receipt copies are additionally attached. Private originals remain preserved.",
+  "retrospective": "Reconciled the completed release and three Hugging Face presentations with actual independent receipts while keeping the Site framework security failure and primary availability separate. Preserved whole prior ledgers before advancing current pointers. Historical measurements, failed harness/capture attempts and frozen release documentation remain dated rather than overwritten. The first main handover f1f484bfec89f8355ec64d4c339ed77b06b5775b was independently retrieved as exactly 30 files and 668,461 bytes with no non-manifest tree changes; its actual CI run 48951974862 completed successfully: 720 software tests and 19 PostgreSQL tests passed, with actual container/API/worker, restoration and cleanup checks passed and release publication correctly skipped on main. This finalization records that first commit and does not invent a self-hash for the subsequent metadata commit.",
   "next_action": "Read this cycle, the individual publication ledger and fresh runtime/process-identity receipts. Within at most 45 active minutes and two actual local-model evaluations, first preserve and verify current source availability, backups, audit key, actor/tenant policy, database contents, process ownership and rollback before any controlled primary recovery. No model call is needed for remaining publication or recovery. GitHub and all three Hugging Face presentations are independently retrieved at 0.3.9; the sole destination gap is public Site 105 at 0.3.8. Retain its prepared 0.3.9 page, four passing checks and all 693 prior public assets. Its 37-finding dependency gate, including three critical package entries, must not be waived. Whole-Site framework security maintenance is outside the Airspace-page-only scope and needs a separately scoped increment before build/publication and exact independent retrieval. Never kill stale PIDs, run historical recovery mains, overwrite a frozen release or change the ownership pointer without a reviewed current recovery record. Verify browser/API/persistent state and rollback gates before any promotion; retain the working separate 0.3.9 preview. Preserve the original specification, all 198 requirement texts/statuses and both root/canonical CSV bytes, prior failures, all releases, source documents, model weights, datasets and reserved artwork rights. No email, human contact, purchases, aircraft commands, authority decisions, external operational actions, self-approval or expanded permissions. Record actual commands, failures, destination states and one bounded continuation.",
   "full_original_specification_accepted": false,
   "stable_release_allowed": false,
-  "operational_acceptance": false
+  "operational_acceptance": false,
+  "completed_at": "2026-12-12T08:31:11.343185+00:00",
+  "completion_scope": "Current bounded handover only. No all-five-destination completion, Site deployment, primary promotion, stable release or original/operational acceptance.",
+  "evidence": {
+    "first_main_handover": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-main039-handover-independent-public-safe.json",
+    "first_main_handover_ci": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-main039-ci-completed-public-safe.json",
+    "verified_first_handover": {
+      "state": "Independently Retrieved; actual first-handover CI passed",
+      "commit": "f1f484bfec89f8355ec64d4c339ed77b06b5775b",
+      "tree": "2a65351b1b47174d41dfbf4e0d7eb083a2505fce",
+      "frozen_release_parent": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+      "verified_at": "2026-12-12T08:25:15.046159+00:00",
+      "verification_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-main039-handover-independent-public-safe.json",
+      "verified_files": 30,
+      "verified_bytes": 668461,
+      "ci": {
+        "run_id": 48951974862,
+        "source_commit": "f1f484bfec89f8355ec64d4c339ed77b06b5775b",
+        "status": "completed",
+        "conclusion": "success",
+        "verified_at": "2026-12-12T08:27:05.736438+00:00",
+        "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-main039-ci-completed-public-safe.json",
+        "full_software_suite": {
+          "passed": 720,
+          "skipped": 20,
+          "warnings": 3,
+          "seconds": 63.61,
+          "observed_summary": "2026-12-12T08:25:03.5886225Z 720 passed, 20 skipped, 3 warnings in 63.61s (0:01:03)"
+        },
+        "postgresql_suite": {
+          "passed": 19,
+          "skipped": 0,
+          "warnings": 1,
+          "seconds": 5.95,
+          "observed_summary": "2026-12-12T08:26:00.4098718Z 19 passed, 1 warning in 5.95s"
+        },
+        "actual_container_health": {
+          "status": "ok",
+          "version": "0.3.9-rc.1",
+          "deployment_profile": "postgresql",
+          "operational_acceptance": false
+        },
+        "actual_authenticated_worker_api": {
+          "completed_job": true,
+          "audit_valid": true,
+          "external_actions": []
+        },
+        "actual_postgresql_restoration": {
+          "postgresql_restoration_verified": true,
+          "audit_count": 2,
+          "audit_valid": true,
+          "operational_acceptance": false
+        },
+        "isolated_deployment_cleanup_passed": true,
+        "publisher_job_conclusion": "skipped"
+      },
+      "software_changed": false,
+      "completion_scope": "This records the independently verified FIRST handover commit. This final metadata commit has no claimed self-hash and still requires its own separate retrieval if published."
+    }
+  }
 }
