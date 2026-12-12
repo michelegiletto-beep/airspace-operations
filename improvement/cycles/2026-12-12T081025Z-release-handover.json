@@ -1,0 +1,170 @@
+{
+  "cycle_id": "2026-12-12T081025Z-release-handover",
+  "triggered_at": "2026-12-12T08:10:25Z",
+  "checkpoint_at": "2026-12-12T08:15:59.952665+00:00",
+  "state": "0.3.9 GitHub and all three Hugging Face presentations independently retrieved; Site publication security-blocked; primary unavailable with preserved data",
+  "frozen_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "release": "0.3.9-rc.1",
+  "release_id": 478806398,
+  "run_id": 48869048368,
+  "requirement_ids": [
+    "ASO3-004",
+    "ASO3-005",
+    "ASO3-006",
+    "ASO3-009",
+    "ASO3-010",
+    "ASO3-011",
+    "ASO3-012"
+  ],
+  "requirement_evidence_scope": "Release retrieval, installation, recorded companion request and destination-specific presentation continuity only. No original or revision requirement status changes.",
+  "github": {
+    "state": "Independently Retrieved",
+    "assets": 9,
+    "source_manifest_files": 1249,
+    "archive_members": 1250,
+    "archive_bytes": 17868500,
+    "archive_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+    "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-public039-verification-summary-public-safe.json"
+  },
+  "verification": {
+    "linux_source": {
+      "passed": 720,
+      "skipped": 20
+    },
+    "linux_clean_archive": {
+      "passed": 720,
+      "skipped": 20
+    },
+    "interface_passed": 205,
+    "postgresql_passed": 19,
+    "actual_container_worker_restoration": "Passed in CI48869048368",
+    "default_windows_archive": {
+      "passed": 719,
+      "skipped": 21,
+      "warnings": 3,
+      "test_seconds": 147.41,
+      "command_seconds": 173.387,
+      "unmodified_default_verifier": true,
+      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-windows039-default-public-safe.json"
+    }
+  },
+  "huggingface": {
+    "model": {
+      "state": "Independently Retrieved",
+      "revision": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-huggingface039-model-independent-public-safe.json"
+    },
+    "dataset": {
+      "state": "Independently Retrieved",
+      "revision": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-huggingface039-dataset-independent-public-safe.json"
+    },
+    "space": {
+      "state": "Independently Retrieved",
+      "revision": "931794b7a47482267f8ae47bd0044b370c80093b",
+      "files_verified": 31,
+      "other_files_preserved": 29,
+      "changed_paths": [
+        "README.md",
+        "index.html"
+      ],
+      "authored_root_and_index_exact": true,
+      "referenced_assets": 9,
+      "retained_assets": 8,
+      "new_exact_jpeg": true,
+      "browser_visual_review_performed": false,
+      "tree_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-space-independent-public-safe.json",
+      "live_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-space-live-public-safe.json"
+    },
+    "current_heads_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-current-heads-public-safe.json",
+    "weights_dataset_rows_and_measured_results": "Unchanged and unpromoted"
+  },
+  "site": {
+    "public_version": 105,
+    "public_application_presentation": "0.3.8-rc.1",
+    "source": "afa269b12e67bbf8218f6343712dd0f12f117746",
+    "prepared_039_page": true,
+    "focused_checks_passed": 4,
+    "prior_public_assets_preserved": 693,
+    "state": "Security blocked; not saved or deployed",
+    "audit_findings": 37,
+    "critical_package_entries": 3,
+    "global_framework_upgrade": "Outside Airspace-page-only scope; no waiver or upgrade performed",
+    "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-site039-prepared-security-blocker-public-safe.json"
+  },
+  "runtime": {
+    "checked_at": "2026-12-12T08:13:11.456063+00:00",
+    "primary": {
+      "available": false,
+      "records": 20,
+      "tasks": 2,
+      "audit_entries": 50
+    },
+    "preview": {
+      "version": "0.3.9-rc.1",
+      "available": true,
+      "loopback_port": 8797,
+      "records": 28,
+      "tasks": 2,
+      "audit_entries": 62,
+      "scope": "Existing development preview, not primary promotion or a new real-record public-archive installation"
+    },
+    "database_audit_keys_and_ownership_pointer": "Unchanged",
+    "current_owned_api_and_worker_identities_match": true,
+    "process_environment_reinspected": false,
+    "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-runtime039-current-summary-public-safe.json",
+    "dependency_lookup": {
+      "public_dependencies_checked": 65,
+      "findings": 0,
+      "local_application_advisory_coverage": "Explicitly skipped: unpublished local project is outside advisory service coverage"
+    }
+  },
+  "recorded_prior_model_and_ui": {
+    "policy": "companion/1.4",
+    "actual_calls": 1,
+    "input_tokens": 579,
+    "output_tokens": 45,
+    "generation_seconds": 28.8734,
+    "load_seconds": 89.3361,
+    "task_saved": false,
+    "normal_changed_pixels": 1534,
+    "paused_changed_pixels": 0,
+    "resumed_motion": "full",
+    "scope": "Dated isolated software interaction and frame evidence, not training or a quality benchmark; initial harness/capture failures retained"
+  },
+  "post_release_documentation_errata": {
+    "file": "docs/model-administration.md",
+    "hash_locked_setup_and_restore_commands": true,
+    "policy_14_stale_capture_and_current_policy_budget_scope_corrected": true,
+    "frozen_77e_tag_zip_and_receipts": "Unchanged",
+    "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-docs-errata-public-safe.json"
+  },
+  "preservation": {
+    "protected_file_sha256": {
+      "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "REQUIREMENTS_TRACEABILITY.csv": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a",
+      "backend\\airspace\\assistant.py": "726537ce2de5dc6a4bfb54e6e7719c1a7567937726944c060f6b23fa965bf1b9",
+      "work\\candidate-0.3.9\\SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "work\\candidate-0.3.9\\REQUIREMENTS_TRACEABILITY.csv": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+      "work\\candidate-0.3.9\\backend\\airspace\\assistant.py": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e"
+    },
+    "prior_038_ledger_snapshots": {
+      "canonical": "d0098aeed6bc007e3d6cf85fd6aaedb17aed4b802f4001cd6b31b988f6e270c3",
+      "root": "d127f6a07c89514405d634ddad9a66de9cf6c65b0cf4ff90d2d1f3b168402e4c"
+    },
+    "all_198_requirement_texts_and_statuses_unchanged": true,
+    "root_and_canonical_csv_bytes_unchanged": true,
+    "frozen_038_and_039_and_older_assets_unchanged": true,
+    "reserved_artwork_source_model_and_dataset_rights_unchanged": true
+  },
+  "model_calls_this_cycle": 0,
+  "training_runs_this_cycle": 0,
+  "primary_promoted": false,
+  "all_five_destinations_complete_at_039": false,
+  "public_receipt_attachment": "All 12 named public-safe receipt copies are attached in this checkout, with explicit recursive path-redaction notices; unmodified private originals remain preserved.",
+  "retrospective": "Reconciled the completed release and three Hugging Face presentations with actual independent receipts while keeping the Site framework security failure and primary availability separate. Preserved whole prior ledgers before advancing current pointers. Historical measurements, failed harness/capture attempts and frozen release documentation remain dated rather than overwritten.",
+  "next_action": "Read this cycle, the individual publication ledger and fresh runtime/process-identity receipts. Within at most 45 active minutes and two actual local-model evaluations, first preserve and verify current source availability, backups, audit key, actor/tenant policy, database contents, process ownership and rollback before any controlled primary recovery. No model call is needed for remaining publication or recovery. GitHub and all three Hugging Face presentations are independently retrieved at 0.3.9; the sole destination gap is public Site 105 at 0.3.8. Retain its prepared 0.3.9 page, four passing checks and all 693 prior public assets. Its 37-finding dependency gate, including three critical package entries, must not be waived. Whole-Site framework security maintenance is outside the Airspace-page-only scope and needs a separately scoped increment before build/publication and exact independent retrieval. Never kill stale PIDs, run historical recovery mains, overwrite a frozen release or change the ownership pointer without a reviewed current recovery record. Verify browser/API/persistent state and rollback gates before any promotion; retain the working separate 0.3.9 preview. Preserve the original specification, all 198 requirement texts/statuses and both root/canonical CSV bytes, prior failures, all releases, source documents, model weights, datasets and reserved artwork rights. No email, human contact, purchases, aircraft commands, authority decisions, external operational actions, self-approval or expanded permissions. Record actual commands, failures, destination states and one bounded continuation.",
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false
+}

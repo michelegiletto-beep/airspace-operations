@@ -1,3 +1,11 @@
+## 12 December 2026, 08:10 UTC: remaining handover and recovery
+
+Version 0.3.9-rc.1 is published from frozen source `77e96825075280e22e5bf5cd69f4082a0e165d69`, CI 48869048368 and release 478806398. All nine GitHub assets and 1,249 source hashes were independently verified. ZIP: 17,868,500 bytes; SHA-256 `2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a`. Linux source and clean-archive suites each passed 720 tests with 20 skipped; the interface passed 205 and PostgreSQL passed 19 with actual containers, worker and restoration. The independent unmodified default Windows verifier passed 719 tests, 21 skipped and three warnings in 147.41 test seconds. These are separate measurements.
+
+GitHub and all three Hugging Face presentations are independently retrieved. Retain the prepared Site page and the failed framework security gate; Site 105 remains unchanged. Finish a controlled primary recovery only with current identities, source, backups, data/audit checks and rollback gates. No model call is needed.
+
+Read `improvement/cycles/2026-12-12T081025Z-release-handover.json` for the exact bounded continuation. Earlier plans and failures retain their scope.
+
 ## Browser verification completed, 11 December 2026 evening
 
 The final policy 1.4 source passed 719 Windows tests with 21 skipped. An actual browser request used the local model once and produced an unconfirmed personal-task preview; all earlier records and tasks are preserved. Responsive layout and keyboard focus passed the recorded checks. Normal companion frames changed 1,534 pixels in the measured region, paused frames changed none, and resume returned both canvases to full motion. The initial capture interruption is retained without claiming a proven renderer defect. Read `release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json`. Source, container, exact archive and publication gates remain separate. Earlier entries retain their timestamps and scope.

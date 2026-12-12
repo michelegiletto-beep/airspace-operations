@@ -1,0 +1,856 @@
+{
+  "at": "2026-12-12T08:12:05.634942+00:00",
+  "success": true,
+  "state": "Independently Retrieved",
+  "version": "0.3.9-rc.1",
+  "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "repo_type": "space",
+  "repository": "Magic51/system-lab-airspace-evaluation",
+  "prior_revision": "073e54c89ec3f5184dc31a412c61a641235f5858",
+  "head": "931794b7a47482267f8ae47bd0044b370c80093b",
+  "reviewed_prior_in_current_commit_history": true,
+  "changed_paths": [
+    "README.md",
+    "index.html"
+  ],
+  "complete_tree_entry_count": 33,
+  "file_count": 31,
+  "unchanged_file_count": 29,
+  "unchanged_non_target_tree_entry_count": 31,
+  "all_original_paths_preserved": true,
+  "storage_attributes_unchanged": true,
+  "all_current_file_bytes_match_git_or_lfs_identity": true,
+  "prepared_target_bytes_exact": true,
+  "checks": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1843,
+      "sha256": "56792e4e03db3ea9c98cbb0ba19814585984bbe45b0b65f18cc081411f08f6b4",
+      "git_blob_or_lfs_oid": "603b1f35556c5b9a50145c28a06523d9dcd03e75",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/.gitattributes"
+      }
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "git_blob_or_lfs_oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/LICENSE"
+      }
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 3244,
+      "sha256": "e3854731c722d7d4c680ddfaa234c556e998685dce3c3131518e4700c113b3bb",
+      "git_blob_or_lfs_oid": "c62b4a25f65676b1355091414efcd1af58f76853",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/NOTICE.md"
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 27828,
+      "sha256": "c4d2ed2ee420946886e800e455035da90104bc35f4f7312dbdaeb6174534c405",
+      "git_blob_or_lfs_oid": "0c6ea91926de871a9d324e50a58304d1d29e860a",
+      "target_matches_prepared_bytes": true,
+      "unchanged_from_prior_tree": false,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/README.md"
+      }
+    },
+    {
+      "path": "app.js",
+      "bytes": 9956,
+      "sha256": "98a23b3f43a7b9d24750bd72d3b83f4837ae7455ee1e7ea5fb1e1aa1d5d1547d",
+      "git_blob_or_lfs_oid": "47f19468bb09eddcbaeb128f3ea3a4e33d7c8326",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/app.js"
+      }
+    },
+    {
+      "path": "data/actual-ui-workflow.json",
+      "bytes": 133118,
+      "sha256": "f6e8d7927bb9ffdd6a2355e8b0f2b8a33c327155c2cb33eba03e6b6ab6ed549f",
+      "git_blob_or_lfs_oid": "f2ad495a17be4507ca2e0e39952e54622181ac57",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/data%2Factual-ui-workflow.json"
+      }
+    },
+    {
+      "path": "data/causal-comparison.json",
+      "bytes": 546869,
+      "sha256": "2c1fda31cb48b2308ee68de062957b4d9c458903de4a77000e6945079ae2eb75",
+      "git_blob_or_lfs_oid": "afe694316449bdde29dc2ce776ebbf7e91f9a97e",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/data%2Fcausal-comparison.json"
+      }
+    },
+    {
+      "path": "data/evidence.json",
+      "bytes": 39490,
+      "sha256": "b2bc32950ddd50ac1df1e4d0cacdbc6b2ee8e1ba155c1eb2f11b285c7ad9ae69",
+      "git_blob_or_lfs_oid": "530d1278986bca573cf49c65b32ad645601a4b39",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/data%2Fevidence.json"
+      }
+    },
+    {
+      "path": "data/first-causal-run.json",
+      "bytes": 129419,
+      "sha256": "52e2a1bbf7d022bbe6540c28036e8136ce0a93c707c9222848485639d4936747",
+      "git_blob_or_lfs_oid": "be6a4dd46899caca5f5c8b749e9df93d211c43eb",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/data%2Ffirst-causal-run.json"
+      }
+    },
+    {
+      "path": "data/provenance.json",
+      "bytes": 2417,
+      "sha256": "1d0e1906c5bae9a5c24bd599c23e1afb9b57e8294513a3a9b6fb23e182f479b1",
+      "git_blob_or_lfs_oid": "405e7f8df1168a2cfca24d2db00989fff260b4a0",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/data%2Fprovenance.json"
+      }
+    },
+    {
+      "path": "data/student-run.json",
+      "bytes": 18937,
+      "sha256": "de42928bb7ea440fcf2b23356479eddc47cae6c0a61839a519ea5fba14a859fb",
+      "git_blob_or_lfs_oid": "225380668002c91fd9fb79b10b4d68641bfea47a",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/data%2Fstudent-run.json"
+      }
+    },
+    {
+      "path": "index.html",
+      "bytes": 33256,
+      "sha256": "e71ae64b39adcedb7caba0de446f6ea7d8c3790cc51a9c87db651b376c2f517a",
+      "git_blob_or_lfs_oid": "c1af3545c05fbf77cb1993df22c22dabdc5cb575",
+      "target_matches_prepared_bytes": true,
+      "unchanged_from_prior_tree": false,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/index.html"
+      }
+    },
+    {
+      "path": "media/agent-orchestration-detail.jpg",
+      "bytes": 71132,
+      "sha256": "9f31e2ac3509cae278d9e3f1618eed113ce79ad2d849f0a1dcd3a0c7873befcb",
+      "git_blob_or_lfs_oid": "e81815f30f51c9335ecc4f9ebecff6a58242a375",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Fagent-orchestration-detail.jpg"
+      }
+    },
+    {
+      "path": "media/agent-orchestration.jpg",
+      "bytes": 211029,
+      "sha256": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+      "git_blob_or_lfs_oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/2ebcbdf1be38f88bd198e70edf7b56537f58bf7eee317bd64d71f04da47dd08f"
+      }
+    },
+    {
+      "path": "media/airspace-planning.jpg",
+      "bytes": 112044,
+      "sha256": "92d9ff07f5072903a0e158fdccc6d0a747298aa5475cf21db47583bbd0ff4bf4",
+      "git_blob_or_lfs_oid": "92d9ff07f5072903a0e158fdccc6d0a747298aa5475cf21db47583bbd0ff4bf4",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/c628fae7b985cbde631a2803917321e06c404a077cc0133272d33e0224e93a2c"
+      }
+    },
+    {
+      "path": "media/application-tasks.png",
+      "bytes": 424587,
+      "sha256": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+      "git_blob_or_lfs_oid": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/ac4cb92fb36aa90bc63673ed62cd54cc89a5df3079d8403823842c5de1f51733"
+      }
+    },
+    {
+      "path": "media/companion-tasks-mobile.jpg",
+      "bytes": 34227,
+      "sha256": "e2fa3b2d733158e93cfe9e7f0e78497fd8c033f0143b5e96dfe9a50daa691b4c",
+      "git_blob_or_lfs_oid": "1b3a4c9d0e9388b209420bdc42ad76798ab511a0",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Fcompanion-tasks-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/confirmation-review.jpg",
+      "bytes": 35457,
+      "sha256": "a74f0ed613b5ac341e93e841d4d7aecb488b573a7da7f2e9598741abe1000426",
+      "git_blob_or_lfs_oid": "f3e9d96c54e8d082e3b044bc3123deb979143b32",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Fconfirmation-review.jpg"
+      }
+    },
+    {
+      "path": "media/draft-continuity-mobile.jpg",
+      "bytes": 42148,
+      "sha256": "5d63ad75161e20dfa1a56c4051ee7bed7b3b6072fe2df6a3c5007d244c12205e",
+      "git_blob_or_lfs_oid": "ed80820e6abd0a74db3d9a2664adf38e56dbe805",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Fdraft-continuity-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/european-coordination.jpg",
+      "bytes": 127424,
+      "sha256": "b1ec9b92307cb53d1131497e8cded8248b31ad77067ee67ea64a924f62ae747f",
+      "git_blob_or_lfs_oid": "b1ec9b92307cb53d1131497e8cded8248b31ad77067ee67ea64a924f62ae747f",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/9a2791057f0a9f74e2b78be4c4ce733df40d858a6ddac0d1da3dedf155fe3ad0"
+      }
+    },
+    {
+      "path": "media/fleet-maintenance.jpg",
+      "bytes": 75096,
+      "sha256": "58482ca38b65d9d3dbc2691df0c0d024697f8d146600d9e82b2313ffe3acd30b",
+      "git_blob_or_lfs_oid": "16ad867170839f06874d66b1b000ed0ee561baac",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Ffleet-maintenance.jpg"
+      }
+    },
+    {
+      "path": "media/mission-control.jpg",
+      "bytes": 129906,
+      "sha256": "6d5cbebae670f90c92cc65df007132fbdf7cdd74a87c8b79c7328a8251063787",
+      "git_blob_or_lfs_oid": "6d5cbebae670f90c92cc65df007132fbdf7cdd74a87c8b79c7328a8251063787",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/ff1b6915bcb9d1bb1d564f9147e53c4cb85c18936788d612482719b4462c9ed9"
+      }
+    },
+    {
+      "path": "media/operations-permissions-mobile.jpg",
+      "bytes": 35517,
+      "sha256": "a82143bb86ed1baebff2f0518d27bb2ae826332a0b378c24786d342ab912b581",
+      "git_blob_or_lfs_oid": "31ccc2eb57137cac3fb269406993ba513296baf1",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Foperations-permissions-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/orchestration-pipeline.svg",
+      "bytes": 4561,
+      "sha256": "9c81fc6333678b94038be1b59d1844623fafa5bac8522b89cdcda43d0b60ae35",
+      "git_blob_or_lfs_oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Forchestration-pipeline.svg"
+      }
+    },
+    {
+      "path": "media/restored-tasks037.jpg",
+      "bytes": 35868,
+      "sha256": "7ddd8b4a761aaa6c7a46da90ae51fe22f0a7be0a2fdb7c623d26ad90e4edb973",
+      "git_blob_or_lfs_oid": "087d93d9059aa996a0e2d5e9950d29d68127a842",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Frestored-tasks037.jpg"
+      }
+    },
+    {
+      "path": "media/scheduling.jpg",
+      "bytes": 98935,
+      "sha256": "2bb6d9cdda1460491200a8cd9cc0c454d2760f36d3c2c02ee6824d1b36ccb8f0",
+      "git_blob_or_lfs_oid": "d3f3eefba3c19f3d44543b9c45906b47495bce9d",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Fscheduling.jpg"
+      }
+    },
+    {
+      "path": "media/task-recovery-mobile.jpg",
+      "bytes": 35896,
+      "sha256": "b5e9f44969fcf6db6a6a24ff85922a643e40b957e2884d2741549689e0287a1b",
+      "git_blob_or_lfs_oid": "09cf2f19fdcfb1d5e1ea3ce93d9f61a93cbc0065",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Ftask-recovery-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/workflow-context-mobile.jpg",
+      "bytes": 32817,
+      "sha256": "c06cc09632b4cadcae7e5e9002143beae98a780a144c6500ad60bc5d743e5102",
+      "git_blob_or_lfs_oid": "eb1ee2e39b9881c7a058c4aa7a727e26a7225949",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/media%2Fworkflow-context-mobile.jpg"
+      }
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 6735,
+      "sha256": "65cf5e3cd9171c95b5880cb8395b97ee96580a1fa8e89f5ebd538db3adf47d98",
+      "git_blob_or_lfs_oid": "608dc4ee7fbc2979176d7133072930ff6ac4a267",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/prepare.py"
+      }
+    },
+    {
+      "path": "style.css",
+      "bytes": 388,
+      "sha256": "789bfd541c9f06658ac410d968e9c39fa8c63a48a08643b36071b984c699a9f4",
+      "git_blob_or_lfs_oid": "114adf441e9032febb46bc056b2a8bb651075f0d",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/style.css"
+      }
+    },
+    {
+      "path": "styles.css",
+      "bytes": 1800,
+      "sha256": "dc8f46a91a6a685740e6d1a870508ff62d35b0a0ddece22f9fbdd834b6195d16",
+      "git_blob_or_lfs_oid": "ff545f371402cd66d21d9c12b5a859f51294c49d",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/931794b7a47482267f8ae47bd0044b370c80093b/styles.css"
+      }
+    }
+  ],
+  "trees": {
+    "prior": {
+      "data": {
+        "type": "directory",
+        "oid": "2b21fe3ae49795c89ef9e3f2b3e7d87a51db2a7e",
+        "size": 0
+      },
+      "media": {
+        "type": "directory",
+        "oid": "ddad7e6a5fade11a2502c1ebfa65cc85cd69ae2e",
+        "size": 0
+      },
+      ".gitattributes": {
+        "type": "file",
+        "oid": "603b1f35556c5b9a50145c28a06523d9dcd03e75",
+        "size": 1843
+      },
+      "LICENSE": {
+        "type": "file",
+        "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "size": 11358
+      },
+      "NOTICE.md": {
+        "type": "file",
+        "oid": "c62b4a25f65676b1355091414efcd1af58f76853",
+        "size": 3244
+      },
+      "README.md": {
+        "type": "file",
+        "oid": "ac976184f7a4b3c57730b4f47e33b71483728352",
+        "size": 22608
+      },
+      "app.js": {
+        "type": "file",
+        "oid": "47f19468bb09eddcbaeb128f3ea3a4e33d7c8326",
+        "size": 9956
+      },
+      "data/actual-ui-workflow.json": {
+        "type": "file",
+        "oid": "f2ad495a17be4507ca2e0e39952e54622181ac57",
+        "size": 133118
+      },
+      "data/causal-comparison.json": {
+        "type": "file",
+        "oid": "afe694316449bdde29dc2ce776ebbf7e91f9a97e",
+        "size": 546869
+      },
+      "data/evidence.json": {
+        "type": "file",
+        "oid": "530d1278986bca573cf49c65b32ad645601a4b39",
+        "size": 39490
+      },
+      "data/first-causal-run.json": {
+        "type": "file",
+        "oid": "be6a4dd46899caca5f5c8b749e9df93d211c43eb",
+        "size": 129419
+      },
+      "data/provenance.json": {
+        "type": "file",
+        "oid": "405e7f8df1168a2cfca24d2db00989fff260b4a0",
+        "size": 2417
+      },
+      "data/student-run.json": {
+        "type": "file",
+        "oid": "225380668002c91fd9fb79b10b4d68641bfea47a",
+        "size": 18937
+      },
+      "index.html": {
+        "type": "file",
+        "oid": "8d2de2513bdcfb5fc0656c313c8680dffc182521",
+        "size": 28653
+      },
+      "media/agent-orchestration-detail.jpg": {
+        "type": "file",
+        "oid": "e81815f30f51c9335ecc4f9ebecff6a58242a375",
+        "size": 71132
+      },
+      "media/agent-orchestration.jpg": {
+        "type": "file",
+        "oid": "f24231c6bb4cbd763ba8ca0f2e6835ed2183e976",
+        "size": 211029,
+        "lfs": {
+          "oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+          "size": 211029,
+          "pointerSize": 131
+        }
+      },
+      "media/airspace-planning.jpg": {
+        "type": "file",
+        "oid": "e45d77fda2e5d0341ecda6a1745d8b360bc668e5",
+        "size": 112044,
+        "lfs": {
+          "oid": "92d9ff07f5072903a0e158fdccc6d0a747298aa5475cf21db47583bbd0ff4bf4",
+          "size": 112044,
+          "pointerSize": 131
+        }
+      },
+      "media/application-tasks.png": {
+        "type": "file",
+        "oid": "16ecc97c0d14296e33ee369f2957bf45c0071b37",
+        "size": 424587,
+        "lfs": {
+          "oid": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+          "size": 424587,
+          "pointerSize": 131
+        }
+      },
+      "media/companion-tasks-mobile.jpg": {
+        "type": "file",
+        "oid": "1b3a4c9d0e9388b209420bdc42ad76798ab511a0",
+        "size": 34227
+      },
+      "media/confirmation-review.jpg": {
+        "type": "file",
+        "oid": "f3e9d96c54e8d082e3b044bc3123deb979143b32",
+        "size": 35457
+      },
+      "media/draft-continuity-mobile.jpg": {
+        "type": "file",
+        "oid": "ed80820e6abd0a74db3d9a2664adf38e56dbe805",
+        "size": 42148
+      },
+      "media/european-coordination.jpg": {
+        "type": "file",
+        "oid": "4023b4ad2a369d412eef135ef9295790ad4db211",
+        "size": 127424,
+        "lfs": {
+          "oid": "b1ec9b92307cb53d1131497e8cded8248b31ad77067ee67ea64a924f62ae747f",
+          "size": 127424,
+          "pointerSize": 131
+        }
+      },
+      "media/fleet-maintenance.jpg": {
+        "type": "file",
+        "oid": "16ad867170839f06874d66b1b000ed0ee561baac",
+        "size": 75096
+      },
+      "media/mission-control.jpg": {
+        "type": "file",
+        "oid": "2d3bc8a7ed00efbf5cd4a34a69f688b5bc807339",
+        "size": 129906,
+        "lfs": {
+          "oid": "6d5cbebae670f90c92cc65df007132fbdf7cdd74a87c8b79c7328a8251063787",
+          "size": 129906,
+          "pointerSize": 131
+        }
+      },
+      "media/operations-permissions-mobile.jpg": {
+        "type": "file",
+        "oid": "31ccc2eb57137cac3fb269406993ba513296baf1",
+        "size": 35517
+      },
+      "media/orchestration-pipeline.svg": {
+        "type": "file",
+        "oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+        "size": 4561
+      },
+      "media/restored-tasks037.jpg": {
+        "type": "file",
+        "oid": "087d93d9059aa996a0e2d5e9950d29d68127a842",
+        "size": 35868
+      },
+      "media/scheduling.jpg": {
+        "type": "file",
+        "oid": "d3f3eefba3c19f3d44543b9c45906b47495bce9d",
+        "size": 98935
+      },
+      "media/task-recovery-mobile.jpg": {
+        "type": "file",
+        "oid": "09cf2f19fdcfb1d5e1ea3ce93d9f61a93cbc0065",
+        "size": 35896
+      },
+      "media/workflow-context-mobile.jpg": {
+        "type": "file",
+        "oid": "eb1ee2e39b9881c7a058c4aa7a727e26a7225949",
+        "size": 32817
+      },
+      "prepare.py": {
+        "type": "file",
+        "oid": "608dc4ee7fbc2979176d7133072930ff6ac4a267",
+        "size": 6735
+      },
+      "style.css": {
+        "type": "file",
+        "oid": "114adf441e9032febb46bc056b2a8bb651075f0d",
+        "size": 388
+      },
+      "styles.css": {
+        "type": "file",
+        "oid": "ff545f371402cd66d21d9c12b5a859f51294c49d",
+        "size": 1800
+      }
+    },
+    "current": {
+      "data": {
+        "type": "directory",
+        "oid": "2b21fe3ae49795c89ef9e3f2b3e7d87a51db2a7e",
+        "size": 0
+      },
+      "media": {
+        "type": "directory",
+        "oid": "ddad7e6a5fade11a2502c1ebfa65cc85cd69ae2e",
+        "size": 0
+      },
+      ".gitattributes": {
+        "type": "file",
+        "oid": "603b1f35556c5b9a50145c28a06523d9dcd03e75",
+        "size": 1843
+      },
+      "LICENSE": {
+        "type": "file",
+        "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "size": 11358
+      },
+      "NOTICE.md": {
+        "type": "file",
+        "oid": "c62b4a25f65676b1355091414efcd1af58f76853",
+        "size": 3244
+      },
+      "README.md": {
+        "type": "file",
+        "oid": "0c6ea91926de871a9d324e50a58304d1d29e860a",
+        "size": 27828
+      },
+      "app.js": {
+        "type": "file",
+        "oid": "47f19468bb09eddcbaeb128f3ea3a4e33d7c8326",
+        "size": 9956
+      },
+      "data/actual-ui-workflow.json": {
+        "type": "file",
+        "oid": "f2ad495a17be4507ca2e0e39952e54622181ac57",
+        "size": 133118
+      },
+      "data/causal-comparison.json": {
+        "type": "file",
+        "oid": "afe694316449bdde29dc2ce776ebbf7e91f9a97e",
+        "size": 546869
+      },
+      "data/evidence.json": {
+        "type": "file",
+        "oid": "530d1278986bca573cf49c65b32ad645601a4b39",
+        "size": 39490
+      },
+      "data/first-causal-run.json": {
+        "type": "file",
+        "oid": "be6a4dd46899caca5f5c8b749e9df93d211c43eb",
+        "size": 129419
+      },
+      "data/provenance.json": {
+        "type": "file",
+        "oid": "405e7f8df1168a2cfca24d2db00989fff260b4a0",
+        "size": 2417
+      },
+      "data/student-run.json": {
+        "type": "file",
+        "oid": "225380668002c91fd9fb79b10b4d68641bfea47a",
+        "size": 18937
+      },
+      "index.html": {
+        "type": "file",
+        "oid": "c1af3545c05fbf77cb1993df22c22dabdc5cb575",
+        "size": 33256
+      },
+      "media/agent-orchestration-detail.jpg": {
+        "type": "file",
+        "oid": "e81815f30f51c9335ecc4f9ebecff6a58242a375",
+        "size": 71132
+      },
+      "media/agent-orchestration.jpg": {
+        "type": "file",
+        "oid": "f24231c6bb4cbd763ba8ca0f2e6835ed2183e976",
+        "size": 211029,
+        "lfs": {
+          "oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+          "size": 211029,
+          "pointerSize": 131
+        }
+      },
+      "media/airspace-planning.jpg": {
+        "type": "file",
+        "oid": "e45d77fda2e5d0341ecda6a1745d8b360bc668e5",
+        "size": 112044,
+        "lfs": {
+          "oid": "92d9ff07f5072903a0e158fdccc6d0a747298aa5475cf21db47583bbd0ff4bf4",
+          "size": 112044,
+          "pointerSize": 131
+        }
+      },
+      "media/application-tasks.png": {
+        "type": "file",
+        "oid": "16ecc97c0d14296e33ee369f2957bf45c0071b37",
+        "size": 424587,
+        "lfs": {
+          "oid": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+          "size": 424587,
+          "pointerSize": 131
+        }
+      },
+      "media/companion-tasks-mobile.jpg": {
+        "type": "file",
+        "oid": "1b3a4c9d0e9388b209420bdc42ad76798ab511a0",
+        "size": 34227
+      },
+      "media/confirmation-review.jpg": {
+        "type": "file",
+        "oid": "f3e9d96c54e8d082e3b044bc3123deb979143b32",
+        "size": 35457
+      },
+      "media/draft-continuity-mobile.jpg": {
+        "type": "file",
+        "oid": "ed80820e6abd0a74db3d9a2664adf38e56dbe805",
+        "size": 42148
+      },
+      "media/european-coordination.jpg": {
+        "type": "file",
+        "oid": "4023b4ad2a369d412eef135ef9295790ad4db211",
+        "size": 127424,
+        "lfs": {
+          "oid": "b1ec9b92307cb53d1131497e8cded8248b31ad77067ee67ea64a924f62ae747f",
+          "size": 127424,
+          "pointerSize": 131
+        }
+      },
+      "media/fleet-maintenance.jpg": {
+        "type": "file",
+        "oid": "16ad867170839f06874d66b1b000ed0ee561baac",
+        "size": 75096
+      },
+      "media/mission-control.jpg": {
+        "type": "file",
+        "oid": "2d3bc8a7ed00efbf5cd4a34a69f688b5bc807339",
+        "size": 129906,
+        "lfs": {
+          "oid": "6d5cbebae670f90c92cc65df007132fbdf7cdd74a87c8b79c7328a8251063787",
+          "size": 129906,
+          "pointerSize": 131
+        }
+      },
+      "media/operations-permissions-mobile.jpg": {
+        "type": "file",
+        "oid": "31ccc2eb57137cac3fb269406993ba513296baf1",
+        "size": 35517
+      },
+      "media/orchestration-pipeline.svg": {
+        "type": "file",
+        "oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+        "size": 4561
+      },
+      "media/restored-tasks037.jpg": {
+        "type": "file",
+        "oid": "087d93d9059aa996a0e2d5e9950d29d68127a842",
+        "size": 35868
+      },
+      "media/scheduling.jpg": {
+        "type": "file",
+        "oid": "d3f3eefba3c19f3d44543b9c45906b47495bce9d",
+        "size": 98935
+      },
+      "media/task-recovery-mobile.jpg": {
+        "type": "file",
+        "oid": "09cf2f19fdcfb1d5e1ea3ce93d9f61a93cbc0065",
+        "size": 35896
+      },
+      "media/workflow-context-mobile.jpg": {
+        "type": "file",
+        "oid": "eb1ee2e39b9881c7a058c4aa7a727e26a7225949",
+        "size": 32817
+      },
+      "prepare.py": {
+        "type": "file",
+        "oid": "608dc4ee7fbc2979176d7133072930ff6ac4a267",
+        "size": 6735
+      },
+      "style.css": {
+        "type": "file",
+        "oid": "114adf441e9032febb46bc056b2a8bb651075f0d",
+        "size": 388
+      },
+      "styles.css": {
+        "type": "file",
+        "oid": "ff545f371402cd66d21d9c12b5a859f51294c49d",
+        "size": 1800
+      }
+    }
+  },
+  "weights_datasets_rights_and_unlisted_files_unchanged": true,
+  "weight_bytes_downloaded_only_for_integrity": false,
+  "weights_loaded": false,
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "operational_acceptance": false,
+  "scope": "Fresh anonymous repository metadata, full current/prior immutable tree identities, current commit history and all actual current files. Model weight bytes are never imported or executed; no inference or upload.",
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

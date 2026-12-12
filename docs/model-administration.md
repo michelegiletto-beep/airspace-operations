@@ -4,10 +4,10 @@ The application remains usable without model services. BM25 retrieval and determ
 
 ## Optional local causal controller installation
 
-Start from a core installation using the release's Python 3.13 environment and private database/audit configuration. Install the separate pinned inference requirements, then explicitly download the reviewed retrieval models and controller. These commands download public model files; they do not call a hosted inference API. They are setup instructions, not a claim that a clean deployment has already executed them.
+Start from a core installation using the release's Python 3.13 environment and private database/audit configuration. Install the separate audited, hash-locked inference profile, then explicitly download the reviewed retrieval models and controller. These commands download public model files; they do not call a hosted inference API. They are setup instructions, not a claim that a clean deployment has already executed them.
 
 ```powershell
-.venv/Scripts/python.exe -m pip install -r requirements-neural.txt
+.venv/Scripts/python.exe -m pip install --require-hashes -r requirements-neural.lock.txt
 .venv/Scripts/python.exe scripts/prepare_neural.py --component encoder --component reranker
 .venv/Scripts/python.exe scripts/prepare_controller.py
 $env:PYTHONPATH="backend"
@@ -74,12 +74,12 @@ The optional standalone authenticated classification service is separate from th
 
 Keep production, training and replay stores separate. Training accepts only public, rights-cleared legal source passages in this pipeline. Do not copy customer evidence, authority correspondence, personal details or service credentials into the model package or public dataset. Source changes create impact-review tasks; they do not retrain or update weights automatically. Legal source truth remains in the versioned library.
 
-The optional runtime pins are in `requirements-neural.txt`. The original training used older local packages, as its manifest honestly records. The updated release inference environment is tested separately in `release-evidence/neural-current-environment-verification.json`; historical metrics are not rewritten as if training ran with upgraded packages.
+The optional dependency inputs are maintained in `requirements-neural.txt`; install the audited, hash-locked `requirements-neural.lock.txt` profile. The original training used older local packages, as its manifest honestly records. The updated release inference environment is tested separately in `release-evidence/neural-current-environment-verification.json`; historical metrics are not rewritten as if training ran with upgraded packages.
 
 
 ## Companion request budget
 
-The private companion commits a job-wide generation reservation before each local model service call. The declared maximum is one or two reservations across worker retries and lease recovery. Reservations are never refunded when a crash makes the outcome uncertain. A reservation is not proof that a generation completed. Older pending turns without valid accounting receive a labelled Budget Unavailable fallback; a new request requires a separate budget. Current actor, scope, lease and input checks precede each reservation. No hosted provider is enabled.
+The private companion commits a job-wide generation reservation before each local model service call. The declared maximum is one or two reservations across worker retries and lease recovery. Reservations are never refunded when a crash makes the outcome uncertain. A reservation is not proof that a generation completed. Under `companion/1.4`, pending turns captured with an older or missing policy version fail before new replies, procedure-only guidance, reservations or draft effects; send a new request under the current policy. Existing completed replies and tasks remain readable. Only current-policy requests that reach model-generation accounting can receive a labelled Budget Unavailable fallback for missing or invalid accounting; a new request requires a separate budget. Procedure-only guidance uses no model reservation. Current actor, scope, lease and input checks precede each reservation. No hosted provider is enabled.
 
 
-A core `uv sync --frozen --extra dev` can remove packages installed through the optional neural or publication profiles. Install those pinned profiles after synchronising the core environment. To restore the optional profiles, use `uv pip install --python .venv/Scripts/python.exe -r requirements-neural.lock.txt -r requirements-publication.lock.txt` on Windows, or the corresponding `.venv/bin/python` on Unix. Check the resulting dependency and model status before requesting inference. The model files themselves are separate from these Python dependencies. This behaviour was observed and the pinned profiles restored during the 0.3.1 verification; no model generation was needed.
+A core `uv sync --frozen --extra dev` can remove packages installed through the optional neural or publication profiles. Install those pinned profiles after synchronising the core environment. To restore the optional profiles, use `uv pip install --require-hashes --python .venv/Scripts/python.exe -r requirements-neural.lock.txt -r requirements-publication.lock.txt` on Windows, or the corresponding `.venv/bin/python` on Unix. Check the resulting dependency and model status before requesting inference. The model files themselves are separate from these Python dependencies. This behaviour was observed and the pinned profiles restored during the 0.3.1 verification; no model generation was needed.

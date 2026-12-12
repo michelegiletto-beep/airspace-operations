@@ -1,0 +1,69 @@
+{
+  "state": "Prepared source; Site publication blocked by failed framework dependency audit",
+  "current_public_site_version": 105,
+  "current_public_site_source": "afa269b12e67bbf8218f6343712dd0f12f117746",
+  "current_public_airspace_presentation": "0.3.8-rc.1",
+  "site_audience_preserved": "Public",
+  "new_site_version_saved": false,
+  "site_deployed": false,
+  "site_credentials_handled_by_this_subtask": false,
+  "fresh_owned_source_opening": "Root verified the existing public owner/Site and opened an exclusive checkout from the current source. An initial generic opening failure was retained before the corrected working-directory opening succeeded.",
+  "prepared_source_scope": {
+    "pages": [
+      "templates/airspace-operations.html",
+      "public/projects/airspace-operations.html"
+    ],
+    "metadata": "internal/airspace039-publication.json",
+    "focused_test": "tests/airspace-operations039.test.mjs",
+    "new_small_release_assets": 8,
+    "new_exact_media_and_capture_files": 2,
+    "zip_host": "Exact independently retrieved GitHub release; no duplicate Site ZIP",
+    "prior_public_asset_files_preserved": 693,
+    "prior_links_preserved": true,
+    "historical_0_3_8_feature_inner_bytes_preserved": true,
+    "other_projects_or_generator_modified": false,
+    "page_generator_contract": "The existing project builder copies the Airspace template verbatim; both matching source/public page files were updated, and the generator was left unchanged."
+  },
+  "source_checks": {
+    "command": "node --test tests/airspace-operations039.test.mjs",
+    "passed": 4,
+    "failed": 0,
+    "duration_ms": 904.2348,
+    "whitespace_check_passed": true
+  },
+  "prepared_copy": "Adds the actual reminder preview, companion policy 1.4 and filelock/ws application repairs, real screenshot/rights limits and exact-source verification links. It explicitly distinguishes the published Linux clean-archive result from the Windows source result and makes no independent default Windows archive success claim without that separate receipt.",
+  "separate_application_release": {
+    "version": "0.3.9-rc.1",
+    "source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "run": 48869048368,
+    "release_id": 478806398,
+    "github_assets_independently_retrieved": 9,
+    "zip_bytes": 17868500,
+    "zip_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+    "note": "The application release passed its own gates; this new Site-framework audit is a separate publication blocker and does not change frozen application artifacts."
+  },
+  "security_blocker": {
+    "audit_findings": 37,
+    "critical_package_entries": 3,
+    "high": 17,
+    "moderate": 16,
+    "low": 1,
+    "finding_receipt": "site-security-findings-public-safe.json",
+    "decision": "Do not save or deploy a new Site version and do not waive the failed gate."
+  },
+  "preserved_setup_failures_and_limits": [
+    "The Linux-bash installer invocation failed and its original output remains retained.",
+    "Root reused an existing matching dependency installation through an ignored junction; 676 dependency identity records matched the exact existing lock. This identity match is not a security pass.",
+    "No global Site dependency upgrades were performed within the Airspace-page-only scope.",
+    "The existing public Site 105 remains unchanged; source preparation is not a saved or deployed Site version.",
+    "Earlier asset, rights, model, original requirement and operational-acceptance limits remain in force."
+  ],
+  "next_bounded_scope": "Retain the prepared Airspace source and perform a separately scoped Site-framework security maintenance increment before any new Site publication. Follow the remediation proposal in the paired findings receipt; no model call is needed.",
+  "new_model_calls": 0,
+  "training_runs": 0,
+  "primary_promoted": false,
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

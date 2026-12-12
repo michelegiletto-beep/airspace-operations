@@ -1,0 +1,292 @@
+{
+  "at": "2026-12-12T08:12:07.526462+00:00",
+  "success": true,
+  "state": "Independently Retrieved",
+  "version": "0.3.9-rc.1",
+  "space_head": "931794b7a47482267f8ae47bd0044b370c80093b",
+  "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "official_runtime_info_url": "https://huggingface.co/api/spaces/Magic51/system-lab-airspace-evaluation",
+  "official_runtime_host": "https://magic51-system-lab-airspace-evaluation.static.hf.space",
+  "official_sdk": "static",
+  "official_runtime_stage": "RUNNING",
+  "pages": [
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/",
+      "bytes": 33765,
+      "raw_sha256": "d6ad4477779db2e44f4ab5c30aabf3185ec830e994e15d2aa689ffea08ee1ec2",
+      "authored_sha256": "e71ae64b39adcedb7caba0de446f6ea7d8c3790cc51a9c87db651b376c2f517a",
+      "authored_bytes_exact": true,
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/index.html",
+      "bytes": 33765,
+      "raw_sha256": "d6ad4477779db2e44f4ab5c30aabf3185ec830e994e15d2aa689ffea08ee1ec2",
+      "authored_sha256": "e71ae64b39adcedb7caba0de446f6ea7d8c3790cc51a9c87db651b376c2f517a",
+      "authored_bytes_exact": true,
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/index.html"
+        },
+        "redirects": []
+      }
+    }
+  ],
+  "both_root_and_index_authored_bytes_exact": true,
+  "strict_authored_negative_controls_passed": true,
+  "referenced_assets_verified": 9,
+  "retained_same_origin_assets_verified": 8,
+  "new_immutable_github_jpeg_verified": true,
+  "checks": [
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/styles.css",
+      "path": "styles.css",
+      "expected_bytes": 1800,
+      "expected_sha256": "dc8f46a91a6a685740e6d1a870508ff62d35b0a0ddece22f9fbdd834b6195d16",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "link",
+        "attribute": "href",
+        "value": "styles.css"
+      },
+      "verified": true,
+      "bytes": 1800,
+      "sha256": "dc8f46a91a6a685740e6d1a870508ff62d35b0a0ddece22f9fbdd834b6195d16",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/styles.css"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/michelegiletto-beep/airspace-operations/77e96825075280e22e5bf5cd69f4082a0e165d69/publication/media/0.3.9-rc.1/reminder-preview-mobile.jpg",
+      "path": "immutable039-reminder-preview-mobile.jpg",
+      "expected_bytes": 45453,
+      "expected_sha256": "6f95653a1227774fd4210e7234abdabcd0800172bff4b76ebbae8c0eb0732c4c",
+      "external_immutable_source": true,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "https://raw.githubusercontent.com/michelegiletto-beep/airspace-operations/77e96825075280e22e5bf5cd69f4082a0e165d69/publication/media/0.3.9-rc.1/reminder-preview-mobile.jpg"
+      },
+      "verified": true,
+      "bytes": 45453,
+      "sha256": "6f95653a1227774fd4210e7234abdabcd0800172bff4b76ebbae8c0eb0732c4c",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "raw.githubusercontent.com",
+          "path": "/michelegiletto-beep/airspace-operations/77e96825075280e22e5bf5cd69f4082a0e165d69/publication/media/0.3.9-rc.1/reminder-preview-mobile.jpg"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/restored-tasks037.jpg",
+      "path": "media/restored-tasks037.jpg",
+      "expected_bytes": 35868,
+      "expected_sha256": "7ddd8b4a761aaa6c7a46da90ae51fe22f0a7be0a2fdb7c623d26ad90e4edb973",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/restored-tasks037.jpg"
+      },
+      "verified": true,
+      "bytes": 35868,
+      "sha256": "7ddd8b4a761aaa6c7a46da90ae51fe22f0a7be0a2fdb7c623d26ad90e4edb973",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/media/restored-tasks037.jpg"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/confirmation-review.jpg",
+      "path": "media/confirmation-review.jpg",
+      "expected_bytes": 35457,
+      "expected_sha256": "a74f0ed613b5ac341e93e841d4d7aecb488b573a7da7f2e9598741abe1000426",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/confirmation-review.jpg"
+      },
+      "verified": true,
+      "bytes": 35457,
+      "sha256": "a74f0ed613b5ac341e93e841d4d7aecb488b573a7da7f2e9598741abe1000426",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/media/confirmation-review.jpg"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/workflow-context-mobile.jpg",
+      "path": "media/workflow-context-mobile.jpg",
+      "expected_bytes": 32817,
+      "expected_sha256": "c06cc09632b4cadcae7e5e9002143beae98a780a144c6500ad60bc5d743e5102",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/workflow-context-mobile.jpg"
+      },
+      "verified": true,
+      "bytes": 32817,
+      "sha256": "c06cc09632b4cadcae7e5e9002143beae98a780a144c6500ad60bc5d743e5102",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/media/workflow-context-mobile.jpg"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/draft-continuity-mobile.jpg",
+      "path": "media/draft-continuity-mobile.jpg",
+      "expected_bytes": 42148,
+      "expected_sha256": "5d63ad75161e20dfa1a56c4051ee7bed7b3b6072fe2df6a3c5007d244c12205e",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/draft-continuity-mobile.jpg"
+      },
+      "verified": true,
+      "bytes": 42148,
+      "sha256": "5d63ad75161e20dfa1a56c4051ee7bed7b3b6072fe2df6a3c5007d244c12205e",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/media/draft-continuity-mobile.jpg"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/task-recovery-mobile.jpg",
+      "path": "media/task-recovery-mobile.jpg",
+      "expected_bytes": 35896,
+      "expected_sha256": "b5e9f44969fcf6db6a6a24ff85922a643e40b957e2884d2741549689e0287a1b",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/task-recovery-mobile.jpg"
+      },
+      "verified": true,
+      "bytes": 35896,
+      "sha256": "b5e9f44969fcf6db6a6a24ff85922a643e40b957e2884d2741549689e0287a1b",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/media/task-recovery-mobile.jpg"
+        },
+        "redirects": []
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/application-tasks.png",
+      "path": "media/application-tasks.png",
+      "expected_bytes": 424587,
+      "expected_sha256": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/application-tasks.png"
+      },
+      "verified": true,
+      "bytes": 424587,
+      "sha256": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "us.aws.cdn.hf.co",
+          "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/ac4cb92fb36aa90bc63673ed62cd54cc89a5df3079d8403823842c5de1f51733"
+        },
+        "redirects": [
+          {
+            "status": 302,
+            "from": {
+              "scheme": "https",
+              "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+              "path": "/media/application-tasks.png"
+            },
+            "to": {
+              "scheme": "https",
+              "host": "us.aws.cdn.hf.co",
+              "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/ac4cb92fb36aa90bc63673ed62cd54cc89a5df3079d8403823842c5de1f51733"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/media/operations-permissions-mobile.jpg",
+      "path": "media/operations-permissions-mobile.jpg",
+      "expected_bytes": 35517,
+      "expected_sha256": "a82143bb86ed1baebff2f0518d27bb2ae826332a0b378c24786d342ab912b581",
+      "external_immutable_source": false,
+      "reference": {
+        "element": "img",
+        "attribute": "src",
+        "value": "media/operations-permissions-mobile.jpg"
+      },
+      "verified": true,
+      "bytes": 35517,
+      "sha256": "a82143bb86ed1baebff2f0518d27bb2ae826332a0b378c24786d342ab912b581",
+      "transport": {
+        "http_status": 200,
+        "final": {
+          "scheme": "https",
+          "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+          "path": "/media/operations-permissions-mobile.jpg"
+        },
+        "redirects": []
+      }
+    }
+  ],
+  "hosting_comparison_scope": "Only the two exactly observed pre-existing HF script/meta byte strings are removed. Changed authored text, styles or additional scripts fail comparison.",
+  "asset_transport_scope": "All original local assets remain same-origin, except the already pinned exact application-tasks.png provider CDN object. New039image is the exact reviewed immutable GitHub source JPEG; signed redirect query values are never retained.",
+  "browser_visual_review_performed": false,
+  "model_calls": 0,
+  "training_runs": 0,
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "operational_acceptance": false,
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

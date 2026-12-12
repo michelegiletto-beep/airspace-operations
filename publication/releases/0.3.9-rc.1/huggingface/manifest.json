@@ -1,0 +1,50 @@
+{
+  "version": "0.3.9-rc.1",
+  "scope": "Actual published presentation files only; no new model, data, training or promotion",
+  "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "targets": [
+    {
+      "repo_type": "model",
+      "repository": "Magic51/system-lab-airspace-shall-router",
+      "remote_path": "README.md",
+      "source_path": "publication/releases/0.3.9-rc.1/huggingface/model/README.md",
+      "bytes": 32633,
+      "sha256": "3f07538c675211b439e4eae5e6343e701a318d28970b483c3074e265ee79258b",
+      "published_head": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+      "state": "Independently Retrieved"
+    },
+    {
+      "repo_type": "dataset",
+      "repository": "Magic51/system-lab-airspace-source-annotations",
+      "remote_path": "README.md",
+      "source_path": "publication/releases/0.3.9-rc.1/huggingface/dataset/README.md",
+      "bytes": 28083,
+      "sha256": "68cf5d57223737d3683fa0863618ade193db7b4c62c1d1970f6c71e92af01b2c",
+      "published_head": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+      "state": "Independently Retrieved"
+    },
+    {
+      "repo_type": "space",
+      "repository": "Magic51/system-lab-airspace-evaluation",
+      "remote_path": "README.md",
+      "source_path": "publication/releases/0.3.9-rc.1/huggingface/space/README.md",
+      "bytes": 27828,
+      "sha256": "c4d2ed2ee420946886e800e455035da90104bc35f4f7312dbdaeb6174534c405",
+      "published_head": "931794b7a47482267f8ae47bd0044b370c80093b",
+      "state": "Independently Retrieved"
+    },
+    {
+      "repo_type": "space",
+      "repository": "Magic51/system-lab-airspace-evaluation",
+      "remote_path": "index.html",
+      "source_path": "publication/releases/0.3.9-rc.1/huggingface/space/index.html",
+      "bytes": 33256,
+      "sha256": "e71ae64b39adcedb7caba0de446f6ea7d8c3790cc51a9c87db651b376c2f517a",
+      "published_head": "931794b7a47482267f8ae47bd0044b370c80093b",
+      "state": "Independently Retrieved"
+    }
+  ],
+  "rights": "Existing third-party source/model terms and reserved artwork rights remain unchanged",
+  "system_lab_page": "Version105 and0.3.8 presentation retained; new page prepared but security gate blocked",
+  "operational_acceptance": false
+}

@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-12T02:11:22.573783+00:00",
+  "default_options_used": true,
+  "verifier_modified": false,
+  "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "archive_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+  "success": true,
+  "exit_code": 0,
+  "completed_at": "2026-12-12T02:14:15.960888+00:00",
+  "seconds": 173.387,
+  "primary_unchanged": true,
+  "preview_unchanged": true,
+  "pointer_unchanged": true,
+  "original_audit_keys_unchanged": true,
+  "model_calls": 0,
+  "service_changes": false,
+  "authentication_performed": false,
+  "primary_promoted": false,
+  "operational_acceptance": false,
+  "source_manifest_files_verified": 1249,
+  "installation_exit": 0,
+  "working_paths": {
+    "work_root": "<private-user>/AppData\\Local\\Temp",
+    "destination": "<private-user>/AppData\\Local\\Temp\\av-pu45rpok",
+    "selection": "OS temporary directory",
+    "maximum_utf16_units_including_terminator": 247,
+    "windows_legacy_budget": 260,
+    "package_suffix_budget": 160,
+    "test_suffix_budget": 200,
+    "scope": "Preflight layout budgets; actual full installation and tests still required"
+  },
+  "test_suite": {
+    "exit_code": 0,
+    "stdout": "........................................................................ [  9%]\n........................................................................ [ 19%]\n........................................................................ [ 29%]\n........................................................................ [ 38%]\n........................................................................ [ 48%]\n........................................................................ [ 58%]\n..sssssssssssssssssss..............................................s.... [ 68%]\n..............................................................s......... [ 77%]\n........................................................................ [ 87%]\n........................................................................ [ 97%]\n....................                                                     [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <private-user>/AppData\\Local\\Temp\\av-pu45rpok\\airspace-operations\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\ntests/test_dispatch.py::test_actual_assigned_pilot_and_internal_dispatch_are_distinct\ntests/test_dispatch.py::test_actual_assigned_pilot_and_internal_dispatch_are_distinct\n  <frozen importlib._bootstrap>:488: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n719 passed, 21 skipped, 3 warnings in 147.41s (0:02:27)\n",
+    "stderr": ""
+  },
+  "default_result_success": true,
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

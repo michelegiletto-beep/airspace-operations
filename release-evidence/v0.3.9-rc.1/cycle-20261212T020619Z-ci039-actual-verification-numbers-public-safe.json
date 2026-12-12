@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-12T02:13:03.838388+00:00",
+  "success": true,
+  "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "run_id": 48869048368,
+  "engineering_job_id": 150280243482,
+  "publisher_job_id": 150281973728,
+  "engineering_source_and_postgresql_log_summaries": [
+    "2026-12-11T20:29:20.9483455Z 720 passed, 20 skipped, 3 warnings in 62.46s (0:01:02)",
+    "2026-12-11T20:30:21.2108752Z 19 passed, 1 warning in 5.71s",
+    "2026-12-11T20:30:23.0519879Z {\"postgresql_restoration_verified\": true, \"audit_count\": 2, \"audit_valid\": true, \"operational_acceptance\": false}"
+  ],
+  "published_source_suite": {
+    "exit_code": 0,
+    "summary": [
+      "720 passed, 20 skipped, 27 warnings in 116.17s (0:01:56)"
+    ],
+    "receipt_elapsed_seconds": 121.081
+  },
+  "published_frontend_suite": {
+    "exit_code": 0,
+    "summary": [
+      " Test Files  27 passed (27)",
+      "      Tests  205 passed (205)"
+    ],
+    "receipt_elapsed_seconds": 19.084
+  },
+  "published_linux_archive_suite": {
+    "success": true,
+    "installation_exit": 0,
+    "summary": [
+      "720 passed, 20 skipped, 3 warnings in 91.90s (0:01:31)"
+    ],
+    "receipt_elapsed_seconds": 98.07251781600002
+  },
+  "release_gate_json_verified": true,
+  "all232_ci_software_input_hashes_match_public_zip_provenance": true,
+  "fresh_job_logs_via_connected_github": true,
+  "anonymous_job_log_reads_status": 403,
+  "warning_scope": "Warnings are preserved; source, coverage-instrumented publisher, archive and PostgreSQL numbers remain separate.",
+  "new_model_calls": 0,
+  "remote_mutations": 0,
+  "operational_acceptance": false,
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

@@ -1,0 +1,537 @@
+{
+  "at": "2026-12-12T02:20:04.437165+00:00",
+  "success": true,
+  "state": "Independently Retrieved",
+  "version": "0.3.9-rc.1",
+  "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "repo_type": "model",
+  "repository": "Magic51/system-lab-airspace-shall-router",
+  "prior_revision": "71e2db138bd2713535ed89151090467b82535bc9",
+  "head": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+  "reviewed_prior_in_current_commit_history": true,
+  "changed_paths": [
+    "README.md"
+  ],
+  "complete_tree_entry_count": 20,
+  "file_count": 19,
+  "unchanged_file_count": 18,
+  "unchanged_non_target_tree_entry_count": 19,
+  "all_original_paths_preserved": true,
+  "storage_attributes_unchanged": true,
+  "all_current_file_bytes_match_git_or_lfs_identity": true,
+  "prepared_target_bytes_exact": true,
+  "checks": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1647,
+      "sha256": "6eff29f0c1f407177e61ff4ab93cc337ec49d14ad6151283304bee8d97eed469",
+      "git_blob_or_lfs_oid": "250841ed76a978970e291962e0af9db13f341d1e",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/.gitattributes"
+      }
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "git_blob_or_lfs_oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/LICENSE"
+      }
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1071,
+      "sha256": "02bceefb0cb54543b7d2053b1f728eccc74decf418968738c8238bd047dc9877",
+      "git_blob_or_lfs_oid": "2f37112c756ef246bbd6d79a7ac977f21ed84d10",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/NOTICE"
+      }
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1750,
+      "sha256": "76fe26fde8e843c8725802e6e39ae731c5edc93f438a60c077a9cec323418024",
+      "git_blob_or_lfs_oid": "c60596442e790ca993f3845e54a168b353f223e8",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/NOTICE.md"
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 32633,
+      "sha256": "3f07538c675211b439e4eae5e6343e701a318d28970b483c3074e265ee79258b",
+      "git_blob_or_lfs_oid": "282a06a520e33e91bedbda986c86b85af9ea1298",
+      "target_matches_prepared_bytes": true,
+      "unchanged_from_prior_tree": false,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/README.md"
+      }
+    },
+    {
+      "path": "current-inference-verification.json",
+      "bytes": 5137,
+      "sha256": "0fc31a7282caefcaeaf392a9f3643b5cfc36bf2974a39671ba1b25d4b327d67f",
+      "git_blob_or_lfs_oid": "b696d14fd8c6bf172d61ef42f2608dd4fa578a84",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/current-inference-verification.json"
+      }
+    },
+    {
+      "path": "inference.py",
+      "bytes": 2322,
+      "sha256": "900c096b793d52b4bd7255d1d88d5c8a15b628464805b92acdab3584c95a30c6",
+      "git_blob_or_lfs_oid": "1e7a4ada78e5a561064438b6936963a746626fa9",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/inference.py"
+      }
+    },
+    {
+      "path": "media/agent-orchestration.jpg",
+      "bytes": 211029,
+      "sha256": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+      "git_blob_or_lfs_oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae0ebe17f4e3bd020df9908/2ebcbdf1be38f88bd198e70edf7b56537f58bf7eee317bd64d71f04da47dd08f"
+      }
+    },
+    {
+      "path": "media/companion-tasks.png",
+      "bytes": 123755,
+      "sha256": "06a07c327e53f5242085ac026901a819e447297e8fd56a4574aefa79d81f5688",
+      "git_blob_or_lfs_oid": "06a07c327e53f5242085ac026901a819e447297e8fd56a4574aefa79d81f5688",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae0ebe17f4e3bd020df9908/3b687696d724380d8ce9bb213152f369f174c446d7c8364cc2c7cd0047b19bd9"
+      }
+    },
+    {
+      "path": "media/confirmation-review.jpg",
+      "bytes": 35457,
+      "sha256": "a74f0ed613b5ac341e93e841d4d7aecb488b573a7da7f2e9598741abe1000426",
+      "git_blob_or_lfs_oid": "f3e9d96c54e8d082e3b044bc3123deb979143b32",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Fconfirmation-review.jpg"
+      }
+    },
+    {
+      "path": "media/draft-continuity-mobile.jpg",
+      "bytes": 42148,
+      "sha256": "5d63ad75161e20dfa1a56c4051ee7bed7b3b6072fe2df6a3c5007d244c12205e",
+      "git_blob_or_lfs_oid": "ed80820e6abd0a74db3d9a2664adf38e56dbe805",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Fdraft-continuity-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/operations-permissions-mobile.jpg",
+      "bytes": 35517,
+      "sha256": "a82143bb86ed1baebff2f0518d27bb2ae826332a0b378c24786d342ab912b581",
+      "git_blob_or_lfs_oid": "31ccc2eb57137cac3fb269406993ba513296baf1",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Foperations-permissions-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/orchestration-pipeline.svg",
+      "bytes": 4561,
+      "sha256": "9c81fc6333678b94038be1b59d1844623fafa5bac8522b89cdcda43d0b60ae35",
+      "git_blob_or_lfs_oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Forchestration-pipeline.svg"
+      }
+    },
+    {
+      "path": "media/restored-tasks037.jpg",
+      "bytes": 35868,
+      "sha256": "7ddd8b4a761aaa6c7a46da90ae51fe22f0a7be0a2fdb7c623d26ad90e4edb973",
+      "git_blob_or_lfs_oid": "087d93d9059aa996a0e2d5e9950d29d68127a842",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Frestored-tasks037.jpg"
+      }
+    },
+    {
+      "path": "media/task-recovery-mobile.jpg",
+      "bytes": 35896,
+      "sha256": "b5e9f44969fcf6db6a6a24ff85922a643e40b957e2884d2741549689e0287a1b",
+      "git_blob_or_lfs_oid": "09cf2f19fdcfb1d5e1ea3ce93d9f61a93cbc0065",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Ftask-recovery-mobile.jpg"
+      }
+    },
+    {
+      "path": "media/workflow-context-mobile.jpg",
+      "bytes": 32817,
+      "sha256": "c06cc09632b4cadcae7e5e9002143beae98a780a144c6500ad60bc5d743e5102",
+      "git_blob_or_lfs_oid": "eb1ee2e39b9881c7a058c4aa7a727e26a7225949",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/media%2Fworkflow-context-mobile.jpg"
+      }
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 245,
+      "sha256": "bc1cfaaec7f645ad72ee45c3dfa7a601a15a3901fa4a6abb1d491ce22baea60a",
+      "git_blob_or_lfs_oid": "719d8f4c9a8dccca8a5b1f50c796e322e2fd85fb",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/requirements.txt"
+      }
+    },
+    {
+      "path": "run.json",
+      "bytes": 18937,
+      "sha256": "de42928bb7ea440fcf2b23356479eddc47cae6c0a61839a519ea5fba14a859fb",
+      "git_blob_or_lfs_oid": "225380668002c91fd9fb79b10b4d68641bfea47a",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/545e2bd82345db37960f8274926c2dd0ede8d9d8/run.json"
+      }
+    },
+    {
+      "path": "student.safetensors",
+      "bytes": 49824,
+      "sha256": "ff96770308c96b9d96c5f8f6535576e9d791834f76291bf08fce99dcf34d6e6c",
+      "git_blob_or_lfs_oid": "ff96770308c96b9d96c5f8f6535576e9d791834f76291bf08fce99dcf34d6e6c",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae0ebe17f4e3bd020df9908/2d94c6d2f1a680c61a36d91cd8e31b2f1bfac2996ed58644837847a74eb25ca7"
+      }
+    }
+  ],
+  "trees": {
+    "prior": {
+      "media": {
+        "type": "directory",
+        "oid": "743ff8d9d1f1603964c44d92eff29f01710e5b34",
+        "size": 0
+      },
+      ".gitattributes": {
+        "type": "file",
+        "oid": "250841ed76a978970e291962e0af9db13f341d1e",
+        "size": 1647
+      },
+      "LICENSE": {
+        "type": "file",
+        "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "size": 11358
+      },
+      "NOTICE": {
+        "type": "file",
+        "oid": "2f37112c756ef246bbd6d79a7ac977f21ed84d10",
+        "size": 1071
+      },
+      "NOTICE.md": {
+        "type": "file",
+        "oid": "c60596442e790ca993f3845e54a168b353f223e8",
+        "size": 1750
+      },
+      "README.md": {
+        "type": "file",
+        "oid": "ce580e58eefef06ea4b471cd9cededae30ed5fd6",
+        "size": 27410
+      },
+      "current-inference-verification.json": {
+        "type": "file",
+        "oid": "b696d14fd8c6bf172d61ef42f2608dd4fa578a84",
+        "size": 5137
+      },
+      "inference.py": {
+        "type": "file",
+        "oid": "1e7a4ada78e5a561064438b6936963a746626fa9",
+        "size": 2322
+      },
+      "media/agent-orchestration.jpg": {
+        "type": "file",
+        "oid": "f24231c6bb4cbd763ba8ca0f2e6835ed2183e976",
+        "size": 211029,
+        "lfs": {
+          "oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+          "size": 211029,
+          "pointerSize": 131
+        }
+      },
+      "media/companion-tasks.png": {
+        "type": "file",
+        "oid": "90f5737086a2c87d19eb2ac964c5ce43c92a009f",
+        "size": 123755,
+        "lfs": {
+          "oid": "06a07c327e53f5242085ac026901a819e447297e8fd56a4574aefa79d81f5688",
+          "size": 123755,
+          "pointerSize": 131
+        }
+      },
+      "media/confirmation-review.jpg": {
+        "type": "file",
+        "oid": "f3e9d96c54e8d082e3b044bc3123deb979143b32",
+        "size": 35457
+      },
+      "media/draft-continuity-mobile.jpg": {
+        "type": "file",
+        "oid": "ed80820e6abd0a74db3d9a2664adf38e56dbe805",
+        "size": 42148
+      },
+      "media/operations-permissions-mobile.jpg": {
+        "type": "file",
+        "oid": "31ccc2eb57137cac3fb269406993ba513296baf1",
+        "size": 35517
+      },
+      "media/orchestration-pipeline.svg": {
+        "type": "file",
+        "oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+        "size": 4561
+      },
+      "media/restored-tasks037.jpg": {
+        "type": "file",
+        "oid": "087d93d9059aa996a0e2d5e9950d29d68127a842",
+        "size": 35868
+      },
+      "media/task-recovery-mobile.jpg": {
+        "type": "file",
+        "oid": "09cf2f19fdcfb1d5e1ea3ce93d9f61a93cbc0065",
+        "size": 35896
+      },
+      "media/workflow-context-mobile.jpg": {
+        "type": "file",
+        "oid": "eb1ee2e39b9881c7a058c4aa7a727e26a7225949",
+        "size": 32817
+      },
+      "requirements.txt": {
+        "type": "file",
+        "oid": "719d8f4c9a8dccca8a5b1f50c796e322e2fd85fb",
+        "size": 245
+      },
+      "run.json": {
+        "type": "file",
+        "oid": "225380668002c91fd9fb79b10b4d68641bfea47a",
+        "size": 18937
+      },
+      "student.safetensors": {
+        "type": "file",
+        "oid": "e03ea3dd27c84059d275630aa87c911a3ea9224c",
+        "size": 49824,
+        "lfs": {
+          "oid": "ff96770308c96b9d96c5f8f6535576e9d791834f76291bf08fce99dcf34d6e6c",
+          "size": 49824,
+          "pointerSize": 130
+        }
+      }
+    },
+    "current": {
+      "media": {
+        "type": "directory",
+        "oid": "743ff8d9d1f1603964c44d92eff29f01710e5b34",
+        "size": 0
+      },
+      ".gitattributes": {
+        "type": "file",
+        "oid": "250841ed76a978970e291962e0af9db13f341d1e",
+        "size": 1647
+      },
+      "LICENSE": {
+        "type": "file",
+        "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "size": 11358
+      },
+      "NOTICE": {
+        "type": "file",
+        "oid": "2f37112c756ef246bbd6d79a7ac977f21ed84d10",
+        "size": 1071
+      },
+      "NOTICE.md": {
+        "type": "file",
+        "oid": "c60596442e790ca993f3845e54a168b353f223e8",
+        "size": 1750
+      },
+      "README.md": {
+        "type": "file",
+        "oid": "282a06a520e33e91bedbda986c86b85af9ea1298",
+        "size": 32633
+      },
+      "current-inference-verification.json": {
+        "type": "file",
+        "oid": "b696d14fd8c6bf172d61ef42f2608dd4fa578a84",
+        "size": 5137
+      },
+      "inference.py": {
+        "type": "file",
+        "oid": "1e7a4ada78e5a561064438b6936963a746626fa9",
+        "size": 2322
+      },
+      "media/agent-orchestration.jpg": {
+        "type": "file",
+        "oid": "f24231c6bb4cbd763ba8ca0f2e6835ed2183e976",
+        "size": 211029,
+        "lfs": {
+          "oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+          "size": 211029,
+          "pointerSize": 131
+        }
+      },
+      "media/companion-tasks.png": {
+        "type": "file",
+        "oid": "90f5737086a2c87d19eb2ac964c5ce43c92a009f",
+        "size": 123755,
+        "lfs": {
+          "oid": "06a07c327e53f5242085ac026901a819e447297e8fd56a4574aefa79d81f5688",
+          "size": 123755,
+          "pointerSize": 131
+        }
+      },
+      "media/confirmation-review.jpg": {
+        "type": "file",
+        "oid": "f3e9d96c54e8d082e3b044bc3123deb979143b32",
+        "size": 35457
+      },
+      "media/draft-continuity-mobile.jpg": {
+        "type": "file",
+        "oid": "ed80820e6abd0a74db3d9a2664adf38e56dbe805",
+        "size": 42148
+      },
+      "media/operations-permissions-mobile.jpg": {
+        "type": "file",
+        "oid": "31ccc2eb57137cac3fb269406993ba513296baf1",
+        "size": 35517
+      },
+      "media/orchestration-pipeline.svg": {
+        "type": "file",
+        "oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+        "size": 4561
+      },
+      "media/restored-tasks037.jpg": {
+        "type": "file",
+        "oid": "087d93d9059aa996a0e2d5e9950d29d68127a842",
+        "size": 35868
+      },
+      "media/task-recovery-mobile.jpg": {
+        "type": "file",
+        "oid": "09cf2f19fdcfb1d5e1ea3ce93d9f61a93cbc0065",
+        "size": 35896
+      },
+      "media/workflow-context-mobile.jpg": {
+        "type": "file",
+        "oid": "eb1ee2e39b9881c7a058c4aa7a727e26a7225949",
+        "size": 32817
+      },
+      "requirements.txt": {
+        "type": "file",
+        "oid": "719d8f4c9a8dccca8a5b1f50c796e322e2fd85fb",
+        "size": 245
+      },
+      "run.json": {
+        "type": "file",
+        "oid": "225380668002c91fd9fb79b10b4d68641bfea47a",
+        "size": 18937
+      },
+      "student.safetensors": {
+        "type": "file",
+        "oid": "e03ea3dd27c84059d275630aa87c911a3ea9224c",
+        "size": 49824,
+        "lfs": {
+          "oid": "ff96770308c96b9d96c5f8f6535576e9d791834f76291bf08fce99dcf34d6e6c",
+          "size": 49824,
+          "pointerSize": 130
+        }
+      }
+    }
+  },
+  "weights_datasets_rights_and_unlisted_files_unchanged": true,
+  "weight_bytes_downloaded_only_for_integrity": true,
+  "weights_loaded": false,
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "operational_acceptance": false,
+  "scope": "Fresh anonymous repository metadata, full current/prior immutable tree identities, current commit history and all actual current files. Model weight bytes are never imported or executed; no inference or upload.",
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

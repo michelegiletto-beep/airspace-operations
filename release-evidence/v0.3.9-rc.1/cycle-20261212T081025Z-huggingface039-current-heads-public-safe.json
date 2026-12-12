@@ -1,0 +1,73 @@
+{
+  "at": "2026-12-12T08:12:42.472798+00:00",
+  "success": true,
+  "scope": "Fresh anonymous exact current heads and all four prepared039text files. Previous complete model/dataset tree proofs retain their own dates; current Space tree/live proof is fresh in this checkpoint.",
+  "version": "0.3.9-rc.1",
+  "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "heads": {
+    "model": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+    "dataset": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+    "space": "931794b7a47482267f8ae47bd0044b370c80093b"
+  },
+  "checks": [
+    {
+      "repo_type": "model",
+      "repository": "Magic51/system-lab-airspace-shall-router",
+      "head": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+      "matches_independently_verified_final_head": true,
+      "checks": [
+        {
+          "path": "README.md",
+          "bytes": 32633,
+          "sha256": "3f07538c675211b439e4eae5e6343e701a318d28970b483c3074e265ee79258b",
+          "matches_final_prepared_bytes": true
+        }
+      ]
+    },
+    {
+      "repo_type": "dataset",
+      "repository": "Magic51/system-lab-airspace-source-annotations",
+      "head": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+      "matches_independently_verified_final_head": true,
+      "checks": [
+        {
+          "path": "README.md",
+          "bytes": 28083,
+          "sha256": "68cf5d57223737d3683fa0863618ade193db7b4c62c1d1970f6c71e92af01b2c",
+          "matches_final_prepared_bytes": true
+        }
+      ]
+    },
+    {
+      "repo_type": "space",
+      "repository": "Magic51/system-lab-airspace-evaluation",
+      "head": "931794b7a47482267f8ae47bd0044b370c80093b",
+      "matches_independently_verified_final_head": true,
+      "checks": [
+        {
+          "path": "README.md",
+          "bytes": 27828,
+          "sha256": "c4d2ed2ee420946886e800e455035da90104bc35f4f7312dbdaeb6174534c405",
+          "matches_final_prepared_bytes": true
+        },
+        {
+          "path": "index.html",
+          "bytes": 33256,
+          "sha256": "e71ae64b39adcedb7caba0de446f6ea7d8c3790cc51a9c87db651b376c2f517a",
+          "matches_final_prepared_bytes": true
+        }
+      ]
+    }
+  ],
+  "all_four_prepared_files_exact": true,
+  "current_space_tree_receipt": "huggingface039-space-independent-public-safe.json",
+  "current_space_live_receipt": "huggingface039-space-live-public-safe.json",
+  "prior_model_full_tree_receipt": "runtime/checkpoints/cycle-20261212T020619Z/huggingface039-model-independent-public-safe.json",
+  "prior_dataset_full_tree_receipt": "runtime/checkpoints/cycle-20261212T020619Z/huggingface039-dataset-independent-public-safe.json",
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "operational_acceptance": false,
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-12T08:13:11.456063+00:00",
+  "state": "Current039 preview verified healthy; primary unavailable with preserved data",
+  "primary_available": false,
+  "preview_available": true,
+  "primary": {
+    "records": 20,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 6
+    },
+    "audit_count": 50,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+  },
+  "preview": {
+    "records": 28,
+    "tasks": 2,
+    "operational_records": 0,
+    "jobs": {
+      "Completed": 8
+    },
+    "audit_count": 62,
+    "audit_valid": true,
+    "integrity": [
+      "ok"
+    ],
+    "foreign_key_errors": 0,
+    "records_raw_sha256": "5876c820d6bbbc448fca5095f77f841fe41e1629280fe78e2d8d26918d41c6ff"
+  },
+  "primary_all_tables_match_preserved_baseline": true,
+  "preview_all_tables_match_last_ui_receipt": true,
+  "both_databases_unchanged_during_check": true,
+  "audit_keys_match_each_other_and_preserved_key": true,
+  "stale_primary_pointer_unchanged": true,
+  "current_shell_actor_and_approval_policy_matches_owned_profile": true,
+  "actual_process_environment_reinspected": false,
+  "current_owned_api_and_worker_identities_match": true,
+  "preview_source_files_checked": 48,
+  "preview_source_differences": [],
+  "source_and_installed_assistant_sha256": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e",
+  "companion_policy": "companion/1.4",
+  "api_boundaries": "Preview health200, unauthenticated me/tasks/catalog401, exact built index; primary requests fail and no primary listener is present",
+  "dependency_advisory_scope": {
+    "reported_distributions": 66,
+    "public_dependencies_checked": 65,
+    "findings": 0,
+    "skipped_local_project": [
+      {
+        "name": "system-lab-airspace-operations",
+        "skip_reason": "Dependency not found on PyPI and could not be audited: system-lab-airspace-operations (0.3.9rc1)"
+      }
+    ],
+    "clarification": "The application release is published on GitHub, but this local project distribution is not registered on PyPI and is not covered by the advisory lookup. Its source/software gates remain separate.",
+    "ignore_flags_used": false
+  },
+  "installed_versions_unchanged_since_dec11": true,
+  "key_installed_versions": {
+    "system-lab-airspace-operations": "0.3.9rc1",
+    "filelock": "4.3.0",
+    "opentelemetry-api": "1.45.2",
+    "torch": "2.14.1",
+    "transformers": "5.21.0",
+    "huggingface-hub": "2.3.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0"
+  },
+  "pip_check_exit_code": 0,
+  "new_model_calls": 0,
+  "new_authentications": 0,
+  "new_action_confirmations": 0,
+  "new_operational_records": 0,
+  "training_runs": 0,
+  "source_changes": false,
+  "packages_changed": false,
+  "service_or_pointer_changes": false,
+  "primary_promoted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "receipts": [
+    "runtime039-readonly-public-safe.json",
+    "candidate039-current-installed-audit-public-safe.json",
+    "candidate039-installed-version-continuity-public-safe.json",
+    "candidate039-pip-check.log"
+  ],
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

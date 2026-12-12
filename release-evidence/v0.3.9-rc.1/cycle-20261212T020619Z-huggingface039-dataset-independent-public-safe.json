@@ -1,0 +1,249 @@
+{
+  "at": "2026-12-12T02:20:14.305448+00:00",
+  "success": true,
+  "state": "Independently Retrieved",
+  "version": "0.3.9-rc.1",
+  "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "repo_type": "dataset",
+  "repository": "Magic51/system-lab-airspace-source-annotations",
+  "prior_revision": "2cd6f2720097592ab4aaea8fd3944a6607387b38",
+  "head": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+  "reviewed_prior_in_current_commit_history": true,
+  "changed_paths": [
+    "README.md"
+  ],
+  "complete_tree_entry_count": 8,
+  "file_count": 7,
+  "unchanged_file_count": 6,
+  "unchanged_non_target_tree_entry_count": 7,
+  "all_original_paths_preserved": true,
+  "storage_attributes_unchanged": true,
+  "all_current_file_bytes_match_git_or_lfs_identity": true,
+  "prepared_target_bytes_exact": true,
+  "checks": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2504,
+      "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb",
+      "git_blob_or_lfs_oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/datasets/Magic51/system-lab-airspace-source-annotations/4132f8bae8b14edcfdeb0a195c855418889ca67d/.gitattributes"
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 28083,
+      "sha256": "68cf5d57223737d3683fa0863618ade193db7b4c62c1d1970f6c71e92af01b2c",
+      "git_blob_or_lfs_oid": "38ed518e3a82e934ac0bd48d402738e80d9bec74",
+      "target_matches_prepared_bytes": true,
+      "unchanged_from_prior_tree": false,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/datasets/Magic51/system-lab-airspace-source-annotations/4132f8bae8b14edcfdeb0a195c855418889ca67d/README.md"
+      }
+    },
+    {
+      "path": "annotations.json.gz",
+      "bytes": 27789,
+      "sha256": "2ba4bd57c8c31b831e0d75532eb37046bfd815ca8baa973d87209fb6bb197662",
+      "git_blob_or_lfs_oid": "2ba4bd57c8c31b831e0d75532eb37046bfd815ca8baa973d87209fb6bb197662",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae0ede619d3d328810358aa/7cf1befbe554792ac539a5f2622a9968b062aeaf262c55ca786bf14e7cd49a9c"
+      }
+    },
+    {
+      "path": "dataset.jsonl.gz",
+      "bytes": 72466,
+      "sha256": "0f58b949d1e81e714976693fb01a5cfc75dbc5a2a0f3198c4873ee17c1e11948",
+      "git_blob_or_lfs_oid": "0f58b949d1e81e714976693fb01a5cfc75dbc5a2a0f3198c4873ee17c1e11948",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae0ede619d3d328810358aa/4891a2b5bba36410a1a2ff900cf22e00520c7991b12b2662e1cbe44a52de792c"
+      }
+    },
+    {
+      "path": "media/agent-orchestration.jpg",
+      "bytes": 211029,
+      "sha256": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+      "git_blob_or_lfs_oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "us.aws.cdn.hf.co",
+        "path": "/xet-bridge-us/6ae0ede619d3d328810358aa/2ebcbdf1be38f88bd198e70edf7b56537f58bf7eee317bd64d71f04da47dd08f"
+      }
+    },
+    {
+      "path": "media/orchestration-pipeline.svg",
+      "bytes": 4561,
+      "sha256": "9c81fc6333678b94038be1b59d1844623fafa5bac8522b89cdcda43d0b60ae35",
+      "git_blob_or_lfs_oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/datasets/Magic51/system-lab-airspace-source-annotations/4132f8bae8b14edcfdeb0a195c855418889ca67d/media%2Forchestration-pipeline.svg"
+      }
+    },
+    {
+      "path": "source-change-log.json",
+      "bytes": 700,
+      "sha256": "8cdfa3610cde9ab287a353f7c1ec627c005cd3a3ae956d57db6c939b47e75dce",
+      "git_blob_or_lfs_oid": "16cd94e4d694df790c9a145f10a6c18022737729",
+      "target_matches_prepared_bytes": null,
+      "unchanged_from_prior_tree": true,
+      "verified": true,
+      "transport": {
+        "scheme": "https",
+        "host": "huggingface.co",
+        "path": "/api/resolve-cache/datasets/Magic51/system-lab-airspace-source-annotations/4132f8bae8b14edcfdeb0a195c855418889ca67d/source-change-log.json"
+      }
+    }
+  ],
+  "trees": {
+    "prior": {
+      "media": {
+        "type": "directory",
+        "oid": "f05ee46e91ddde2f5413e45bf32831a88eafdf53",
+        "size": 0
+      },
+      ".gitattributes": {
+        "type": "file",
+        "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+        "size": 2504
+      },
+      "README.md": {
+        "type": "file",
+        "oid": "691897b62f9bca46df8734d06aef0a5540d0b035",
+        "size": 22860
+      },
+      "annotations.json.gz": {
+        "type": "file",
+        "oid": "a6f7c742784293eeacbe7ad4192f5ea4d67a170c",
+        "size": 27789,
+        "lfs": {
+          "oid": "2ba4bd57c8c31b831e0d75532eb37046bfd815ca8baa973d87209fb6bb197662",
+          "size": 27789,
+          "pointerSize": 130
+        }
+      },
+      "dataset.jsonl.gz": {
+        "type": "file",
+        "oid": "be478b5a5040ef69653e25cce8adb6a7001c5bd9",
+        "size": 72466,
+        "lfs": {
+          "oid": "0f58b949d1e81e714976693fb01a5cfc75dbc5a2a0f3198c4873ee17c1e11948",
+          "size": 72466,
+          "pointerSize": 130
+        }
+      },
+      "media/agent-orchestration.jpg": {
+        "type": "file",
+        "oid": "f24231c6bb4cbd763ba8ca0f2e6835ed2183e976",
+        "size": 211029,
+        "lfs": {
+          "oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+          "size": 211029,
+          "pointerSize": 131
+        }
+      },
+      "media/orchestration-pipeline.svg": {
+        "type": "file",
+        "oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+        "size": 4561
+      },
+      "source-change-log.json": {
+        "type": "file",
+        "oid": "16cd94e4d694df790c9a145f10a6c18022737729",
+        "size": 700
+      }
+    },
+    "current": {
+      "media": {
+        "type": "directory",
+        "oid": "f05ee46e91ddde2f5413e45bf32831a88eafdf53",
+        "size": 0
+      },
+      ".gitattributes": {
+        "type": "file",
+        "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+        "size": 2504
+      },
+      "README.md": {
+        "type": "file",
+        "oid": "38ed518e3a82e934ac0bd48d402738e80d9bec74",
+        "size": 28083
+      },
+      "annotations.json.gz": {
+        "type": "file",
+        "oid": "a6f7c742784293eeacbe7ad4192f5ea4d67a170c",
+        "size": 27789,
+        "lfs": {
+          "oid": "2ba4bd57c8c31b831e0d75532eb37046bfd815ca8baa973d87209fb6bb197662",
+          "size": 27789,
+          "pointerSize": 130
+        }
+      },
+      "dataset.jsonl.gz": {
+        "type": "file",
+        "oid": "be478b5a5040ef69653e25cce8adb6a7001c5bd9",
+        "size": 72466,
+        "lfs": {
+          "oid": "0f58b949d1e81e714976693fb01a5cfc75dbc5a2a0f3198c4873ee17c1e11948",
+          "size": 72466,
+          "pointerSize": 130
+        }
+      },
+      "media/agent-orchestration.jpg": {
+        "type": "file",
+        "oid": "f24231c6bb4cbd763ba8ca0f2e6835ed2183e976",
+        "size": 211029,
+        "lfs": {
+          "oid": "c1febc279d98049b3f9e5cc7e3e7ec5c2f0a7504310dcf27824189701535e987",
+          "size": 211029,
+          "pointerSize": 131
+        }
+      },
+      "media/orchestration-pipeline.svg": {
+        "type": "file",
+        "oid": "60c66c1f6ef58a0699fd988f619241d6634b8089",
+        "size": 4561
+      },
+      "source-change-log.json": {
+        "type": "file",
+        "oid": "16cd94e4d694df790c9a145f10a6c18022737729",
+        "size": 700
+      }
+    }
+  },
+  "weights_datasets_rights_and_unlisted_files_unchanged": true,
+  "weight_bytes_downloaded_only_for_integrity": false,
+  "weights_loaded": false,
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "operational_acceptance": false,
+  "scope": "Fresh anonymous repository metadata, full current/prior immutable tree identities, current commit history and all actual current files. Model weight bytes are never imported or executed; no inference or upload.",
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

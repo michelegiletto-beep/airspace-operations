@@ -1,3 +1,9 @@
+## 12 December 2026, 08:10 UTC: preserve release and destination identities
+
+Keep frozen 0.3.9 source `77e96825075280e22e5bf5cd69f4082a0e165d69`, tag and nine public assets unchanged. Advance current metadata only after exact independent receipts, and preserve the complete prior 0.3.8 ledger in `publication/history/0.3.8-rc.1-before-0.3.9-handover.json`. Each destination retains its own version and state: GitHub and all three Hugging Face presentations identify 0.3.9, while Site 105 remains 0.3.8 with prepared 0.3.9 source blocked by a separate 37-finding framework audit.
+
+The hashed model-setup documentation corrections belong to a dated post-release handover, not a replacement ZIP/tag. Preserve old failures and the distinction between clean installation, existing preview health and primary availability. Read `improvement/cycles/2026-12-12T081025Z-release-handover.json`; no new model call or global Site upgrade follows from this checkpoint.
+
 ## Browser verification completed, 11 December 2026 evening
 
 The final policy 1.4 source passed 719 Windows tests with 21 skipped. An actual browser request used the local model once and produced an unconfirmed personal-task preview; all earlier records and tasks are preserved. Responsive layout and keyboard focus passed the recorded checks. Normal companion frames changed 1,534 pixels in the measured region, paused frames changed none, and resume returned both canvases to full motion. The initial capture interruption is retained without claiming a proven renderer defect. Read `release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json`. Source, container, exact archive and publication gates remain separate. Earlier entries retain their timestamps and scope.

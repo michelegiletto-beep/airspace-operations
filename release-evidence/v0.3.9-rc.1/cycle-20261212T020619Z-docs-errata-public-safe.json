@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-12T02:20:57.890614+00:00",
+  "state": "Post-release documentation errata prepared for dated main handover; frozen release unchanged",
+  "file": "docs/model-administration.md",
+  "frozen_release_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "before_sha256": "25fb0c89ee378f38d4fa825ccdf1a8ce5cda916a04b1798f42de95b769cd89dc",
+  "after_sha256": "64bf4274c1a05946b53e8f4c43149004829f87e6a14fa5af2ded40c428652e52",
+  "corrections": [
+    "Use pip install --require-hashes -r requirements-neural.lock.txt for the initial optional inference profile, rather than installing the unhashed top-level requirements-neural.txt inputs.",
+    "Identify requirements-neural.txt as dependency inputs and the lock as the audited install profile.",
+    "State that policy1.4 rejects old or missing policy captures before new replies, procedure-only guidance, generation reservations or draft effects, while historical completed replies/tasks remain readable.",
+    "Restrict Budget Unavailable fallback wording to current-policy requests that reach model-generation accounting with invalid or missing accounting; procedure-only guidance spends no model reservation.",
+    "Add --require-hashes to the later uv optional neural/publication profile restoration command."
+  ],
+  "exact_diff": "diff --git a/docs/model-administration.md b/docs/model-administration.md\nindex d6af235..4f8d502 100644\n--- a/docs/model-administration.md\n+++ b/docs/model-administration.md\n@@ -4,10 +4,10 @@ The application remains usable without model services. BM25 retrieval and determ\n \n ## Optional local causal controller installation\n \n-Start from a core installation using the release's Python 3.13 environment and private database/audit configuration. Install the separate pinned inference requirements, then explicitly download the reviewed retrieval models and controller. These commands download public model files; they do not call a hosted inference API. They are setup instructions, not a claim that a clean deployment has already executed them.\n+Start from a core installation using the release's Python 3.13 environment and private database/audit configuration. Install the separate audited, hash-locked inference profile, then explicitly download the reviewed retrieval models and controller. These commands download public model files; they do not call a hosted inference API. They are setup instructions, not a claim that a clean deployment has already executed them.\n \n ```powershell\n-.venv/Scripts/python.exe -m pip install -r requirements-neural.txt\n+.venv/Scripts/python.exe -m pip install --require-hashes -r requirements-neural.lock.txt\n .venv/Scripts/python.exe scripts/prepare_neural.py --component encoder --component reranker\n .venv/Scripts/python.exe scripts/prepare_controller.py\n $env:PYTHONPATH=\"backend\"\n@@ -74,12 +74,12 @@ The optional standalone authenticated classification service is separate from th\n \n Keep production, training and replay stores separate. Training accepts only public, rights-cleared legal source passages in this pipeline. Do not copy customer evidence, authority correspondence, personal details or service credentials into the model package or public dataset. Source changes create impact-review tasks; they do not retrain or update weights automatically. Legal source truth remains in the versioned library.\n \n-The optional runtime pins are in `requirements-neural.txt`. The original training used older local packages, as its manifest honestly records. The updated release inference environment is tested separately in `release-evidence/neural-current-environment-verification.json`; historical metrics are not rewritten as if training ran with upgraded packages.\n+The optional dependency inputs are maintained in `requirements-neural.txt`; install the audited, hash-locked `requirements-neural.lock.txt` profile. The original training used older local packages, as its manifest honestly records. The updated release inference environment is tested separately in `release-evidence/neural-current-environment-verification.json`; historical metrics are not rewritten as if training ran with upgraded packages.\n \n \n ## Companion request budget\n \n-The private companion commits a job-wide generation reservation before each local model service call. The declared maximum is one or two reservations across worker retries and lease recovery. Reservations are never refunded when a crash makes the outcome uncertain. A reservation is not proof that a generation completed. Older pending turns without valid accounting receive a labelled Budget Unavailable fallback; a new request requires a separate budget. Current actor, scope, lease and input checks precede each reservation. No hosted provider is enabled.\n+The private companion commits a job-wide generation reservation before each local model service call. The declared maximum is one or two reservations across worker retries and lease recovery. Reservations are never refunded when a crash makes the outcome uncertain. A reservation is not proof that a generation completed. Under `companion/1.4`, pending turns captured with an older or missing policy version fail before new replies, procedure-only guidance, reservations or draft effects; send a new request under the current policy. Existing completed replies and tasks remain readable. Only current-policy requests that reach model-generation accounting can receive a labelled Budget Unavailable fallback for missing or invalid accounting; a new request requires a separate budget. Procedure-only guidance uses no model reservation. Current actor, scope, lease and input checks precede each reservation. No hosted provider is enabled.\n \n \n-A core `uv sync --frozen --extra dev` can remove packages installed through the optional neural or publication profiles. Install those pinned profiles after synchronising the core environment. To restore the optional profiles, use `uv pip install --python .venv/Scripts/python.exe -r requirements-neural.lock.txt -r requirements-publication.lock.txt` on Windows, or the corresponding `.venv/bin/python` on Unix. Check the resulting dependency and model status before requesting inference. The model files themselves are separate from these Python dependencies. This behaviour was observed and the pinned profiles restored during the 0.3.1 verification; no model generation was needed.\n+A core `uv sync --frozen --extra dev` can remove packages installed through the optional neural or publication profiles. Install those pinned profiles after synchronising the core environment. To restore the optional profiles, use `uv pip install --require-hashes --python .venv/Scripts/python.exe -r requirements-neural.lock.txt -r requirements-publication.lock.txt` on Windows, or the corresponding `.venv/bin/python` on Unix. Check the resulting dependency and model status before requesting inference. The model files themselves are separate from these Python dependencies. This behaviour was observed and the pinned profiles restored during the 0.3.1 verification; no model generation was needed.\n",
+  "validation": {
+    "whitespace_check": {
+      "command": "git diff --check -- docs/model-administration.md",
+      "exit_code": 0
+    },
+    "lock_files_exist": true,
+    "lock_sha256": {
+      "requirements-neural.lock.txt": "56584cff1235071846ee5640f46b63d716f1676d895873221a4b63a0563130e5",
+      "requirements-publication.lock.txt": "0de3c7048a3a9638ac998b06ebdef49e0e02babe13b25a00eef825230361e294"
+    },
+    "sha256_hash_entries": {
+      "requirements-neural.lock.txt": 556,
+      "requirements-publication.lock.txt": 219
+    },
+    "require_hashes_commands": 2,
+    "unhashed_neural_input_install_removed": true,
+    "uv_flag_validation": "Read-only uv pip install --help displayed --require-hashes; no install or environment change was performed.",
+    "policy_guard_reference": "backend/airspace/assistant.py:752; universal guard follows existing-reply idempotent return and precedes new progress/model/procedure effects",
+    "policy_and_history_regressions": "tests/test_companion_rule_version.py: current catalog/request/reply provenance, old/missing policy normal/procedure jobs, historical read/idempotent recovery and stale confirmation checks",
+    "budget_regressions": [
+      "tests/test_companion_budget.py::test_missing_or_malformed_historical_accounting_never_starts_generation",
+      "tests/test_companion_budget.py::test_approved_procedure_guidance_spends_no_generation_allowance"
+    ],
+    "new_test_run": "Not required or performed for reversible documentation-only corrections; no software test pass is inferred from documentation validation."
+  },
+  "preserved": {
+    "assistant_sha256": "c15069a0c0d0dfd985c7941f9ccabeed4ce4dd5c92f70523d2d935c720bce95e",
+    "SPECIFICATION.md_sha256": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+    "REQUIREMENTS_TRACEABILITY.csv_sha256": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+    "all198_requirement_texts_and_statuses_changed": false,
+    "frozen_tag_or_zip_changed": false,
+    "older_receipts_changed": false,
+    "model_weights_hardware_claims_or_runtime_configuration_changed": false,
+    "other_documentation_changed_by_this_errata": false
+  },
+  "installs_or_model_runs": 0,
+  "external_mutations": 0,
+  "operational_acceptance": false,
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}

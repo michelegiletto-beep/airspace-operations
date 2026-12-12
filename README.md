@@ -2,11 +2,24 @@
 
 A self-hosted application for civilian UAS planning, authorisation evidence, fleet and personnel records, scheduling, incident records and local workflow assistance. It includes the interface, Python API, persistent database and workers. A new operational workspace starts empty.
 
+## Published engineering candidate 0.3.9
+
+Version 0.3.9-rc.1 is published from frozen source `77e96825075280e22e5bf5cd69f4082a0e165d69`, CI 48869048368 and release 478806398. All nine GitHub assets and 1,249 source hashes were independently verified. ZIP: 17,868,500 bytes; SHA-256 `2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a`. Linux source and clean-archive suites each passed 720 tests with 20 skipped; the interface passed 205 and PostgreSQL passed 19 with actual containers, worker and restoration. The independent unmodified default Windows verifier passed 719 tests, 21 skipped and three warnings in 147.41 test seconds. These are separate measurements.
+
+[Download 0.3.9](https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.9-rc.1/System-Lab-Airspace-Operations-0.3.9-rc.1.zip), inspect the [release](https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.9-rc.1), or read the [individual publication states](publication/status.json). All three Hugging Face presentations identify 0.3.9. Site 105 remains 0.3.8 because its separate framework security gate failed; the prepared page is not deployed. The current separate preview is healthy, while the preserved primary is unavailable and has not been promoted.
+
+The current [model setup guide](docs/model-administration.md) includes post-release corrections: install optional profiles with `--require-hashes` and the audited lockfiles, and distinguish policy 1.4 stale-turn rejection from current-policy budget fallback. Frozen 77e release instructions, tag and ZIP remain unchanged. The experimental student, weights and dataset results remain unchanged and unpromoted. Original specification acceptance, stable release and operational acceptance remain false.
+
+<details>
+<summary>11 December 2026 prerelease README checkpoint</summary>
+
 ## Development candidate
 
 Version 0.3.9-rc.1 repairs personal reminder request recognition, gives the changed companion policy its own version and rejects superseded queued requests before effects. It also updates dependencies after newly reported advisories. Read the [candidate notes](publication/releases/0.3.9-rc.1/release-notes.md) and [publication status](publication/status.json). On 11 December 2026 the final Windows source suite passed 719 tests with 21 skipped, and the interface passed 205 tests. An actual browser request used the local model once and produced an unsaved personal-task preview. Responsive layout, keyboard focus, normal animation, pause and resume have separate [UI evidence](release-evidence/v0.3.9-rc.1/cycle-20261211T200252Z-ui-verification.json). Current containers, exact archive installation and destination retrieval remain separate release gates. Original specification acceptance, stable release and operational acceptance remain false.
 
 Previous version [0.3.8-rc.1](https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.8-rc.1) and [its installable ZIP](https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.8-rc.1/System-Lab-Airspace-Operations-0.3.8-rc.1.zip) are preserved. Consult [release downloads](https://github.com/michelegiletto-beep/airspace-operations/releases) and the destination-specific publication ledger for actual availability. System Lab version 105 and all three Hugging Face presentations were independently rechecked on 11 December. Earlier dependency audits are dated results: this cycle found new filelock and ws advisories, addressed in the separate candidate. The existing local 0.3.7 primary and 0.3.8 preview services were unavailable during this check; their databases and original audit keys remained intact. No primary promotion or operational acceptance is claimed.
+
+</details>
 
 Start with the [operator handbook](docs/operator-handbook.md). Choose a task, provide actual records and evidence, review missing inputs and confirm only the internal drafts your role permits. The local companion can prepare work; server permissions, input versions, deterministic checks and independent review remain authoritative. Internal review, authority permissions, U-space authorisation, dispatch and flight execution remain separate.
 

@@ -1,0 +1,130 @@
+{
+  "at": "2026-12-12T02:15:44.881678+00:00",
+  "success": true,
+  "version": "0.3.9-rc.1",
+  "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+  "source_tree": "8e72c33ce976f85e7ccc8856bed0bc2cb4012e2d",
+  "run_id": 48869048368,
+  "release_id": 478806398,
+  "release_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.9-rc.1",
+  "archive": {
+    "name": "System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
+    "bytes": 17868500,
+    "sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+    "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.9-rc.1/System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
+    "http_status": 200,
+    "matches_public_digest": true
+  },
+  "assets_independently_downloaded": 9,
+  "archive_members_verified": 1250,
+  "source_manifest_files_verified": 1249,
+  "selected_source_paths": 55,
+  "exact_raw_source_files": 54,
+  "deleted_old_asset_http404": true,
+  "original_specification_and_all198_requirement_texts_and_statuses_preserved": true,
+  "old038_tag_and9asset_metadata_retained": true,
+  "ci_actual_numbers": {
+    "at": "2026-12-12T02:13:03.838388+00:00",
+    "success": true,
+    "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "run_id": 48869048368,
+    "engineering_job_id": 150280243482,
+    "publisher_job_id": 150281973728,
+    "engineering_source_and_postgresql_log_summaries": [
+      "2026-12-11T20:29:20.9483455Z 720 passed, 20 skipped, 3 warnings in 62.46s (0:01:02)",
+      "2026-12-11T20:30:21.2108752Z 19 passed, 1 warning in 5.71s",
+      "2026-12-11T20:30:23.0519879Z {\"postgresql_restoration_verified\": true, \"audit_count\": 2, \"audit_valid\": true, \"operational_acceptance\": false}"
+    ],
+    "published_source_suite": {
+      "exit_code": 0,
+      "summary": [
+        "720 passed, 20 skipped, 27 warnings in 116.17s (0:01:56)"
+      ],
+      "receipt_elapsed_seconds": 121.081
+    },
+    "published_frontend_suite": {
+      "exit_code": 0,
+      "summary": [
+        " Test Files  27 passed (27)",
+        "      Tests  205 passed (205)"
+      ],
+      "receipt_elapsed_seconds": 19.084
+    },
+    "published_linux_archive_suite": {
+      "success": true,
+      "installation_exit": 0,
+      "summary": [
+        "720 passed, 20 skipped, 3 warnings in 91.90s (0:01:31)"
+      ],
+      "receipt_elapsed_seconds": 98.07251781600002
+    },
+    "release_gate_json_verified": true,
+    "all232_ci_software_input_hashes_match_public_zip_provenance": true,
+    "fresh_job_logs_via_connected_github": true,
+    "anonymous_job_log_reads_status": 403,
+    "warning_scope": "Warnings are preserved; source, coverage-instrumented publisher, archive and PostgreSQL numbers remain separate.",
+    "new_model_calls": 0,
+    "remote_mutations": 0,
+    "operational_acceptance": false
+  },
+  "fresh_windows_default": {
+    "success": true,
+    "test_summary": "719 passed, 21 skipped, 3 warnings in 147.41s (0:02:27)",
+    "command_seconds": 173.387,
+    "unmodified_verifier": true,
+    "default_os_temporary_directory": true,
+    "installation_exit": 0,
+    "source_manifest_files_verified": 1249
+  },
+  "preserved_actual_runtime_states": {
+    "primary": {
+      "records": 20,
+      "tasks": 2,
+      "operational_records": 0,
+      "jobs": {
+        "Completed": 6
+      },
+      "audit_count": 50,
+      "audit_valid": true,
+      "integrity": [
+        "ok"
+      ],
+      "foreign_key_errors": 0,
+      "records_raw_sha256": "4e22422353aac15b47415cfc9e56fb207f8104578665e9608379f94a4bf89e9e"
+    },
+    "preview": {
+      "records": 28,
+      "tasks": 2,
+      "operational_records": 0,
+      "jobs": {
+        "Completed": 8
+      },
+      "audit_count": 62,
+      "audit_valid": true,
+      "integrity": [
+        "ok"
+      ],
+      "foreign_key_errors": 0,
+      "records_raw_sha256": "5876c820d6bbbc448fca5095f77f841fe41e1629280fe78e2d8d26918d41c6ff"
+    }
+  },
+  "primary_unchanged": true,
+  "preview_unchanged": true,
+  "ownership_pointer_unchanged": true,
+  "original_audit_keys_unchanged": true,
+  "primary_promoted": false,
+  "actual_runtime_authentications": 0,
+  "model_calls": 0,
+  "service_changes": false,
+  "remote_mutations": 0,
+  "operational_acceptance": false,
+  "scope": "Independent exact039 public artifact/source and Windows installation verification. Hugging Face/Site destination updates, primary promotion, domain/stable/operational acceptance have separate gates. Prior failed source-retrieval harness receipts remain preserved; flat private filenames solve the measured263-unit output path.",
+  "evidence": [
+    "public039-independent-public-safe.json",
+    "ci039-actual-verification-numbers-public-safe.json",
+    "windows039-default-public-safe.json",
+    "windows039-default-verifier-original-result.json",
+    "prior-source-retrieval-harness-review.json"
+  ],
+  "publication_copy_note": "Local absolute user paths are redacted; unmodified private receipts are retained. Results and measured values are unchanged."
+}
