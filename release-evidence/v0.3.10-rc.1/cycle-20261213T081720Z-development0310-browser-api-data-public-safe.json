@@ -1,0 +1,105 @@
+{
+  "at": "2026-12-13T08:18:32.915303+00:00",
+  "success": true,
+  "port": 8798,
+  "version": "0.3.10-rc.1",
+  "development": true,
+  "scope": "Actual root-captured browser DOM correlated with fresh anonymous API and read-only copied persistent data/native ownership. No authenticated HTTP network capture by this verifier.",
+  "source_installation_scope": "Development0310 source on unchanged039 optional distribution; not a clean0310 installation or primary promotion.",
+  "model_calls": 0,
+  "authentications_by_verifier": 0,
+  "task_confirmations": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "errors": [],
+  "operational_acceptance": false,
+  "profile_sha256": "4cb1ef124e7503ade0c017cd3f59d9326d277486c42c5cfe9bd9dd9400b0052d",
+  "ownership_sha256": "2a71f863f47cb67133036265f52b4e75024cd6830a88c607c5311083aac1d21e",
+  "tasks_and_operational_records_unchanged": true,
+  "all_records_jobs_versions_users_schema_and_non_login_tables_exact": true,
+  "only_login_deltas": {
+    "audit": 1,
+    "sessions": 1,
+    "outbox": 1,
+    "organisation_audit_sequence": 1
+  },
+  "existing_actor_matches_private_login_email": true,
+  "saved_task_total": 2,
+  "task_status_counts": {
+    "Open": 1,
+    "Completed": 1
+  },
+  "unfinished_count": 1,
+  "actual_tab_label": "Tasks (1 unfinished)",
+  "saved_total_and_unfinished_explanation_present": true,
+  "private_task_titles_and_statuses_match_actual_dom": true,
+  "operational_records": 0,
+  "mobile_viewport_width": 430,
+  "mobile_document_width": 415,
+  "mobile_horizontal_overflow": false,
+  "current_owned_identities_match": true,
+  "native_query_only_process_checks": 4,
+  "worker_healthy": true,
+  "worker_heartbeat_age_seconds": 2.441537,
+  "source_files_verified": 50,
+  "companion_policy": "companion/1.4",
+  "installed_distribution_version": "0.3.9rc1",
+  "original_primary64_preview62_original20audit50_preserved": true,
+  "original_keys_objects_sources_policy_metadata_and039_pointer_unchanged": true,
+  "model_attempts_or_reservations_added": 0,
+  "task_state_changes": 0,
+  "actual_root_candidate_login_count": 1,
+  "authenticated_http_network_capture_performed": false,
+  "api": [
+    {
+      "path": "/api/v1/health",
+      "status": 200,
+      "authenticated": false,
+      "health": {
+        "status": "ok",
+        "version": "0.3.10-rc.1",
+        "deployment_profile": "sqlite-portable",
+        "operational_acceptance": false
+      }
+    },
+    {
+      "path": "/api/v1/me",
+      "status": 401,
+      "authenticated": false
+    },
+    {
+      "path": "/api/v1/companion/tasks",
+      "status": 401,
+      "authenticated": false
+    },
+    {
+      "path": "/api/v1/companion/catalog",
+      "status": 401,
+      "authenticated": false
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "authenticated": false,
+      "exact_built_index": true
+    }
+  ],
+  "actual_dom_files_sha256": {
+    "visible": "5df87668211988a899d0becd30dd71010c3ae77a3d11b202907734756e18788b",
+    "mobile_dom": "c8f98cc91095153e0a4737cc05b88988cdf3455536dddd65cf4e0a2ddc31d675"
+  },
+  "public_motion_scope": "Root observed pause/resume UI states. This verifier did not compare screenshot pixels, inject reduced motion, or test a fallback this cycle.",
+  "completed_at": "2026-12-13T08:18:38.100960+00:00",
+  "persistent_state": {
+    "records": 28,
+    "tasks": 2,
+    "audit_count": 65,
+    "jobs": {
+      "Completed": 8
+    },
+    "all_tables_sha256": "ccee9c73a41ef08ee8f44b2ea02eb729734d6accaeb133055cf59a93b50ab868",
+    "audit_valid": true
+  },
+  "private_paths_actor_ids_email_task_titles_session_values_excluded": true
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-13T02:44:20.372460+00:00",
+  "success": false,
+  "port": 8798,
+  "version": "0.3.10-rc.1",
+  "development": true,
+  "scope": "Actual root-captured browser DOM correlated with fresh anonymous API and read-only copied persistent data/native ownership. No authenticated HTTP network capture by this verifier.",
+  "source_installation_scope": "Development0310 source on unchanged039 optional distribution; not a clean0310 installation or primary promotion.",
+  "model_calls": 0,
+  "authentications_by_verifier": 0,
+  "task_confirmations": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "errors": [
+    {
+      "error_type": "AssertionError",
+      "message": ""
+    }
+  ],
+  "operational_acceptance": false,
+  "completed_at": "2026-12-13T02:44:20.697146+00:00",
+  "private_paths_actor_ids_email_task_titles_session_values_excluded": true
+}

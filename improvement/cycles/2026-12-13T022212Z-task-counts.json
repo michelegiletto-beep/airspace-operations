@@ -1,0 +1,205 @@
+{
+  "cycle_id": "2026-12-13T022212Z-task-counts",
+  "triggered_at": "2026-12-13T02:22:12Z",
+  "checkpoint_at": "2026-12-13T02:44:04.481516+00:00",
+  "state": "Prepared development candidate; actual browser proof passed, source CI, archive and publication gates pending",
+  "release": "0.3.10-rc.1",
+  "source_base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "source_commit": null,
+  "requirement_ids": [
+    "ASO3-001",
+    "ASO3-004",
+    "ASO3-006",
+    "ASO3-010",
+    "ASO3-011"
+  ],
+  "requirement_evidence_scope": "Task count clarity, current read/actor privacy and distinct candidate preparation only. No original requirement status change.",
+  "observed_problem": "Tasks (1) represented one unfinished task while two saved task cards were displayed. The count also included In Progress tasks, so an open-only label would be ambiguous.",
+  "implemented": "The tab says Tasks (N unfinished), and the launcher names unfinished tasks. A total saved-task summary defines Open and In Progress as unfinished. Successful zero remains explicit. Loading, failed, malformed or wrong-owner reads suppress the numeric count until a validated current response. All saved task cards, state controls and version checks remain.",
+  "verification": {
+    "baseline": {
+      "failed": 6,
+      "passed": 3,
+      "vitest_seconds": 9.89
+    },
+    "focused_frontend": {
+      "passed": 43,
+      "vitest_seconds": 3.46
+    },
+    "full_frontend": {
+      "passed": 214,
+      "test_files": 28,
+      "vitest_seconds": 22.07
+    },
+    "frontend_build": {
+      "exit_code": 0,
+      "strict_typescript": true,
+      "vite_modules": 51,
+      "vite_milliseconds": 678
+    },
+    "backend": {
+      "passed": 721,
+      "skipped": 21,
+      "warnings": 1,
+      "test_seconds": 135.13,
+      "command_seconds": 137.54159040004015,
+      "completed_at": "2026-12-13T02:30:30.477082+00:00",
+      "scope": "Isolated source suite only; no production data or model evaluation"
+    },
+    "publisher_review": {
+      "success": true,
+      "scope": "New version-specific publication rendering and preserved earlier release links; separate recorded focused and independent checks"
+    },
+    "actual_browser": {
+      "at": "2026-12-13T02:44:04.481516+00:00",
+      "success": true,
+      "scope": "Actual browser observations reported by the root execution owner; detailed runtime/UI receipts are separate. No new test or model execution by this metadata update.",
+      "records_in_real_copied_store": 28,
+      "saved_tasks": 2,
+      "task_status_counts": {
+        "Open": 1,
+        "Completed": 1
+      },
+      "tab_label": "Tasks (1 unfinished)",
+      "total_saved_and_definition_visible": true,
+      "definition": "Open and In Progress tasks are unfinished.",
+      "mobile_viewport": {
+        "width": 430,
+        "height": 1000,
+        "horizontal_overflow": false
+      },
+      "keyboard_focus_observed": "Reload saved tasks",
+      "screenshot": {
+        "private_capture_basename": "task-counts-mobile-normal1.jpg",
+        "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+        "bytes": 40127,
+        "privacy_review": "PASS reported by root",
+        "public_path": "publication/media/0.3.10-rc.1/task-counts-mobile.jpg",
+        "copy_owner": "Root; exact JPEG copy only"
+      },
+      "model_calls": 0,
+      "task_state_mutations": 0,
+      "primary039_unchanged": true,
+      "frozen_backend_dist_version_files_unchanged_by_this_update": true
+    }
+  },
+  "deployed_runtime": {
+    "version": "0.3.9-rc.1",
+    "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "primary": {
+      "port": 8787,
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "audit_valid": true
+    },
+    "preview": {
+      "port": 8797,
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 62,
+      "audit_valid": true
+    },
+    "checked_at": "2026-12-13T02:24:10.210185+00:00",
+    "unchanged": true,
+    "original_primary_backup_records": 20,
+    "fresh_browser_review_this_continuity_check": false
+  },
+  "publication": {
+    "state": "Prepared",
+    "current_public_versions": {
+      "github": "0.3.9-rc.1",
+      "huggingface_model": "0.3.9-rc.1",
+      "huggingface_dataset": "0.3.9-rc.1",
+      "huggingface_space": "0.3.9-rc.1",
+      "site": "0.3.8-rc.1"
+    },
+    "site_gate": "Site 105 remains held behind separate framework security maintenance; no waiver or deployment",
+    "prior039ledger": "publication/history/0.3.9-rc.1-before-0.3.10-handover.json",
+    "prior039ledger_sha256": "7e8d4b79a834e3d67262eddfd909895252bdc5bb76795270510d1442a314c8e6",
+    "candidate_screenshot": {
+      "path": "publication/media/0.3.10-rc.1/task-counts-mobile.jpg",
+      "actual_capture_sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+      "privacy_review": "PASS reported by root",
+      "copy_owner": "Root"
+    }
+  },
+  "pending_gates": [
+    "Frozen source identity and CI, including actual containers, worker and PostgreSQL restoration",
+    "Exact clean archive installation and checksum/source-manifest verification",
+    "Reviewed source/release publication and independent retrieval for each authorized destination"
+  ],
+  "evidence": {
+    "task-count-frontend-public-safe.json": {
+      "checkpoint_receipt": "task-count-frontend-public-safe.json",
+      "sha256": "5e7f03252b906937e56641ddbda149fbca9986d85b10966efeadead356069190"
+    },
+    "backend0310.xml": {
+      "checkpoint_receipt": "backend0310.xml",
+      "sha256": "b5f100c1261026d736465df9df6b7863d30c93d7f74b206eb7d465b26d35ee74"
+    },
+    "backend0310.stdout.log": {
+      "checkpoint_receipt": "backend0310.stdout.log",
+      "sha256": "0169567c3676011d74736482996e865d3c06b96bffd743ee3b622cdb8d33cd18"
+    },
+    "runtime039-continuity-public-safe.json": {
+      "checkpoint_receipt": "runtime039-continuity-public-safe.json",
+      "sha256": "1c854b4eb65de372fdc4184ca81aaee054419e852598a82e2fef22486fccd659"
+    },
+    "public-destinations-readonly-public-safe.json": {
+      "checkpoint_receipt": "public-destinations-readonly-public-safe.json",
+      "sha256": "f7771ef3a1f2017b00ba1e3954bc2bdbe85993299c0924b81f57b11a1475ede7"
+    },
+    "publisher0310-independent-review-public-safe.json": {
+      "checkpoint_receipt": "publisher0310-independent-review-public-safe.json",
+      "sha256": "40ab88e506b3263c97b45e282f4bbfad1a9bc973c049d792925e8afd98bcf9e4"
+    },
+    "task-counts-ui-root-observation-public-safe.json": {
+      "checkpoint_receipt": "task-counts-ui-root-observation-public-safe.json",
+      "sha256": "4bc5b8d74f4bd5e86d6ed6b1577d8b12e7ffa441f6663b64e06ed9380e46edc7"
+    }
+  },
+  "preservation": {
+    "all198texts_statuses_unchanged": true,
+    "specification_csv_sha256": {
+      "root": {
+        "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+        "SPECIFICATION_V3_ADDENDUM.md": "071e62b043707e15a019cad4f922f369b09508b5c0a2044228f992795eb91f66",
+        "REQUIREMENTS_TRACEABILITY.csv": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a"
+      },
+      "candidate": {
+        "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+        "SPECIFICATION_V3_ADDENDUM.md": "071e62b043707e15a019cad4f922f369b09508b5c0a2044228f992795eb91f66",
+        "REQUIREMENTS_TRACEABILITY.csv": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7"
+      }
+    },
+    "prior_releases_preserved": true,
+    "original_optional_interpreter_and_039services_unchanged": true,
+    "keys_actorpolicy_models_datasets_artwork_rights_preserved": true
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "real_task_creations_or_mutations": 0,
+  "operational_actions": 0,
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "continuation": "Finish the frozen source, CI, exact archive, installation and publication gates within this bounded cycle. Actual candidate browser, keyboard and mobile observations have passed; their evidence does not substitute for release gates. Preserve the running 0.3.9 primary and preview, all original records and every prior release. No model call is needed. Retain a precise pending checkpoint if any gate is incomplete. Whole-Site dependency maintenance remains separately scoped.",
+  "retrospective": "Independent component tests reproduced the count ambiguity before the change. The implementation uses existing validated read and actor boundaries without adding effects, API calls or backend policy changes. Tests and a build establish software behavior; actual deployment and release acceptance remain separate.",
+  "source_normalization": {
+    "frontend/src/CompanionDock.tsx": {
+      "before_sha256": "d1241858fa8bc175c21266c4d086624a3048ec597e43e81a5a3fb79012f25961",
+      "after_sha256": "95f8e9f1850be7e424ee48d163730eb43d09bc447c1b3d87ff1de002be281a4c",
+      "before_bytes": 33636,
+      "after_bytes": 33344,
+      "only_line_endings_changed": true
+    },
+    "frontend/src/CompanionTaskCounts.test.tsx": {
+      "before_sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111",
+      "after_sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111",
+      "before_bytes": 9890,
+      "after_bytes": 9890,
+      "only_line_endings_changed": true
+    }
+  }
+}

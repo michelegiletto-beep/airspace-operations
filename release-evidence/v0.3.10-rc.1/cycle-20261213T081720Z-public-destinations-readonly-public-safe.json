@@ -1,0 +1,147 @@
+{
+  "at": "2026-12-13T08:20:03.656662+00:00",
+  "success": true,
+  "scope": "Fresh anonymous main/tag/release-asset metadata, exact HF heads/cards/current Space root and retained038Site page. No fullZIP or fullasset-tree redownload, native Site version lookup, authentication, runtime or working-tree action.",
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "runtime_changes": false,
+  "working_tree_changes": false,
+  "operational_acceptance": false,
+  "github": {
+    "main": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+    "main_application_version": "0.3.9-rc.1",
+    "frozen039_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "release_id": 478806398,
+    "asset_metadata_checks": [
+      {
+        "name": "ci-verification.json",
+        "bytes": 25610,
+        "digest": "sha256:bd6c77970ffffa14d9e642bafed8d690b571262f3551100f28affb6a26734ae3",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "LICENSE",
+        "bytes": 11358,
+        "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "release-gates.json",
+        "bytes": 1046,
+        "digest": "sha256:d743158ec0fd8fe0c8648a6c12b9ee8f7af879126a5bc0f5eda7dff5da4505ed",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "RELEASE_PROVENANCE.json",
+        "bytes": 165956,
+        "digest": "sha256:acab15235ef7e66644507ed1d701af84ab0f3d535fa5f5635abe28e5f76a705e",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "SBOM.cdx.json",
+        "bytes": 80300,
+        "digest": "sha256:cf41370fbad43e1e183f489119bc989a7f4cbd9359ef5dad777e232d4efc6771",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 112,
+        "digest": "sha256:9650f0934635cf02991467258c9f93568a21cc7beff8c98502a99c4149202f00",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "standalone-archive-verification.json",
+        "bytes": 9725,
+        "digest": "sha256:0b9427f9f2c55d3839b1d6c3214ea1c0569666a787bce423fed69cb34fde209b",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
+        "bytes": 17868500,
+        "digest": "sha256:2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+        "matches_prior_independent_download": true
+      },
+      {
+        "name": "THIRD_PARTY_NOTICES.md",
+        "bytes": 13971,
+        "digest": "sha256:bfd87cf668eaed323ae995a32d3e86e143fe4c92e752f2e780d20f490236c86d",
+        "matches_prior_independent_download": true
+      }
+    ],
+    "fresh_zip_download": false,
+    "prior_download_zip_sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+    "release_ci": {
+      "run_id": 48869048368,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "first_handover_ci": {
+      "run_id": 48951974862,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "current_metadata_commit_ci_pass_inferred": false,
+    "current_metadata_commit_push_runs": [],
+    "no_new_release_failure_detected_in_checked_scope": true
+  },
+  "huggingface": {
+    "repositories": [
+      {
+        "repo_type": "model",
+        "repository": "Magic51/system-lab-airspace-shall-router",
+        "head": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+        "readme_bytes": 32633,
+        "readme_sha256": "3f07538c675211b439e4eae5e6343e701a318d28970b483c3074e265ee79258b",
+        "head_and_card_unchanged": true
+      },
+      {
+        "repo_type": "dataset",
+        "repository": "Magic51/system-lab-airspace-source-annotations",
+        "head": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+        "readme_bytes": 28083,
+        "readme_sha256": "68cf5d57223737d3683fa0863618ade193db7b4c62c1d1970f6c71e92af01b2c",
+        "head_and_card_unchanged": true
+      },
+      {
+        "repo_type": "space",
+        "repository": "Magic51/system-lab-airspace-evaluation",
+        "head": "931794b7a47482267f8ae47bd0044b370c80093b",
+        "readme_bytes": 27828,
+        "readme_sha256": "c4d2ed2ee420946886e800e455035da90104bc35f4f7312dbdaeb6174534c405",
+        "head_and_card_unchanged": true,
+        "official_host": "https://magic51-system-lab-airspace-evaluation.static.hf.space",
+        "runtime_stage": "RUNNING"
+      }
+    ],
+    "space_current_root": {
+      "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/",
+      "official_api_host": true,
+      "authored_sha256": "e71ae64b39adcedb7caba0de446f6ea7d8c3790cc51a9c87db651b376c2f517a",
+      "matches_verified039_bytes": true,
+      "immutable039_jpeg_bytes": 45453,
+      "immutable039_jpeg_sha256": "6f95653a1227774fd4210e7234abdabcd0800172bff4b76ebbae8c0eb0732c4c",
+      "all_legacy_assets_retrieved_this_check": false
+    },
+    "same_heads_as_prior_complete_tree_integrity_checks": true
+  },
+  "system_lab": {
+    "url": "https://giletto-systems-lab.michele-giletto.chatgpt.site/projects/airspace-operations",
+    "matches_previously_verified_site_version": 105,
+    "application_version": "0.3.8-rc.1",
+    "authored_sha256": "282cd3f3e2ed68fd36768df277bef2a22836a174bd26508ec24825f1dfffedc0",
+    "matches_prior_authored_bytes": true,
+    "fresh_native_site_version_lookup": false,
+    "prepared039_publication_gate": {
+      "state": "Security blocked; Prepared only",
+      "recorded_findings": 37,
+      "recorded_critical_package_entries": 3,
+      "saved_or_deployed": false,
+      "audit_rerun_performed": false,
+      "gate_preserved": true
+    }
+  },
+  "drift_detected": false,
+  "conclusion": "No drift or new release failure detected within the checked scope.039 GitHub and HF presentations remain verified; Site105 retains038 under its separate critical-audit gate."
+}

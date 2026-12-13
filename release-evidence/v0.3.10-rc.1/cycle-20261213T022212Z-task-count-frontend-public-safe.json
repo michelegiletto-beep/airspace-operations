@@ -1,0 +1,205 @@
+{
+  "at": "2026-12-13T02:29:34.176244+00:00",
+  "success": true,
+  "source_base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "candidate": "0.3.10-rc.1",
+  "source_files": {
+    "frontend/src/CompanionDock.tsx": {
+      "bytes": 33636,
+      "sha256": "d1241858fa8bc175c21266c4d086624a3048ec597e43e81a5a3fb79012f25961"
+    },
+    "frontend/src/CompanionTaskCounts.test.tsx": {
+      "bytes": 9890,
+      "sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111"
+    }
+  },
+  "implementation": "Task tab and launcher explicitly count unfinished Open/In Progress tasks. Valid zero remains numeric. Pending/error/malformed/wrong-owner/current-actor transitions expose no numeric count until a validated successful read. All saved task cards/states/versioned controls remain visible, with total saved count and a short definition. Existing active-request/conversation-failure launcher priority retained.",
+  "tests": {
+    "baseline": {
+      "report": "task-count-baseline.xml",
+      "sha256": "278dbce4641603b11e6c8ad84dd1fab8a3da522a658d090c6ded7b22910b560c",
+      "tests": 9,
+      "failures": 6,
+      "errors": 0,
+      "skipped": 0
+    },
+    "focused": {
+      "report": "task-count-focused.xml",
+      "sha256": "584775c49bb7b812fec782ad9fb99a823107ac18556672432577d52b6bb3e921",
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "full_frontend": {
+      "report": "frontend-full.xml",
+      "sha256": "9084d7f8afe871825985ec0a08e224e34d491308abf8f0e259d51eaa89b99d61",
+      "tests": 214,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "commands": [
+    {
+      "cwd": "work/c310/frontend",
+      "argv": [
+        "npm.cmd",
+        "test",
+        "--",
+        "src/CompanionTaskCounts.test.tsx",
+        "--reporter=default",
+        "--reporter=junit",
+        "--outputFile=<private-checkpoint>/task-count-baseline.xml"
+      ],
+      "exit_code": 1,
+      "summary": "6failed/3passed; expected pre-fix missing Tasks(Nunfinished) labels",
+      "vitest_duration_seconds": 9.89
+    },
+    {
+      "cwd": "work/c310/frontend",
+      "argv": [
+        "npm.cmd",
+        "test",
+        "--",
+        "src/CompanionTaskCounts.test.tsx",
+        "src/TaskRecovery.test.tsx",
+        "src/CompanionPrivacy.test.tsx",
+        "src/useRemote.test.tsx",
+        "--reporter=default",
+        "--reporter=junit",
+        "--outputFile=<private-checkpoint>/task-count-focused.xml"
+      ],
+      "exit_code": 0,
+      "passed": 43,
+      "vitest_duration_seconds": 3.46
+    },
+    {
+      "cwd": "work/c310/frontend",
+      "argv": [
+        "npm.cmd",
+        "test",
+        "--",
+        "--reporter=default",
+        "--reporter=junit",
+        "--outputFile=<private-checkpoint>/frontend-full.xml"
+      ],
+      "exit_code": 0,
+      "passed": 214,
+      "test_files": 28,
+      "vitest_duration_seconds": 22.07
+    },
+    {
+      "cwd": "work/c310/frontend",
+      "argv": [
+        "npm.cmd",
+        "run",
+        "build"
+      ],
+      "exit_code": 0,
+      "summary": "TypeScript strict build and Vite production build passed",
+      "vite_modules_transformed": 51,
+      "vite_build_milliseconds": 678
+    }
+  ],
+  "generated_build_files": {
+    "frontend/dist/index.html": {
+      "bytes": 536,
+      "sha256": "799c2a0a254fb1331eb12f9850289afdaac721e07f424aaab6b13bee0cdb7248"
+    },
+    "frontend/dist/assets/index-Cov0tpLS.js": {
+      "bytes": 480358,
+      "sha256": "e7b95ca803d5b4e71bc598a42507cefe70f40db3f04b372a043173366b3a090c"
+    },
+    "frontend/dist/assets/index-Dw5mB-Lk.css": {
+      "bytes": 105426,
+      "sha256": "926c5eba86de62f4af040b793bc1ab746d391e3c952c4854be40baf1a48f53b9"
+    },
+    "frontend/dist/map/europe.geojson": {
+      "bytes": 497373,
+      "sha256": "e8e9864b5a97dd64e9f6aa1c77878a048646d0c64eb6e7397c76c763fefdcea4"
+    },
+    "frontend/dist/map/provenance.json": {
+      "bytes": 859,
+      "sha256": "dbdf9125f8cae11595739eec341b294fd0f7bb50d4ddd7c1ec09a9c3b6a4f84e"
+    },
+    "frontend/dist/mascots/coral.webp": {
+      "bytes": 30036,
+      "sha256": "37b2a36c2d8829af8942da772f79ae8c1ad4d0a528fb974487577298c969e432"
+    },
+    "frontend/dist/mascots/indigo.webp": {
+      "bytes": 35496,
+      "sha256": "f9b5f823f7de8e046608166a22ed93b8a8148a61f329da9282f4fe932003e3e1"
+    },
+    "frontend/dist/mascots/provenance.json": {
+      "bytes": 931,
+      "sha256": "bfade8db2652ba9faac6a0ef9320a6e6fe0556fcf1ea98c3a7b54174d69753c4"
+    },
+    "frontend/dist/mascots/RIGHTS.md": {
+      "bytes": 756,
+      "sha256": "c54f19970c649ce627101fe9c85caac7c77dc0074174015ad8d8e221967e3689"
+    },
+    "frontend/dist/vendor/systemlab-companion/catalog.mjs": {
+      "bytes": 53579,
+      "sha256": "6976c483c936d584c9f053562dd8f1b6fd2b447402bb07780485cb45199a747c"
+    },
+    "frontend/dist/vendor/systemlab-companion/mascot-renderer.mjs": {
+      "bytes": 16003,
+      "sha256": "344a519b043bd5a65921a0597dbc1ba1addebe56ea5ed2b8e24fe0d945a0e94b"
+    },
+    "frontend/dist/vendor/systemlab-companion/motion-core.mjs": {
+      "bytes": 2487,
+      "sha256": "4f5c29fbe37c7479f157adbe72913e526e60dfa9b9dad9aad35bf9ce26ee5acb"
+    },
+    "frontend/dist/vendor/systemlab-companion/NOTICE.md": {
+      "bytes": 1806,
+      "sha256": "9eb2db85612f9118a1786f5d9d0723a3973a37b1cf10d74866242bdeffc5da67"
+    },
+    "frontend/dist/vendor/systemlab-companion/provenance.json": {
+      "bytes": 3965,
+      "sha256": "555b4bbfb2ccec8bd42d6ea622f73131794ae5670e97472cf04c15376c4730d1"
+    },
+    "frontend/dist/vendor/systemlab-companion/assets/originals/mascotte_01_indaco.png": {
+      "bytes": 1274382,
+      "sha256": "11c63444113222a713bfb08bae0852fee10c95062e18697d645d129c199ffb8a"
+    },
+    "frontend/dist/vendor/systemlab-companion/assets/originals/mascotte_06_coral_compact.png": {
+      "bytes": 1138958,
+      "sha256": "ab6a070728cb196e0d039508b5d9e2b8228b9fc76f4664308322b351485cb284"
+    }
+  },
+  "react_quality_review": {
+    "derived_state": "Simple count/status derived during render; no new state/effect/request, no unnecessary memoization",
+    "identity": "Existing useRemote current-scope and CompanionSession identity boundary preserved; late old-actor response regression passed",
+    "accessibility": "Actual tab text is its accessible name; loading/error yields unknown unnumbered tab; saved states and versioned controls unchanged",
+    "performance_and_dependencies": "No new production imports/dependencies or additional network calls; existing single linear task filter retained",
+    "bundle_build": "Strict TypeScript and production Vite build passed"
+  },
+  "protected_hashes": {
+    "root": {
+      "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "SPECIFICATION_V3_ADDENDUM.md": "071e62b043707e15a019cad4f922f369b09508b5c0a2044228f992795eb91f66",
+      "REQUIREMENTS_TRACEABILITY.csv": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a"
+    },
+    "canonical039": {
+      "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "SPECIFICATION_V3_ADDENDUM.md": "071e62b043707e15a019cad4f922f369b09508b5c0a2044228f992795eb91f66",
+      "REQUIREMENTS_TRACEABILITY.csv": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7"
+    },
+    "candidate0310": {
+      "SPECIFICATION.md": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "SPECIFICATION_V3_ADDENDUM.md": "071e62b043707e15a019cad4f922f369b09508b5c0a2044228f992795eb91f66",
+      "REQUIREMENTS_TRACEABILITY.csv": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7"
+    }
+  },
+  "all198texts_statuses_preserved": true,
+  "frozen039_component_sha256": "56944f8b55b04eae17f5b949c413925d0affc79bc0883c32219f171c9537587d",
+  "scope_limitations": "UI software tests/build only. Actual0310browser/data/mobile/source-release/install/CI/publication gates remain root-owned and separate. No runtime, backendpolicy, permissions, model or operational changes made by implementer.",
+  "source_version_and_package_changes_owner": "Root",
+  "model_calls": 0,
+  "training_runs": 0,
+  "real_task_creations_or_mutations": 0,
+  "primary_or_preview_service_changes": false,
+  "external_mutations": 0,
+  "public_copy_notice": "Local absolute user paths omitted from command copies; original JUnit reports remain in the private checkpoint."
+}

@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-13T02:32:33.4537917Z",
+  "success": true,
+  "scope": "Independent read-only review of the3line new0310publisher/history-test extension, plus formatting follow-up",
+  "reviewer": "publisher0310_independent",
+  "base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "functional_review": "PASS: exact version-equality branch affects only0.3.10; 0.3.9/0.3.8/0.3.7 and all older links included; all legacy rendering unchanged",
+  "identity_permission_secret_rights_and_current_run_gates_unchanged": true,
+  "tests_assert_complete_output_and_unchanged_input_bytes": true,
+  "format_finding": "Three added CRLF lines triggered git diff --check; normalized onlythose3lineendings toLF withoutchangingexecutablecode",
+  "final_diff_check_exit_code": 0,
+  "final_publisher_sha256": "be68e7745da7e907c58b610456fc0625af52fb9102c11e20e797071f725ae12a",
+  "final_test_sha256": "47533a162586a68a61de15b1e4087788504bdfea6873a98045cbc04c80d8e566",
+  "functional_focused_result": "143passed/1skipped in3.48s before line-ending-only normalization",
+  "full_candidate_and_frozen_CI_still_required": true,
+  "new_services_or_publication": false,
+  "model_calls": 0
+}

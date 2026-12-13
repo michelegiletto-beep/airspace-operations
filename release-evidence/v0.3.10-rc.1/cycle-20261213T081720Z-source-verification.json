@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-13T08:19:35.568568+00:00",
+  "version": "0.3.10-rc.1",
+  "source_base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "source_verification": {
+    "frontend_tests": 214,
+    "frontend_test_files": 28,
+    "focused_frontend_tests": 43,
+    "strict_typescript_and_vite_build": true,
+    "backend_passed": 721,
+    "backend_skipped": 21,
+    "backend_warnings": 1,
+    "backend_test_seconds": 135.13,
+    "publisher_focused_passed": 143,
+    "publisher_focused_skipped": 1
+  },
+  "evidence": [
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-count-frontend-public-safe.json",
+      "sha256": "5e7f03252b906937e56641ddbda149fbca9986d85b10966efeadead356069190"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-count-independent-source-review-public-safe.json",
+      "sha256": "62536d890d6dd736048205690aff89deebb54f4d668dfba7f78d705c8780cf0c"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-publisher0310-independent-review-public-safe.json",
+      "sha256": "40ab88e506b3263c97b45e282f4bbfad1a9bc973c049d792925e8afd98bcf9e4"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-preliminary-dependency-audit-public-safe.json",
+      "sha256": "b4aba0967afe9df248a1c52c4ed0965a1b1a823446308f4eb6564cd272943e97"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-publication-review-public-safe.json",
+      "sha256": "1479dfb41fd41c88d27c0fe955c722f620fffdaade7e94a3f19e72bfeb9b9e8c"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-counts-ui-root-observation-public-safe.json",
+      "sha256": "4bc5b8d74f4bd5e86d6ed6b1577d8b12e7ffa441f6663b64e06ed9380e46edc7"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-final-source-freeze-public-safe.json",
+      "sha256": "e95fa40255fc927c0c08e883b3e5100271411b341438d9915e6af14f35080989"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-development0310-browser-api-data-public-safe.json",
+      "sha256": "5d98e89640fe3cccf804bc785706ae7aa18489a3ba62e2ba0b0edd68993dbe73"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-continuation-start-public-safe.json",
+      "sha256": "47b7ce96efec61d692eb030d1a0361ef4d6c53e68719f825219e77b4348e187b"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-browser-api-data-public-safe.json",
+      "sha256": "4eff13590d87a70a5dff084b265a5cd4302983a8c1fcf22ee48c7a88d8a909ab"
+    }
+  ],
+  "scope": "Source tests, actual browser observations and current read-only API/copied persistent state. CI/container/clean-archive/publication gates remain separate.",
+  "prior_verifier_failure_preserved": true,
+  "harness_correction": "The first verifier expected an email in the mobile header. The responsive UI intentionally shows role and initial only. The corrected verifier checks no exposed email plus matching role while retaining private actor/session/tenant/native/source/audit checks.",
+  "model_calls": 0,
+  "training_runs": 0,
+  "task_state_changes": 0,
+  "operational_actions": 0,
+  "original_stable_operational_acceptance": false
+}

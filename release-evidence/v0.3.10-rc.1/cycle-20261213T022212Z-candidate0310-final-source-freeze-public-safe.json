@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-13T02:44:04.481516+00:00",
+  "success": true,
+  "scope": "Only changed TSX line-ending normalization and candidate metadata/browser observation update. No backend, dist, version, runtime, task-state, model or public mutation.",
+  "files": {
+    "frontend/src/CompanionDock.tsx": {
+      "bytes": 33344,
+      "sha256": "95f8e9f1850be7e424ee48d163730eb43d09bc447c1b3d87ff1de002be281a4c"
+    },
+    "frontend/src/CompanionTaskCounts.test.tsx": {
+      "bytes": 9890,
+      "sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111"
+    },
+    "AGENTS.md": {
+      "bytes": 56692,
+      "sha256": "4fdfd2cc5882ec5fb178fecc196dfd2f3c376238bcdc180cb7e5b1b1729bc194"
+    },
+    "STATUS.md": {
+      "bytes": 89240,
+      "sha256": "bfdab2374b96fadcb847dd36cde5c50cb34fe17a05babb1f122849f7d18af47f"
+    },
+    "PLAN.md": {
+      "bytes": 46258,
+      "sha256": "53bca684edea93b857afb58283b2283e748f9608d9f97a9d08d5f2157883ac78"
+    },
+    "README.md": {
+      "bytes": 29232,
+      "sha256": "e684175c17ed0091972a4095a5f57421a4bb5895caca511776e94100189b8705"
+    },
+    "improvement/cycles/2026-12-13T022212Z-task-counts.json": {
+      "bytes": 9597,
+      "sha256": "bd4e0f78c212a1e07e1bcd30ed45fca06d85dca9b6f89748d4ba27a2f25b1596"
+    },
+    "publication/status.json": {
+      "bytes": 23240,
+      "sha256": "007e6c31dec6fd53aef9f70f5f387ecc36648fd20292145d35271119db5f8b98"
+    },
+    "publication/releases/0.3.10-rc.1/release-notes.md": {
+      "bytes": 2717,
+      "sha256": "758780090c1582077ad074ec1d953f4c0af00372f4c9e165c109afd9f4aafe56"
+    }
+  },
+  "line_ending_normalization": {
+    "frontend/src/CompanionDock.tsx": {
+      "before_sha256": "d1241858fa8bc175c21266c4d086624a3048ec597e43e81a5a3fb79012f25961",
+      "after_sha256": "95f8e9f1850be7e424ee48d163730eb43d09bc447c1b3d87ff1de002be281a4c",
+      "before_bytes": 33636,
+      "after_bytes": 33344,
+      "only_line_endings_changed": true
+    },
+    "frontend/src/CompanionTaskCounts.test.tsx": {
+      "before_sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111",
+      "after_sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111",
+      "before_bytes": 9890,
+      "after_bytes": 9890,
+      "only_line_endings_changed": true
+    }
+  },
+  "actual_ui_observation_receipt": {
+    "name": "task-counts-ui-root-observation-public-safe.json",
+    "sha256": "4bc5b8d74f4bd5e86d6ed6b1577d8b12e7ffa441f6663b64e06ed9380e46edc7"
+  },
+  "protected_backend_dist_version_spec_csv_unchanged": true,
+  "original_test_receipts_preserved": "Existing source-test/build receipts retain original dated pre-normalization hashes; normalization changes line endings only. No tests were rerun by this metadata update.",
+  "model_calls": 0,
+  "external_mutations": 0
+}

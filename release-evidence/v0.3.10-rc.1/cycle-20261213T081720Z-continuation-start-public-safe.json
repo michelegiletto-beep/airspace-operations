@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-13T08:18:24.729580+00:00",
+  "prior_cycle": "2026-12-13T022212Z",
+  "interruption": "Usage limit interrupted the run after source and actual browser checks, before final source freeze/publication. No release was created. Historical receipts retain their original bytes.",
+  "verifier_correction": "Prior verifier incorrectly required a visible email, while the actual responsive UI intentionally shows role and initial only. Corrected to require no exposed email plus matching role; private existing actor/session, tenant, persistent state and all native/API/source checks remain. Failed receipt preserved.",
+  "model_calls": 0,
+  "training_runs": 0,
+  "prior_false_receipt": {
+    "file": "development0310-browser-api-data-public-safe.json",
+    "sha256": "5d98e89640fe3cccf804bc785706ae7aa18489a3ba62e2ba0b0edd68993dbe73"
+  },
+  "only_text_line_endings_normalized": true,
+  "runtime_bound_source_50_unchanged": true
+}

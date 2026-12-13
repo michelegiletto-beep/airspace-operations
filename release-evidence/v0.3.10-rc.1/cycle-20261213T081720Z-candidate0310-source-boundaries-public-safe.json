@@ -1,0 +1,34 @@
+{
+  "at": "2026-12-13T08:18:45.629000+00:00",
+  "success": true,
+  "scope": "Working candidate source/baseline/rights/secret/media checks only; no package, publisher main, network, runtime or model action",
+  "version": "0.3.10-rc.1",
+  "base_main": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "public_source_files_scanned": 1276,
+  "secret_pattern_findings": 0,
+  "secret_pattern_scope": "Existing package_release.SECRET_PATTERNS; not comprehensive secret or application vulnerability detection",
+  "specification_and_all198_requirement_rows_exact": true,
+  "companion_policy_and_authority_source_unchanged": true,
+  "code_and_asset_licences_exact": true,
+  "owned_asset_provenance_hashes_and_reserved_rights_exact": true,
+  "prior039_active_ledger_preserved_byte_for_byte_in_history": [
+    "publication/history/0.3.9-rc.1-before-0.3.10-handover.json"
+  ],
+  "active_ledger_prepared0310_installed_primary039_separate": true,
+  "reviewed_notes": {
+    "path": "publication/releases/0.3.10-rc.1/release-notes.md",
+    "sha256": "d46babd0bb0140467e2e5b7ecad69eea6d8751f9a979a276bfc85f49106afaff"
+  },
+  "reviewed_media": {
+    "path": "publication/media/0.3.10-rc.1/task-counts-mobile.jpg",
+    "bytes": 40127,
+    "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+    "encoding_guard_passed": true
+  },
+  "source_boundary_checks_passed": true,
+  "actual_visual_review_separate": true,
+  "final_frozen_commit_and_CI_archive_publication_retrieval_still_required": true,
+  "site_gate_waived": false,
+  "model_calls": 0,
+  "remote_or_runtime_mutations": 0
+}

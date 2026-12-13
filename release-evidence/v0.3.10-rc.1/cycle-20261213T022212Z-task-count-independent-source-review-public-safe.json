@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-13T02:32:33.4939975Z",
+  "success": true,
+  "scope": "Independent source/domain/security review; no browser action, data change or model evaluation",
+  "candidate": "0.3.10-rc.1",
+  "reviewed_files": {
+    "frontend/src/CompanionTaskCounts.test.tsx": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111",
+    "frontend/src/CompanionDock.tsx": "d1241858fa8bc175c21266c4d086624a3048ec597e43e81a5a3fb79012f25961"
+  },
+  "verdict": "PASS for reviewed source change; actual browser/clean-install/CI/publication remain separate",
+  "unfinished_definition": "Exactly existing Open and In Progress tasks; Completed and Cancelled remain visible in saved total/cards",
+  "unknown_state_count": "No numeric count during loading/error/malformed/wrong-owner/current-actor transition; validated zero remains numeric",
+  "all_four_task_states_and_versioned_put_unchanged": true,
+  "tenant_actor_confirmation_model_authority_and_workflow_controls_unchanged": true,
+  "new_regressions": "9cases cover2saved/1unfinished, allstates/versionedPUT, finished-only vs empty, reload/error/retry withoutwrites, malformed/wrongowner, lateactorread",
+  "author_actual_results": "6baselinefail/3pass,43focusedpass,214fullfrontendpass; TS/Vitebuild passed",
+  "independent_test_rerun_performed": false,
+  "generated_data_files_compared": 13,
+  "generated_data_files_exact_prior039": 13,
+  "model_weights_rights_and_training_results_changed": false,
+  "pending": [
+    "Actual desktop/mobile/keyboard count wording and motion proof",
+    "Complete candidate secret/rights/current version/media checks",
+    "Current-source CI and exact archive installation/retrieval gates"
+  ],
+  "source_only_acceptance": true,
+  "operational_acceptance": false,
+  "model_calls": 0
+}

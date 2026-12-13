@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-13T02:25:31.532924+00:00",
+  "scope": "Current advisory-only checks of unchanged039 API/core requirements and full frontend package lock; suitable preliminary input for separate0310 candidate, not its final CI gate",
+  "source_input_hashes": {
+    "frontend/package.json": "7cfcf36ee29600cdc2b33307200e57c0f4ea33145f6b587812e8edd5bb6b5bf8",
+    "frontend/package-lock.json": "fd8f5bea794fd17bbd7cad30edde930206da224cadd14ab39343354a6f0082ed",
+    "requirements.lock.txt": "507db7eaae52d11be4500e5b1f14e51d03bf07185c582b8504fcbe7490cfab7f"
+  },
+  "source_inputs_unchanged": true,
+  "packages_installed_or_updated": false,
+  "fix_used": false,
+  "application_model_calls": 0,
+  "frontend": {
+    "exit_code": 0,
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 4,
+        "dev": 130,
+        "optional": 27,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 133
+      }
+    },
+    "vulnerabilities": {},
+    "error": null
+  },
+  "core_python": {
+    "exit_code": 0,
+    "packages": 37,
+    "findings": [],
+    "fixes": []
+  },
+  "local_audit_output_bytes": 440764,
+  "final_candidate_dependency_gates_still_required": true,
+  "site_shared_framework_gate_unchanged": true,
+  "comprehensive_security_assurance_claimed": false,
+  "sources": [
+    "https://docs.npmjs.com/cli/v11/commands/npm-audit/",
+    "https://pypi.org/",
+    "https://google.github.io/osv.dev/api/"
+  ]
+}

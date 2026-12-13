@@ -1,0 +1,91 @@
+{
+  "cycle_id": "2026-12-13T081720Z-release-continuation",
+  "triggered_at": "2026-12-13T08:17:20Z",
+  "checkpoint_at": "2026-12-13T08:19:35.569141+00:00",
+  "state": "Prepared; source freeze and gated publication pending",
+  "release": "0.3.10-rc.1",
+  "source_base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "source_commit": null,
+  "prior_cycle": "improvement/cycles/2026-12-13T022212Z-task-counts.json",
+  "interruption": "Usage limit interrupted the prior cycle before publication. No prior release gate or result was inferred.",
+  "implemented": "Explicit unfinished task count and total saved-task definition; successful zero remains numeric while loading/error/invalid/current-actor changes hide unknown counts.",
+  "verification": {
+    "frontend_tests": 214,
+    "frontend_test_files": 28,
+    "focused_frontend_tests": 43,
+    "strict_typescript_and_vite_build": true,
+    "backend_passed": 721,
+    "backend_skipped": 21,
+    "backend_warnings": 1,
+    "backend_test_seconds": 135.13,
+    "publisher_focused_passed": 143,
+    "publisher_focused_skipped": 1
+  },
+  "actual_browser": "The earlier actual 430 by 1000 browser capture shows one Open and one Completed saved task, one unfinished, two saved and keyboard Reload focus with no horizontal overflow. Actual pause and resume UI states were observed and the viewport was restored.",
+  "current_api_and_data": "The fresh 08:18 read-only check correlates the actual DOM to 28 copied records, two tasks, eight Completed jobs and valid audit 65; all 50 runtime source files, current native ownership and the healthy worker were verified. Only the earlier operator login added one session, audit record and outbox event. Primary 0.3.9 audit 64, preview 0.3.9 audit 62, original 20-record backup with audit 50, ownership pointer, key and policy remain unchanged.",
+  "evidence": [
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-count-frontend-public-safe.json",
+      "sha256": "5e7f03252b906937e56641ddbda149fbca9986d85b10966efeadead356069190"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-count-independent-source-review-public-safe.json",
+      "sha256": "62536d890d6dd736048205690aff89deebb54f4d668dfba7f78d705c8780cf0c"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-publisher0310-independent-review-public-safe.json",
+      "sha256": "40ab88e506b3263c97b45e282f4bbfad1a9bc973c049d792925e8afd98bcf9e4"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-preliminary-dependency-audit-public-safe.json",
+      "sha256": "b4aba0967afe9df248a1c52c4ed0965a1b1a823446308f4eb6564cd272943e97"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-publication-review-public-safe.json",
+      "sha256": "1479dfb41fd41c88d27c0fe955c722f620fffdaade7e94a3f19e72bfeb9b9e8c"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-counts-ui-root-observation-public-safe.json",
+      "sha256": "4bc5b8d74f4bd5e86d6ed6b1577d8b12e7ffa441f6663b64e06ed9380e46edc7"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-final-source-freeze-public-safe.json",
+      "sha256": "e95fa40255fc927c0c08e883b3e5100271411b341438d9915e6af14f35080989"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-development0310-browser-api-data-public-safe.json",
+      "sha256": "5d98e89640fe3cccf804bc785706ae7aa18489a3ba62e2ba0b0edd68993dbe73"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-continuation-start-public-safe.json",
+      "sha256": "47b7ce96efec61d692eb030d1a0361ef4d6c53e68719f825219e77b4348e187b"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-browser-api-data-public-safe.json",
+      "sha256": "4eff13590d87a70a5dff084b265a5cd4302983a8c1fcf22ee48c7a88d8a909ab"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-source-verification.json"
+    }
+  ],
+  "publication": {
+    "state": "Prepared",
+    "current_versions": {
+      "github": "0.3.9-rc.1",
+      "huggingface_model": "0.3.9-rc.1",
+      "huggingface_dataset": "0.3.9-rc.1",
+      "huggingface_space": "0.3.9-rc.1",
+      "system_lab": "0.3.8-rc.1"
+    },
+    "site_gate": "Site105 unchanged and held by the separately scoped framework security gate; no waiver"
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "task_state_changes": 0,
+  "permissions_or_policy_changes": 0,
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "retrospective": "The count wording was verified without changing task-state semantics or adding requests. The interrupted run retained evidence; the responsive-email verifier assumption was corrected and its failure preserved. Source verification does not imply publication or operational acceptance.",
+  "next_prompt": "Finish exact frozen source and unchanged CI, container, archive, installation and publication gates for 0.3.10. Independently retrieve exact downloads and media before advancing destination states. Keep 0.3.9 services and all prior releases, source, data and rights. No model call is needed. If a gate fails or the 45 minute bound approaches, retain the exact failure and next bounded action without waiving it. Do not send emails or contact people."
+}

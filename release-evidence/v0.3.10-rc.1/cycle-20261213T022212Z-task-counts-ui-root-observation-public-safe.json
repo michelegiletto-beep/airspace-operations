@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-13T02:44:04.481516+00:00",
+  "success": true,
+  "scope": "Actual browser observations reported by the root execution owner; detailed runtime/UI receipts are separate. No new test or model execution by this metadata update.",
+  "records_in_real_copied_store": 28,
+  "saved_tasks": 2,
+  "task_status_counts": {
+    "Open": 1,
+    "Completed": 1
+  },
+  "tab_label": "Tasks (1 unfinished)",
+  "total_saved_and_definition_visible": true,
+  "definition": "Open and In Progress tasks are unfinished.",
+  "mobile_viewport": {
+    "width": 430,
+    "height": 1000,
+    "horizontal_overflow": false
+  },
+  "keyboard_focus_observed": "Reload saved tasks",
+  "screenshot": {
+    "private_capture_basename": "task-counts-mobile-normal1.jpg",
+    "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+    "bytes": 40127,
+    "privacy_review": "PASS reported by root",
+    "public_path": "publication/media/0.3.10-rc.1/task-counts-mobile.jpg",
+    "copy_owner": "Root; exact JPEG copy only"
+  },
+  "model_calls": 0,
+  "task_state_mutations": 0,
+  "primary039_unchanged": true,
+  "frozen_backend_dist_version_files_unchanged_by_this_update": true
+}
