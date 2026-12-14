@@ -1,0 +1,204 @@
+{
+  "at": "2026-12-13T20:44:40.735783+00:00",
+  "success": false,
+  "runtime_availability_verified": false,
+  "result": "Read-only persistent-data preservation passes. Current owned services and anonymous API availability fail; no current version/health/401 success is claimed.",
+  "diagnostic_receipt": "runtime-continuity-diagnostic-public-safe.json",
+  "diagnostic_receipt_sha256": "71a3ca149a55cccca816c9bc69d5d4334870db79654945137d2c9fbc0e9b80c6",
+  "historical_strict_verifier_failures_retained": [
+    "runtime039-continuity-public-safe.json",
+    "development0310-browser-api-data-public-safe.json"
+  ],
+  "historical_physical_failures": {
+    "primary": {
+      "success": false,
+      "changed_file_names": [
+        "airspace.db-shm"
+      ],
+      "scope": "Physical SQLite/WAL/SHM hashes; logical state separately verified"
+    },
+    "preview": {
+      "success": false,
+      "changed_file_names": [
+        "airspace.db-shm"
+      ],
+      "scope": "Physical SQLite/WAL/SHM hashes; logical state separately verified"
+    },
+    "original": {
+      "success": true,
+      "changed_file_names": [],
+      "scope": "Physical SQLite/WAL/SHM hashes; logical state separately verified"
+    }
+  },
+  "physical_drift_cause": "Not established. No cause attributed to the database engine or to the read-only verifier.",
+  "all_logical_stores_integrity_foreign_keys_and_hmac_audit_valid": true,
+  "all_logical_stores_unchanged_during_check": true,
+  "persistent_states": {
+    "primary": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+      "audit_valid": true
+    },
+    "preview": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 62,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "34bb2a3993164905aa318badd22235c1eeb0e6549a284781a93a86e5379d84ab",
+      "audit_valid": true
+    },
+    "original": {
+      "records": 20,
+      "tasks": 2,
+      "audit_count": 50,
+      "jobs": {
+        "Completed": 6
+      },
+      "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+      "audit_valid": true
+    },
+    "original_backup": {
+      "records": 20,
+      "tasks": 2,
+      "audit_count": 50,
+      "jobs": {
+        "Completed": 6
+      },
+      "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+      "audit_valid": true
+    },
+    "current_backup": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 64,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+      "audit_valid": true
+    },
+    "development": {
+      "records": 28,
+      "tasks": 2,
+      "audit_count": 65,
+      "jobs": {
+        "Completed": 8
+      },
+      "all_tables_sha256": "ccee9c73a41ef08ee8f44b2ea02eb729734d6accaeb133055cf59a93b50ab868",
+      "audit_valid": true
+    }
+  },
+  "known_primary_preview_original_logical_content_exact": true,
+  "current_owned_family_counts": {
+    "primary": {
+      "api": {
+        "expected_owned_count": 2,
+        "current_matching_count": 0
+      },
+      "worker": {
+        "expected_owned_count": 2,
+        "current_matching_count": 0
+      }
+    },
+    "preview": {
+      "worker": {
+        "expected_owned_count": 3,
+        "current_matching_count": 0
+      },
+      "api": {
+        "expected_owned_count": 3,
+        "current_matching_count": 0
+      }
+    },
+    "development": {
+      "api": {
+        "expected_owned_count": 2,
+        "current_matching_count": 0
+      },
+      "worker": {
+        "expected_owned_count": 2,
+        "current_matching_count": 0
+      }
+    }
+  },
+  "listeners_observed_for_8787_8797_8798_8799": 0,
+  "native_query_only_checks": "Exact historical owned families absent from current inventory; native identity checks cannot establish liveness. No process control performed.",
+  "fresh_api_failure_reasons": [
+    {
+      "port": 8787,
+      "path": "/api/v1/health",
+      "authenticated": false,
+      "at": "2026-12-13T20:44:34.582268+00:00",
+      "success": false,
+      "error_type": "URLError",
+      "reason_type": "ConnectionRefusedError",
+      "errno": 10061,
+      "winerror": 10061,
+      "reason": "[WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione"
+    },
+    {
+      "port": 8797,
+      "path": "/api/v1/health",
+      "authenticated": false,
+      "at": "2026-12-13T20:44:36.635660+00:00",
+      "success": false,
+      "error_type": "URLError",
+      "reason_type": "ConnectionRefusedError",
+      "errno": 10061,
+      "winerror": 10061,
+      "reason": "[WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione"
+    },
+    {
+      "port": 8798,
+      "path": "/api/v1/health",
+      "authenticated": false,
+      "at": "2026-12-13T20:44:38.676888+00:00",
+      "success": false,
+      "error_type": "URLError",
+      "reason_type": "ConnectionRefusedError",
+      "errno": 10061,
+      "winerror": 10061,
+      "reason": "[WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione"
+    }
+  ],
+  "anonymous_boundary_attempts_in_diagnostic": 15,
+  "current_version_or_401_result_claimed": false,
+  "source_profiles_keys_policy_pointer_and_interpreter_metadata_verified": true,
+  "preserved_requirements": {
+    "original_specification": {
+      "sha256": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "expected_sha256": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "success": true
+    },
+    "root_requirement_csv": {
+      "sha256": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a",
+      "expected_sha256": "00b6908f4ed201fc994a75f3d6df34230e87967c1a7e659a8c24a9dd056d0c6a",
+      "success": true,
+      "requirement_rows": 198
+    },
+    "canonical_requirement_csv": {
+      "sha256": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+      "expected_sha256": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+      "success": true,
+      "requirement_rows": 198
+    }
+  },
+  "next_action": "Stop before any Windows archive run that requires verified live native/API continuity. A separately reviewed fresh identity-bound recovery plan is required to restore the unavailable owned services; preserve the primary/preview/development stores and all frozen receipts. Never execute historical recovery/start/stop/promotion mains or act on historical PIDs. After separately authorized recovery, rerun read-only API/version/401/native ownership proof and logical preservation before later installation/publication gates.",
+  "model_calls": 0,
+  "authentications": 0,
+  "task_writes": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "metadata_changes": false,
+  "database_writes": false,
+  "operational_acceptance": false,
+  "private_paths_process_ids_actor_ids_email_task_titles_tokens_excluded": true
+}

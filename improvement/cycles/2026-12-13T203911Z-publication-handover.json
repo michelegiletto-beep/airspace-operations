@@ -1,0 +1,227 @@
+{
+  "cycle_id": "2026-12-13T203911Z-publication-handover",
+  "triggered_at": "2026-12-13T20:39:11Z",
+  "checkpoint_at": "2026-12-13T21:07:06.053199+00:00",
+  "state": "Metadata handover draft; default Windows archive gate failed without waiver; runtime services unavailable; final Space responsive review pending",
+  "release": "0.3.10-rc.1",
+  "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "main_metadata_parent": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "prior_cycle": "improvement/cycles/2026-12-13T081720Z-release-continuation.json",
+  "scope": "Metadata-only handover in isolated checkout; frozen source/runtime/index remain separate. No commit or publication by draft author.",
+  "publication": {
+    "github": {
+      "state": "Independently Retrieved",
+      "run_id": 49087054369,
+      "release_id": 480223864,
+      "assets": 9
+    },
+    "huggingface": [
+      {
+        "repository": "Magic51/system-lab-airspace-shall-router",
+        "revision": "bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2",
+        "state": "Independently Retrieved"
+      },
+      {
+        "repository": "Magic51/system-lab-airspace-source-annotations",
+        "revision": "d7021023308c0d87925c96affa74ba5821905e80",
+        "state": "Independently Retrieved"
+      },
+      {
+        "repository": "Magic51/system-lab-airspace-evaluation",
+        "revision": "446ed70e45ad48c98c9f0f8a58ceb46651660e99",
+        "state": "Independently Retrieved",
+        "previous_published_revisions_retained": [
+          "616e7b6244dbcd42e5b6ffa1049800e50830f1aa",
+          "c71598dc3ad757341b4b9b3d34d84e7d92149706"
+        ],
+        "final_responsive_browser_verification": "Pending"
+      }
+    ],
+    "site": {
+      "site_version": 105,
+      "version": "0.3.8-rc.1",
+      "state": "Independently Retrieved",
+      "prepared_update": "0.3.9-rc.1 security blocked; no new save or deployment"
+    }
+  },
+  "runtime": "Six logical stores retain exact HMAC, foreign-key, integrity and table-hash checks; three runtime process families are absent or differ and fifteen loopback requests failed. No recovery, restart or promotion ran. Initial physical-file hash guard failures remain preserved without an assigned cause.",
+  "windows_archive": {
+    "state": "Failed; no waiver",
+    "attempts": 1,
+    "completed_at": "2026-12-13T21:00:31.858810+00:00",
+    "default_options_used": true,
+    "verifier_modified": false,
+    "dependency_installation_return_code": 0,
+    "primary_failure": {
+      "error_type": "subprocess.TimeoutExpired",
+      "stage": "Empty isolated SQLite/TestClient API probe",
+      "source_line": 44,
+      "unchanged_deadline_seconds": 30,
+      "probe_result_verified": false
+    },
+    "secondary_failure": {
+      "error_type": "FileNotFoundError",
+      "cause": "The unhandled child timeout stopped the verifier before it wrote its standalone-result JSON; the wrapper retained child stderr and recorded the absent-result error."
+    },
+    "pytest_suite_started": false,
+    "standalone_result_written": false,
+    "fresh_six_store_preservation_before_after": true,
+    "reserve_available": true,
+    "separate_phase_diagnostic": {
+      "state": "Completed diagnostic only; default gate still failed",
+      "seconds": 13.886944100260735,
+      "exit_code": 0,
+      "suite_started": false,
+      "verification_retry": false,
+      "root_cause": "Not established",
+      "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-isolated-probe-diagnostic-public-safe.json"
+    },
+    "evidence": [
+      "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-default-public-safe.json",
+      "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-default-failure-analysis-public-safe.json"
+    ]
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "task_confirmations": 0,
+  "permissions_or_policy_changes": 0,
+  "full_original_specification_accepted": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "evidence": [
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-archive0310-verification-summary-public-safe.json",
+      "sha256": "fc2a8139b66d4074a4167bfdb9936b53871d5ab894c7a7451d11918a711cca8f"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-candidate0310-commit-independent-review-public-safe.json",
+      "sha256": "d245d65bc54c689f7b6df79f409bd313a0abf1e0a98967e1288727d6f9cf76e6"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-candidate0310-staged-independent-review-public-safe.json",
+      "sha256": "957f0f64070fb4b2c54637ef913300bf25a8c95f00e12c45505e4a700887d7bd"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-ci0310-verification-summary-public-safe.json",
+      "sha256": "ef6fba0dd694d8d072289bc4ab1fbfb0dba6d32edd2c0e48bc5c8fb5ed54c6dc"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-browser-correction-independent-public-safe.json",
+      "sha256": "1da657989cfdcf564c2b2db09882df8c303dc626e7d5e1dcb386770c95230844"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-historical-motion-roi-public-safe.json",
+      "sha256": "afed48b3d648fdb061079ab6699299efe51ea33390b354aeba8f69a98fc45ebe"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-public0310-independent-public-safe.json",
+      "sha256": "8aad23622425715e1e836465053f548257a756dfc764761fd7c2e18788507b4f"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-windows0310-preparation-public-safe.json",
+      "sha256": "43397f35c1d7fdd3d585c1eb96a591fbeebeb9dc78adfb194c43824005f92238"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-independent-public-safe.json",
+      "sha256": "1e317c29faadecb5e01b5dd85866689ee8a7e05dd699cf40eb710a12852384c8"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime039-initial-readonly-failure-public-safe.json",
+      "sha256": "e41ce186d53ad7aeb5fa1fd7363c09e5914cc9fc7310246d13abb3680dcba250"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-development0310-initial-readonly-failure-public-safe.json",
+      "sha256": "5e55f6f3e3f524ccc74714d03fa6084c8a31c823c66b0ba6ec120d84f35e160c"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-public0310-continuity-public-safe.json",
+      "sha256": "23811869f0858ecaea7652a36f9abcb187e329c482a1d883a9e064003a7ecb98"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-public0310-continuity-corrected-public-safe.json",
+      "sha256": "9c406f7fbf4d4ca900a5676b910e400427baa0612b1774ce687771270470f4ec"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime-continuity-diagnostic-public-safe.json",
+      "sha256": "71a3ca149a55cccca816c9bc69d5d4334870db79654945137d2c9fbc0e9b80c6"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime-continuity-summary-public-safe.json",
+      "sha256": "1d552ee1354bb576bf84890466ff38cdf0a533046a7d63f3e22d2e69a3459f34"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-final-display-independent-public-safe.json",
+      "sha256": "d197dc19a74c8c81c6228c93134065ed5e5fe00ee91828e05ebee53d12e27c5d"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-space-display-browser-observations-public-safe.json",
+      "sha256": "bc453e121e18ddec92e7cc594d55755816c95eb1e07ea1d51c12bffa86b87533"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-default-public-safe.json",
+      "sha256": "184d38c941d6d161042fc896086a9d48a1ab90e7836f42d33ed270b4fdcdc4c2"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-default-failure-analysis-public-safe.json",
+      "sha256": "655f66544e9a60aff0b5dc4adc207be515350d2383e8d5afed642da1149cc120"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-current-wrapper-independent-review-public-safe.json",
+      "sha256": "5d25ac7d1880a03c79130863c1d6824e08588f7875efe98ff6ab54b55dab43da"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime-continuity-isolation-decision-public-safe.json",
+      "sha256": "25501351467b7c11e7d571521de578f40e6bc82c90d7263671deeeed02ada7df"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-isolated-probe-diagnostic-public-safe.json",
+      "sha256": "fc97519b05ce0110879cf41849c5cbeae962b1b6a28421ca1939c3772b57cb32"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-archival-byte-preservation-review-public-safe.json",
+      "sha256": "6418c2c817bdafe5ee7ee2f6fa37cd152d1d2a7b83678f92928b3e140d99ebf6"
+    }
+  ],
+  "retrospective": "Exact release and parent-main CI have distinct receipts. Destination retrieval retains its source and publication timestamp. Six logical stores remain preserved while absent current services prevent an availability claim. Physical SHM drift has no assigned cause. Initial runtime and Site-verifier failures are retained. The initial Space image was oversized. Its first sizing fix passed desktop observation but retained mobile document overflow. A second index-only wrapping fix is independently retrieved with prior heads and all other files preserved; browser timeouts leave final responsive review pending. The one default Windows attempt installed dependencies but timed out in the unchanged 30 second empty-database API probe before pytest or standalone-result output. The wrapper secondary error does not replace that primary failure. Fresh six-store physical and logical preservation passed; no deadline, acceptance or prior failed gate was waived. A separate once-only phase diagnostic completed in 13.887 seconds with health 200 and protected-route 401 responses. It ran no pytest suite and was not a default verifier retry or acceptance pass. The original 30 second timeout cause remains unestablished and the default Windows gate remains failed.",
+  "next_prompt": "Read this cycle, publication/status.json and current private receipts. Within 45 active minutes, prioritize controlled availability recovery for the unavailable 0.3.9 primary and preview and separate 0.3.10 development runtime. Start from fresh source/profile/process identities and six preserved logical stores; prepare an identity-bound recovery and rollback plan preserving backups, audit key and actor/tenant policy. Never run historical recovery mains or act on historical PIDs. Require actual API/version/authentication boundaries, worker ownership and browser-to-persistent-data proof before declaring recovery or promotion. Retain the failed once-only default Windows gate: dependency installation returned 0, then the unchanged 30 second empty SQLite/TestClient API probe timed out before pytest and standalone-result output. Read the separate bounded phase diagnostic; it is not a retry or pass. Diagnose before proposing any distinct fix or separately reviewed attempt; never extend or waive the frozen deadline. Then finish final Space responsive review and viewport restoration if still pending. Finish the reviewed metadata handover with its actual main CI and independent retrieval; its parent CI is not a handover result. Preserve frozen 0.3.10 source/tag/nine assets, all prior releases, original specification and all 198 requirement texts/statuses and exact CSV bytes. Site 105 remains 0.3.8 behind its separate security gate; no Site deployment or broader Site work. Use zero model calls and no training. No emails, people contact, purchases, self-approval, aircraft commands, authority decisions or communication tools. Record actual failures and the next bounded action.",
+  "parent_main_ci": {
+    "state": "Verified",
+    "run_id": 49088002104,
+    "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "conclusion": "success",
+    "container_postgresql_worker_restoration": "success",
+    "publisher": "skipped",
+    "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-public0310-continuity-corrected-public-safe.json",
+    "scope": "Actual completed main CI for frozen parent source; this does not verify a future metadata handover commit."
+  },
+  "space_display_review": {
+    "scope": "Actual browser observations reported by the root execution owner; metadata author performed no fresh browser operation. Image bytes remain private.",
+    "initial_space_revision": "616e7b6244dbcd42e5b6ffa1049800e50830f1aa",
+    "first_sizing_fix_revision": "c71598dc3ad757341b4b9b3d34d84e7d92149706",
+    "final_space_revision": "446ed70e45ad48c98c9f0f8a58ceb46651660e99",
+    "before_fix": "The 415px source capture was displayed at approximately 1200px in the Space presentation.",
+    "desktop_first_sizing_fix": {
+      "actual_figure_width_css_px": 352,
+      "cap_css": "22rem",
+      "observed": true
+    },
+    "phone_first_sizing_fix": {
+      "viewport_width_css_px": 430,
+      "image_width_css_px": 352,
+      "document_scroll_width_css_px": 555,
+      "responsive_acceptance": false
+    },
+    "second_fix": "Published Space index additionally wraps long content in main; exact final HTTP retrieval passed.",
+    "final_responsive_browser_verification_performed": false,
+    "final_responsive_browser_verification_status": "Pending: three 30 second browser navigation timeouts and a kernel reset prevented final layout verification.",
+    "viewport_reset_status": "Pending actual browser confirmation",
+    "public_screenshots_added": 0,
+    "software_tag_or_archive_changed": false,
+    "model_calls": 0,
+    "authentications": 0,
+    "training_runs": 0,
+    "runtime_changes": false,
+    "operational_acceptance": false,
+    "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-space-display-browser-observations-public-safe.json"
+  }
+}

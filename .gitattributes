@@ -13,3 +13,7 @@ models/runs/** -text
 sources/** -text
 release-evidence/** -text
 SPECIFICATION.md -text
+
+# Preserve exact byte archives in the current metadata handover.
+/README.md -text
+/publication/history/0.2.0-rc.1-publication-record-before0310.md -text

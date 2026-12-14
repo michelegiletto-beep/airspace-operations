@@ -1,0 +1,255 @@
+{
+  "at": "2026-12-13T20:43:17.638497+00:00",
+  "success": true,
+  "scope": "Fresh anonymous exact main/tag/release nine-asset metadata and actual CI status; live Site authored-byte continuity. Prior independently downloaded release bodies are retained and are not redownloaded.",
+  "remote_writes": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "fresh_zip_download": false,
+  "runtime_changes": false,
+  "operational_acceptance": false,
+  "prior_failed_receipt": {
+    "path": "public0310-continuity-public-safe.json",
+    "sha256": "23811869f0858ecaea7652a36f9abcb187e329c482a1d883a9e064003a7ecb98",
+    "cause": "Initial verifier misread abbreviated Site105/version038 wording as a 105038-byte requirement. The exact authoritative baseline SHA256 always matched. Initial script and failure receipt are preserved.",
+    "corrected_check": "Require 53167 authored bytes and exact independently verified Site105/0.3.8 baseline SHA256; no hosting comparator or security gate changed."
+  },
+  "github": {
+    "main": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "tag": "v0.3.10-rc.1",
+    "tag_target": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "tree_sha": "8b1d02ea32af74eed87eb45c264dad23055446c5",
+    "release_id": 480223864,
+    "published_at": "2026-12-13T08:33:21Z",
+    "nine_asset_metadata_exact": true,
+    "assets": [
+      {
+        "id": 873760023,
+        "name": "ci-verification.json",
+        "bytes": 25727,
+        "digest": "sha256:05e0546740793ede26458325d6132893f7046bc1a79a37d64f12796489acadb6",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/ci-verification.json",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873760011,
+        "name": "LICENSE",
+        "bytes": 11358,
+        "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/LICENSE",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873760021,
+        "name": "release-gates.json",
+        "bytes": 1047,
+        "digest": "sha256:493c1277122a079a20ef1ff00ed7e2841c9cf38bd3de636766628828d836f853",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/release-gates.json",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873759994,
+        "name": "RELEASE_PROVENANCE.json",
+        "bytes": 174241,
+        "digest": "sha256:0bb7da7c599b14760d58858bf933ec3d7cf8d237307a9f24d060f9f96bffa0df",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/RELEASE_PROVENANCE.json",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873759986,
+        "name": "SBOM.cdx.json",
+        "bytes": 80301,
+        "digest": "sha256:a468079a654a571f8c4f80f4c5f164b9cad5604ecb03df5d8ab2e6a9c590f4f9",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/SBOM.cdx.json",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873759996,
+        "name": "SHA256SUMS.txt",
+        "bytes": 113,
+        "digest": "sha256:81082d88febf1b40bcf40cad003104d8ac6c2133a6f90b867df6e28add4b2c14",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/SHA256SUMS.txt",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873760020,
+        "name": "standalone-archive-verification.json",
+        "bytes": 9727,
+        "digest": "sha256:6a67e1b6a7c41aec6055cafc3f8fa3decedfcde1ffb8fb9e3a0225262e413ae2",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/standalone-archive-verification.json",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873759989,
+        "name": "System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+        "bytes": 18069576,
+        "digest": "sha256:348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+        "matches_prior_independent_download": true
+      },
+      {
+        "id": 873759988,
+        "name": "THIRD_PARTY_NOTICES.md",
+        "bytes": 13971,
+        "digest": "sha256:bfd87cf668eaed323ae995a32d3e86e143fe4c92e752f2e780d20f490236c86d",
+        "download_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/THIRD_PARTY_NOTICES.md",
+        "matches_prior_independent_download": true
+      }
+    ],
+    "release_ci": {
+      "run_id": 49087054369,
+      "head_branch": "release/0.3.10-rc.1",
+      "head_sha": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "actual_exact_main_push_runs": [
+      {
+        "run_id": 49088002104,
+        "name": "Engineering verification",
+        "head_sha": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+        "head_branch": "main",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-13T08:36:44Z",
+        "updated_at": "2026-12-13T08:39:22Z",
+        "jobs": [
+          {
+            "name": "containers-postgresql",
+            "status": "completed",
+            "conclusion": "success",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare isolated ephemeral configuration",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Full software suite",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Build actual application and spatial database containers",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Reject incomplete database initialization",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Start and verify container health",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Actual running container worker and authenticated API",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "PostgreSQL extensions, concurrency and workflow isolation",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Actual PostgreSQL backup and restoration",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Collect isolated container failure diagnostics",
+                "status": "completed",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Stop this isolated verification deployment",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "name": "publish-candidate",
+            "status": "completed",
+            "conclusion": "skipped",
+            "steps": []
+          }
+        ]
+      }
+    ],
+    "main_ci_success_inferred": false,
+    "prior_independent_body_receipt_sha256": "8aad23622425715e1e836465053f548257a756dfc764761fd7c2e18788507b4f",
+    "prior_archive_sha256": "348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+    "fresh_zip_or_large_asset_body_downloads": 0
+  },
+  "system_lab": {
+    "url": "https://giletto-systems-lab.michele-giletto.chatgpt.site/projects/airspace-operations",
+    "matches_previously_verified_site_version": 105,
+    "application_version": "0.3.8-rc.1",
+    "authored_bytes": 53167,
+    "authored_sha256": "282cd3f3e2ed68fd36768df277bef2a22836a174bd26508ec24825f1dfffedc0",
+    "authored_bytes_exact": true,
+    "transport": {
+      "http_status": 200,
+      "bytes": 54281,
+      "sha256": "59bc0ff2a5cbce88226cbd2e7ecd7a4c211c138056c95386384d9f7d0c8b0251",
+      "final_host": "giletto-systems-lab.michele-giletto.chatgpt.site",
+      "final_path": "/projects/airspace-operations"
+    },
+    "negative_control_extra_script_rejected": true,
+    "fresh_native_site_version_lookup": false,
+    "recorded_security_gate": {
+      "findings": 37,
+      "critical_package_entries": 3,
+      "gate_preserved": true,
+      "saved_or_deployed": false,
+      "dependency_audit_rerun": false
+    }
+  },
+  "drift_detected": false,
+  "free_bytes_after_in_memory_verification": 4265242624
+}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-13T08:26:07.957030+00:00",
+  "success": true,
+  "review_verdict": "PASS for exact staged candidate payload; actual frozen CI/archive/publication gates remain required",
+  "scope": "Independent static review and index/base64/blob verification only; no source/runtime/Git-ref/API/model action",
+  "base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "base_tree": "f604573521f084f3bd7bce734d8b5237537baf2c",
+  "payload_catalog_sha256": "3fd2872dd7f0a34776bb4099a70bbe1167ee124a585d2201035830353bddff6e",
+  "entries": 38,
+  "new_or_modified_blobs": 37,
+  "deleted_assets": [
+    "frontend/dist/assets/index-Cp-zaTOm.js"
+  ],
+  "all_staged_paths_sizes_sha256_git_blob_ids_and_base64_bytes_exact": true,
+  "new_payload_secret_pattern_findings": 0,
+  "new_private_local_path_disclosures": 0,
+  "unchanged_prior_public_historical_path_lines": {
+    "AGENTS.md": 1,
+    "STATUS.md": 1
+  },
+  "specification_all198_rows_companion_policy_authority_licences_unchanged": true,
+  "prior039_ledger_preserved_byte_for_byte": true,
+  "frontend_dependencies_and_sbom_components_unchanged": true,
+  "image_sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+  "image_prior_visual_review": "Actual two saved tasks/one unfinished, both states visible, keyboard focus visible, no email/UUID/filesystem credentials; exact same bytes",
+  "publisher_scope": "One0310-only history branch plus two exact-output legacy/new-version test cases; no CI/permission/identity/asset gates changed",
+  "historical_document_diff": "Historical text unchanged except line-ending normalization; two dated current prefixes added",
+  "actual_browser_verifier_scope": "Corrected responsive no-email header assertion; private existing actor/session/tenant/native/data and no-new-effects checks retained, authenticated network capture not claimed",
+  "active0310_prepared_installed039_separate": true,
+  "prior_failed_verifier_and_usage_interruption_retained": true,
+  "source_approval_only": true,
+  "site_gate_waived": false,
+  "stable_release_allowed": false,
+  "operational_acceptance": false,
+  "model_calls": 0
+}

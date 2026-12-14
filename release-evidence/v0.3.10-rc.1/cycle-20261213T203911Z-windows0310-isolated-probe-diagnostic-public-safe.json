@@ -1,0 +1,127 @@
+{
+  "at": "2026-12-13T21:04:37.409895+00:00",
+  "scope": "One diagnostic only on the same retained OS-temporary test project and new venv; exact isolated environment helper and phase clocks. Not a default verifier retry, test suite or acceptance pass.",
+  "diagnostic_success": true,
+  "default_verification_pass": false,
+  "acceptance_remains_failed": true,
+  "deadline_seconds": 90,
+  "source_profiles_read": false,
+  "protected_databases_accessed": false,
+  "source_verifier_modified": false,
+  "service_changes": false,
+  "authentication_performed": false,
+  "model_calls": 0,
+  "suite_started": false,
+  "operational_acceptance": false,
+  "exit_code": 0,
+  "seconds": 13.886944100260735,
+  "completed_at": "2026-12-13T21:04:51.297309+00:00",
+  "phases": [
+    {
+      "phase": "before_storage_import",
+      "elapsed_seconds": 6.1998143792152405e-06,
+      "at": "2026-12-13T21:04:37.739902+00:00"
+    },
+    {
+      "phase": "after_storage_import",
+      "elapsed_seconds": 4.304808599874377,
+      "at": "2026-12-13T21:04:42.044700+00:00"
+    },
+    {
+      "phase": "before_api_import",
+      "elapsed_seconds": 4.305015299934894,
+      "at": "2026-12-13T21:04:42.044898+00:00"
+    },
+    {
+      "phase": "after_api_import",
+      "elapsed_seconds": 7.808352500200272,
+      "at": "2026-12-13T21:04:45.548240+00:00"
+    },
+    {
+      "phase": "before_testclient_import",
+      "elapsed_seconds": 7.808535099960864,
+      "at": "2026-12-13T21:04:45.548419+00:00"
+    },
+    {
+      "phase": "after_testclient_import",
+      "elapsed_seconds": 9.92390129994601,
+      "at": "2026-12-13T21:04:47.663790+00:00"
+    },
+    {
+      "phase": "before_local_store",
+      "elapsed_seconds": 9.924165199976414,
+      "at": "2026-12-13T21:04:47.664050+00:00"
+    },
+    {
+      "phase": "after_local_store",
+      "elapsed_seconds": 10.163672999944538,
+      "at": "2026-12-13T21:04:47.903559+00:00"
+    },
+    {
+      "phase": "before_create_app",
+      "elapsed_seconds": 10.163898200262338,
+      "at": "2026-12-13T21:04:47.903782+00:00"
+    },
+    {
+      "phase": "after_create_app",
+      "elapsed_seconds": 12.302291099913418,
+      "at": "2026-12-13T21:04:50.042178+00:00"
+    },
+    {
+      "phase": "before_testclient",
+      "elapsed_seconds": 12.302476400043815,
+      "at": "2026-12-13T21:04:50.042359+00:00"
+    },
+    {
+      "phase": "after_testclient",
+      "elapsed_seconds": 12.30323710013181,
+      "at": "2026-12-13T21:04:50.043122+00:00"
+    },
+    {
+      "phase": "before_health_get",
+      "elapsed_seconds": 12.303415500093251,
+      "at": "2026-12-13T21:04:50.043297+00:00"
+    },
+    {
+      "phase": "after_health_get",
+      "elapsed_seconds": 13.064513000193983,
+      "at": "2026-12-13T21:04:50.804400+00:00",
+      "status": 200,
+      "operational_acceptance": false
+    },
+    {
+      "phase": "before_protected_get",
+      "elapsed_seconds": 13.06474980013445,
+      "at": "2026-12-13T21:04:50.804632+00:00"
+    },
+    {
+      "phase": "after_protected_get",
+      "elapsed_seconds": 13.097696600016207,
+      "at": "2026-12-13T21:04:50.837582+00:00",
+      "status": 401
+    },
+    {
+      "phase": "before_client_close",
+      "elapsed_seconds": 13.097872300073504,
+      "at": "2026-12-13T21:04:50.837754+00:00"
+    },
+    {
+      "phase": "after_client_close",
+      "elapsed_seconds": 13.097995500080287,
+      "at": "2026-12-13T21:04:50.837876+00:00"
+    },
+    {
+      "phase": "before_engine_dispose",
+      "elapsed_seconds": 13.098078900016844,
+      "at": "2026-12-13T21:04:50.837960+00:00"
+    },
+    {
+      "phase": "after_engine_dispose",
+      "elapsed_seconds": 13.11332629993558,
+      "at": "2026-12-13T21:04:50.853214+00:00"
+    }
+  ],
+  "actual_last_observed_phase": "after_engine_dispose",
+  "root_cause_inference": "Only phase timings below are observed. No API deadlock or machine cause is inferred.",
+  "private_paths_process_ids_actor_ids_email_task_titles_tokens_excluded": true
+}

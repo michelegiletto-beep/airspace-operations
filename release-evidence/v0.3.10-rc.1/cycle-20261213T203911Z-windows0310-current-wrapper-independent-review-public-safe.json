@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-13T20:50:55Z",
+  "reviewer": "independent-child-agent",
+  "review_scope": "Read-only source, AST and immutable archive-member inspection; no wrapper, guard, recovery main, service control, authentication or model execution.",
+  "helper": "verify_public0310_windows_default_current.py",
+  "helper_sha256": "88ead4f258c046fe6f90e5b657bf1c285a96ee2b28a16772a1cb79026c9ccd85",
+  "syntax_passed": true,
+  "review_passed_for_root_execution_decision": true,
+  "root_execution_authorization_granted_by_this_review": false,
+  "execution_performed": false,
+  "findings_requiring_code_change_before_execution": [],
+  "resolved_findings": [
+    "Final preservation guard is now caught separately; an invariant failure records false preservation and retains command and public failure receipts.",
+    "Fresh before/after preservation snapshots, including physical hashes for all six stores, are retained privately; public receipts bind them by SHA-256.",
+    "TimeoutExpired partial output is retained privately.",
+    "Protected inventory detects historical family command lines in addition to historical IDs and entry paths; these are query-only observations."
+  ],
+  "verified_controls": {
+    "published_source": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "default_archive_verifier_unmodified_sha256": "91fac3a34e58a69837864bbc93fa1f94bbf245bbef7854a1c5630b8451eccb73",
+    "release_support_pinned_sha256": "4ee1e7d0fb3e96afe1f12d935e0f4fec491a8b49b4a2dc7cccb0b47c86b1bbc2",
+    "prior_independent_body_receipt_sha256": "8aad23622425715e1e836465053f548257a756dfc764761fd7c2e18788507b4f",
+    "fresh_public_continuity_receipt_sha256": "9c406f7fbf4d4ca900a5676b910e400427baa0612b1774ce687771270470f4ec",
+    "nine_asset_bytes_size_digest_and_url_recheck_required_by_wrapper": true,
+    "new_exclusive_carrier_and_default_os_temporary_extraction": true,
+    "no_work_root_override": true,
+    "archive_members_and_pinned_verifier_bytes_checked_before_execution": true,
+    "capacity_and_windows_path_preflight_retained": true,
+    "known_full_table_hashes_counts_integrity_foreign_keys_and_hmac_audits_required": true,
+    "all_six_old_stores_keys_object_source_trees_profiles_policy_pointer_and_interpreter_metadata_preservation_required": true,
+    "specification_and_both_requirement_csv_hashes_required": true,
+    "fresh_physical_snapshot_equality_required": true,
+    "old_runtime_offline_explicitly_observed_and_allowed_for_isolated_verification_only": true,
+    "old_runtime_health_version_or_401_success_not_claimed": true,
+    "historical_physical_failures_remain_unwaived": true,
+    "default_verifier_uses_new_sqlite_and_testclient_after_removing_inherited_airspace_settings": true,
+    "no_historical_control_main_called": true,
+    "no_cleanup_or_deletion_of_historical_paths": true
+  },
+  "limits": [
+    "This review does not establish a successful Windows execution or current old-service availability.",
+    "Root must issue a new ready gate bound to the reviewed helper SHA; the prepared gate remains non-executable.",
+    "The unchanged default verifier may install development dependencies into its isolated new environment and runs the existing software suite; it performs no requested local model evaluation."
+  ],
+  "private_paths_process_ids_actor_ids_email_task_titles_tokens_excluded": true
+}

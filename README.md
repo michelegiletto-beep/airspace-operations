@@ -1,3 +1,18 @@
+# System Lab Airspace Operations
+
+Version [0.3.10-rc.1](https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.10-rc.1) is a published engineering candidate. It clarifies unfinished and total saved-task counts while preserving completed and cancelled tasks, actor privacy and confirmation rules. Open and In Progress tasks are unfinished; unavailable counts remain unknown.
+
+[Download the installable ZIP](https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/System-Lab-Airspace-Operations-0.3.10-rc.1.zip): 18,069,576 bytes; SHA-256 `348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1`. All nine public assets and 1,301 source hashes match frozen source `8db16cde7477b0bd6eaf115ee925d454c0692ce6`. The exact Linux archive passed 722 tests with 20 skipped and three warnings; 214 interface tests and the release CI container, PostgreSQL, worker and restoration gates have separate evidence.
+
+GitHub and the three Hugging Face presentations identify 0.3.10 with independent retrieval receipts. Site 105 remains at 0.3.8 behind its separate framework security gate. The primary remains 0.3.9; the development service and a fresh Windows archive installation are separate scopes. Fresh checks preserve all six logical stores, while the current runtime services are unavailable. No recovery, restart or promotion ran. One reviewed unmodified default Windows archive attempt failed at the empty isolated SQLite/TestClient API probe after its unchanged 30 second deadline. Dependency installation reached return code 0; the full test suite never started and no standalone result was written. The wrapper follow-on FileNotFoundError is preserved. All six fresh physical and known logical stores, source, keys, policy and ownership pointer matched before and after; storage reserve remained available. This failed Windows gate has no waiver. A separate once-only phase diagnostic completed in 13.887 seconds with health 200 and protected-route 401 responses. It ran no pytest suite and was not a default verifier retry or acceptance pass. The original 30 second timeout cause remains unestablished and the default Windows gate remains failed. See [publication states](publication/status.json), [current cycle](improvement/cycles/2026-12-13T203911Z-publication-handover.json), [release notes](publication/releases/0.3.10-rc.1/release-notes.md) and [release evidence](release-evidence/v0.3.10-rc.1/).
+
+This self-hosted application records civilian UAS planning, authorisation evidence, aircraft, personnel, scheduling, incidents and saved personal work. It does not command aircraft or grant flight permission. The original specification remains incomplete; stable release and operational acceptance remain false. Existing model weights, dataset rows, measured student results and reserved artwork rights are preserved. No new model call or training is claimed.
+
+The Space display correction is independently retrieved at `446ed70e45ad48c98c9f0f8a58ceb46651660e99`. The first sizing fix displayed a 352px figure on desktop; its 430px phone view still had document overflow. The second index-only wrapping fix preserves all other Space files and both prior heads. Final responsive browser verification and viewport restoration remain pending after three navigation timeouts and a kernel reset. Exact HTTP retrieval does not establish layout.
+
+<details>
+<summary>Preserved README from frozen 0.3.10 source, including dated earlier checkpoints</summary>
+
 ## Release continuation, 13 December 2026, 08:17 UTC
 
 Candidate 0.3.10 remains Prepared. The prior cycle was interrupted by a usage limit before publication. Fresh read-only checks correlate its actual browser capture to the copied persistent store and current API/worker; prior services and records are preserved. Source tests passed 721 backend checks with 21 skipped and 214 interface checks. The first UI verifier failure and its corrected responsive-header assertion are both retained. Read `improvement/cycles/2026-12-13T081720Z-release-continuation.json` and `publication/status.json`. Finish frozen-source CI, container, exact archive/installation and publication gates without inferring completion. No model call or task mutation is needed. Preserve original specification, all 198 requirement texts/statuses, releases, rights and current approval limits. Original, stable and operational acceptance remain false. Earlier entries retain their dated scope.
@@ -189,5 +204,7 @@ New application code uses Apache-2.0. Existing System Lab artwork and presentati
 ## Upgrade compatibility
 
 Version 0.3 uses schema marker 3 because older applications do not protect actor-private companion records. Stop every old API, worker and scheduled client before upgrading; mixed-version rolling deployment is unsafe. Follow [the upgrade procedure](docs/upgrading-to-0.3.md). Never remove marker 3 to force an older version to start.
+
+</details>
 
 </details>

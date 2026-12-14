@@ -1,0 +1,555 @@
+{
+  "at": "2026-12-13T08:33:55.995621+00:00",
+  "success": true,
+  "state": "Independently Retrieved",
+  "version": "0.3.10-rc.1",
+  "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "tree_sha": "8b1d02ea32af74eed87eb45c264dad23055446c5",
+  "run_id": 49087054369,
+  "run_conclusion": "success",
+  "release_id": 480223864,
+  "release_url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.10-rc.1",
+  "published_at": "2026-12-13T08:33:21Z",
+  "assets": [
+    {
+      "name": "ci-verification.json",
+      "bytes": 25727,
+      "sha256": "05e0546740793ede26458325d6132893f7046bc1a79a37d64f12796489acadb6",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/ci-verification.json",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/LICENSE",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "release-gates.json",
+      "bytes": 1047,
+      "sha256": "493c1277122a079a20ef1ff00ed7e2841c9cf38bd3de636766628828d836f853",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/release-gates.json",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "RELEASE_PROVENANCE.json",
+      "bytes": 174241,
+      "sha256": "0bb7da7c599b14760d58858bf933ec3d7cf8d237307a9f24d060f9f96bffa0df",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/RELEASE_PROVENANCE.json",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "SBOM.cdx.json",
+      "bytes": 80301,
+      "sha256": "a468079a654a571f8c4f80f4c5f164b9cad5604ecb03df5d8ab2e6a9c590f4f9",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/SBOM.cdx.json",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 113,
+      "sha256": "81082d88febf1b40bcf40cad003104d8ac6c2133a6f90b867df6e28add4b2c14",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/SHA256SUMS.txt",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "standalone-archive-verification.json",
+      "bytes": 9727,
+      "sha256": "6a67e1b6a7c41aec6055cafc3f8fa3decedfcde1ffb8fb9e3a0225262e413ae2",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/standalone-archive-verification.json",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+      "bytes": 18069576,
+      "sha256": "348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+      "http_status": 200,
+      "matches_public_digest": true
+    },
+    {
+      "name": "THIRD_PARTY_NOTICES.md",
+      "bytes": 13971,
+      "sha256": "bfd87cf668eaed323ae995a32d3e86e143fe4c92e752f2e780d20f490236c86d",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/THIRD_PARTY_NOTICES.md",
+      "http_status": 200,
+      "matches_public_digest": true
+    }
+  ],
+  "archive": {
+    "name": "System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+    "bytes": 18069576,
+    "sha256": "348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+    "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+    "http_status": 200,
+    "matches_public_digest": true
+  },
+  "archive_member_count": 1302,
+  "source_manifest_files_verified": 1301,
+  "archive_expanded_bytes": 67973626,
+  "all_zip_member_hashes_verified": true,
+  "zip_duplicate_traversal_symlink_and_size_guards_passed": true,
+  "source_selected_paths": 38,
+  "source_exact_files": 37,
+  "source_deleted_asset_404_verified": true,
+  "source_checks": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 57451,
+      "sha256": "a590d0a7747a9e1fb88a8c3dc29b5ac241fd5cf3e7f40e9b6d6b362e4a547df3",
+      "git_blob_sha": "6b2f73daa4b0e61769982315a3323fabe32322b9",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "00.raw"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 47052,
+      "sha256": "52a4f9da99d0357af9e6f6ccbf37d1171d195ada49a83c5ff0c1bffb8bd09609",
+      "git_blob_sha": "bf91a0d001e41e985fa0840b0e70404a78510661",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "01.raw"
+    },
+    {
+      "path": "README.md",
+      "bytes": 30198,
+      "sha256": "ac451507e73d63b7c151a72f5dc0ada7c4eb135361f585866fb46dea03636f5f",
+      "git_blob_sha": "3460d7b02a45a3a442c799b49bc20712fd62f9d7",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "02.raw"
+    },
+    {
+      "path": "SBOM.cdx.json",
+      "bytes": 80302,
+      "sha256": "3db3d227e9ddc53c5f36bf8ff7b20e4c1b12adab6f1542bfcb0b6abbb88ba140",
+      "git_blob_sha": "5884760fcd51cc291e37686243d1da8bd5f7da62",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "03.raw"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 89855,
+      "sha256": "17d176ca657d2e7cbbea9bf9439ab3a9095e12933d387f4c886069ce27f3ff84",
+      "git_blob_sha": "6fa40236a4e597eb535c50e18b4cf9d699f16817",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "04.raw"
+    },
+    {
+      "path": "backend/airspace/__init__.py",
+      "bytes": 93,
+      "sha256": "08b22ee34b5157d981646720a9b6dd42374f10624da4238fa4be7c49ca203abd",
+      "git_blob_sha": "c398ae324dcf8ec02e5c9eefb54cb484a22d26ca",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "05.raw"
+    },
+    {
+      "path": "frontend/dist/assets/index-Cov0tpLS.js",
+      "bytes": 480358,
+      "sha256": "e7b95ca803d5b4e71bc598a42507cefe70f40db3f04b372a043173366b3a090c",
+      "git_blob_sha": "da09147f52a8d2e8264a873b4b7097e69a4aa3dd",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "06.raw"
+    },
+    {
+      "path": "frontend/dist/assets/index-Cp-zaTOm.js",
+      "deleted": true,
+      "http_status": 404,
+      "verified": true
+    },
+    {
+      "path": "frontend/dist/index.html",
+      "bytes": 536,
+      "sha256": "799c2a0a254fb1331eb12f9850289afdaac721e07f424aaab6b13bee0cdb7248",
+      "git_blob_sha": "0e573fabe2c9f1097ad2661bf5a78be610044e0b",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "08.raw"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 68589,
+      "sha256": "e3eb3bc546a30b8013a3cdfd302ac55f8efc1c2cf65ba23c2a22cc84801bc1b6",
+      "git_blob_sha": "8c046ba0c7a2a7ac31e1bb7535db080602fce3c2",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "09.raw"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 735,
+      "sha256": "b97e02c2089e5392feb6806d241601b5933ebe98f544bc14f892d79ba4ca2d97",
+      "git_blob_sha": "2ce9ec00426b282bc9744a8b61d806ce2227e528",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "10.raw"
+    },
+    {
+      "path": "frontend/src/CompanionDock.tsx",
+      "bytes": 33344,
+      "sha256": "95f8e9f1850be7e424ee48d163730eb43d09bc447c1b3d87ff1de002be281a4c",
+      "git_blob_sha": "ac45e4da50ec6c3325a725a23834db7704729430",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "11.raw"
+    },
+    {
+      "path": "frontend/src/CompanionTaskCounts.test.tsx",
+      "bytes": 9890,
+      "sha256": "01f7d67c112ddefd53604f6df7eecc564c0c6727493ff239ac49ed6342ced111",
+      "git_blob_sha": "84449d843f9fb3992749b4b29eb65290c278e0e6",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "12.raw"
+    },
+    {
+      "path": "improvement/cycles/2026-12-13T022212Z-task-counts.json",
+      "bytes": 9392,
+      "sha256": "8251f65493ed66dea4904e55f427fd8c4e7874140e4d953ee65dea54c4649ab7",
+      "git_blob_sha": "6ee2fcaa5b9300c493ec41f7a468a40f210a842c",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "13.raw"
+    },
+    {
+      "path": "improvement/cycles/2026-12-13T081720Z-release-continuation.json",
+      "bytes": 5483,
+      "sha256": "d40c1b5d93269897e88b5c3c4744e5eec490345d04e456e958b72e9f7f0789b2",
+      "git_blob_sha": "5e74535a63c52ce2296a66e248e7a951baa8f01c",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "14.raw"
+    },
+    {
+      "path": "improvement/publication-manifest.json",
+      "bytes": 1564,
+      "sha256": "8599a53f6d76518ecfe936e2d6062cfdd71dd880105a8478e272b1c4df7a5d01",
+      "git_blob_sha": "3320af2817a262842760506b397e78df93ba0c80",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "15.raw"
+    },
+    {
+      "path": "publication/history/0.3.9-rc.1-before-0.3.10-handover.json",
+      "bytes": 24959,
+      "sha256": "7e8d4b79a834e3d67262eddfd909895252bdc5bb76795270510d1442a314c8e6",
+      "git_blob_sha": "e6dadd59c2901cb7c6b8b6b346ec9615b9288645",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "16.raw"
+    },
+    {
+      "path": "publication/media/0.3.10-rc.1/task-counts-mobile.jpg",
+      "bytes": 40127,
+      "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+      "git_blob_sha": "d473b16fad53849262392e4cd1f18f4c4e78ec21",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "17.raw"
+    },
+    {
+      "path": "publication/releases/0.3.10-rc.1/manifest.json",
+      "bytes": 177,
+      "sha256": "e97f30f214218f88b2fa166e2650695bde22c640f6e9864bdfb53e638d165096",
+      "git_blob_sha": "0c4a98dc93b9aef512d83309c4ed2c6e3e4abe6f",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "18.raw"
+    },
+    {
+      "path": "publication/releases/0.3.10-rc.1/release-notes.md",
+      "bytes": 2702,
+      "sha256": "d46babd0bb0140467e2e5b7ecad69eea6d8751f9a979a276bfc85f49106afaff",
+      "git_blob_sha": "1818c30b43ec9aa8607e2b55cfce120d332cb458",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "19.raw"
+    },
+    {
+      "path": "publication/status.json",
+      "bytes": 23384,
+      "sha256": "8885f38a64d6285a37e8c5848411d69515c75631031a9385bed69f545e821cbd",
+      "git_blob_sha": "9712b02fc109f527c1c0dfff735595842ae6f708",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "20.raw"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 939,
+      "sha256": "5b09a26d9fdb5fef6f533e714e3f3f596c718bf1079dbd150031b05c03c1801f",
+      "git_blob_sha": "4e7b1ecab79bb218680b15955cdd3e874e6af797",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "21.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-final-source-freeze-public-safe.json",
+      "bytes": 2860,
+      "sha256": "e95fa40255fc927c0c08e883b3e5100271411b341438d9915e6af14f35080989",
+      "git_blob_sha": "f1cd32a7ec3de28d431de33dcd86f4304bf97d59",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "22.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-preliminary-dependency-audit-public-safe.json",
+      "bytes": 1618,
+      "sha256": "b4aba0967afe9df248a1c52c4ed0965a1b1a823446308f4eb6564cd272943e97",
+      "git_blob_sha": "56bc8219e0381b601c93ded45607943d816a96cb",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "23.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-candidate0310-publication-review-public-safe.json",
+      "bytes": 4298,
+      "sha256": "1479dfb41fd41c88d27c0fe955c722f620fffdaade7e94a3f19e72bfeb9b9e8c",
+      "git_blob_sha": "c0207e32a55f3811729d75c0b6e7976087f74a24",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "24.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-development0310-browser-api-data-public-safe.json",
+      "bytes": 920,
+      "sha256": "5d98e89640fe3cccf804bc785706ae7aa18489a3ba62e2ba0b0edd68993dbe73",
+      "git_blob_sha": "a56a0a3946a62536b843057d5750b21a69978c23",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "25.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-publisher0310-independent-review-public-safe.json",
+      "bytes": 1181,
+      "sha256": "40ab88e506b3263c97b45e282f4bbfad1a9bc973c049d792925e8afd98bcf9e4",
+      "git_blob_sha": "1a226e35c898f2088fe01810099c40f3e69f658c",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "26.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-count-frontend-public-safe.json",
+      "bytes": 8591,
+      "sha256": "5e7f03252b906937e56641ddbda149fbca9986d85b10966efeadead356069190",
+      "git_blob_sha": "12799dbd0f0ed488a9d9739bb24046e460024b5a",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "27.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-count-independent-source-review-public-safe.json",
+      "bytes": 1800,
+      "sha256": "62536d890d6dd736048205690aff89deebb54f4d668dfba7f78d705c8780cf0c",
+      "git_blob_sha": "5d890878baf91ec89fba8ce6c397f24469d107b2",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "28.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T022212Z-task-counts-ui-root-observation-public-safe.json",
+      "bytes": 1208,
+      "sha256": "4bc5b8d74f4bd5e86d6ed6b1577d8b12e7ffa441f6663b64e06ed9380e46edc7",
+      "git_blob_sha": "e7f37a3dd3db7a05d098b17ffdd96a90bda12e5f",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "29.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-candidate0310-source-boundaries-public-safe.json",
+      "bytes": 1616,
+      "sha256": "e73c3a3d999f91d710f7dd4241a10d586ae83a1d3465cb64be43f36fe3aa5cc3",
+      "git_blob_sha": "57edfebd1503508efa16f1175fa04e32921592ba",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "30.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-continuation-start-public-safe.json",
+      "bytes": 951,
+      "sha256": "47b7ce96efec61d692eb030d1a0361ef4d6c53e68719f825219e77b4348e187b",
+      "git_blob_sha": "5dafbb5a5a20a68ce9c5dec5e7fc6034e29489cc",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "31.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-browser-api-data-public-safe.json",
+      "bytes": 3728,
+      "sha256": "4eff13590d87a70a5dff084b265a5cd4302983a8c1fcf22ee48c7a88d8a909ab",
+      "git_blob_sha": "1c1ac97363239785a0e5602e638d909bd743a0fa",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "32.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-public-destinations-readonly-public-safe.json",
+      "bytes": 6104,
+      "sha256": "195d3002f59fd33f4c1b0f76fc07c6a47cb55285cb4edc7629af1e78fda88c21",
+      "git_blob_sha": "29074d7bd604e888edf18dedc0b201db99f99bc2",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "33.raw"
+    },
+    {
+      "path": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-source-verification.json",
+      "bytes": 3376,
+      "sha256": "57613473d31fa389a5c914d8a50401d4fe9bed74f77f591cb61cf1235db34879",
+      "git_blob_sha": "2dbd8be39d04bf1b0dfd444dc20e1c815843841f",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "34.raw"
+    },
+    {
+      "path": "scripts/publish_candidate.py",
+      "bytes": 23963,
+      "sha256": "be68e7745da7e907c58b610456fc0625af52fb9102c11e20e797071f725ae12a",
+      "git_blob_sha": "ed1800c8aa96cef3ce21ba4a925ce2588eddab49",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "35.raw"
+    },
+    {
+      "path": "tests/test_publication_material.py",
+      "bytes": 15156,
+      "sha256": "47533a162586a68a61de15b1e4087788504bdfea6873a98045cbc04c80d8e566",
+      "git_blob_sha": "560b56cad7dbc05aed493ac9b640e525ead986be",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "36.raw"
+    },
+    {
+      "path": "uv.lock",
+      "bytes": 121299,
+      "sha256": "7f1d427187030573d4a68fcb86c09b5154ae2153d66c529167eda0a0e75e7739",
+      "git_blob_sha": "84b59639cd683dee916dddefc44532d1d8ea53cf",
+      "http_status": 200,
+      "verified": true,
+      "local_raw_name": "37.raw"
+    }
+  ],
+  "baseline": {
+    "SPECIFICATION.md": {
+      "sha256": "43755041cbfa555158b51979de4c726bf52f7e82dc113e840c1488d974ba9b30",
+      "bytes": 45776,
+      "exact_public_baseline_bytes_preserved": true
+    },
+    "REQUIREMENTS_TRACEABILITY.csv": {
+      "sha256": "5555bbae77c6f497343abda9375cb380a880ce33f19bce28de171a3ae98b2fe7",
+      "bytes": 117288,
+      "exact_public_baseline_bytes_preserved": true
+    }
+  },
+  "requirement_rows": 198,
+  "all198_requirement_texts_and_statuses_preserved": true,
+  "old039": {
+    "tag_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+    "release_id": 478806398,
+    "nine_assets_size_digest_metadata_retained": true,
+    "fresh_binary_redownload_performed": false
+  },
+  "ci_job_conclusions": {
+    "containers-postgresql": "success",
+    "publish-candidate": "success"
+  },
+  "release_gates": {
+    "version": "0.3.10-rc.1",
+    "at": "2026-12-13T08:31:34.830505+00:00",
+    "checks": {
+      "python_tests": true,
+      "frontend_tests": true,
+      "frontend_build": true,
+      "frontend_dependency_audit": true,
+      "python_dependency_audit": true,
+      "optional_neural_dependency_audit": true,
+      "baseline_integrity": true
+    },
+    "engineering_checks_passed": true,
+    "stable_release_allowed": false,
+    "operational_acceptance": false,
+    "external_ci": {
+      "verified": true,
+      "evidence": "ci-verification.json",
+      "run_id": 49087054369,
+      "commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "scope": "Actual isolated container/PostgreSQL/worker/restoration run; local input hashes must remain identical"
+    },
+    "unverified_gates": [
+      "Qualified Luxembourg/Italy pack validation",
+      "Full methodology and operational data acceptance",
+      "Live provider and enterprise identity integration",
+      "Complete baseline feature/assurance acceptance",
+      "Production-scale resilience and deployment-specific security acceptance"
+    ]
+  },
+  "published_linux_archive_verification": {
+    "version": "0.3.10-rc.1",
+    "working_paths": {
+      "work_root": "/home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification",
+      "destination": "/home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z",
+      "selection": "project runtime",
+      "maximum_utf16_units_including_terminator": 300,
+      "windows_legacy_budget": 260,
+      "package_suffix_budget": 160,
+      "test_suffix_budget": 200,
+      "scope": "Preflight layout budgets; actual full installation and tests still required"
+    },
+    "test_basetemp": "/home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/t/p",
+    "source_manifest_files_verified": 1301,
+    "archive_sha256": "348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+    "extracted_into_separate_directory": true,
+    "database_isolation": "Explicit new SQLite database inside extracted project; inherited external database, PostgreSQL-test and OIDC settings removed",
+    "installation_command": [
+      "uv",
+      "sync",
+      "--frozen",
+      "--extra",
+      "dev"
+    ],
+    "installation_exit": 0,
+    "installation_stdout": "",
+    "installation_stderr": "warning: `VIRTUAL_ENV=/home/runner/work/airspace-operations/airspace-operations/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead\nUsing CPython 3.13.18 interpreter at: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3\nCreating virtual environment at: .venv\n   Building system-lab-airspace-operations @ file:///home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations\n      Built system-lab-airspace-operations @ file:///home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations\nPrepared 1 package in 710ms\nInstalled 69 packages in 77ms\n + absl-py==2.5.1\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anyio==4.15.1\n + boolean-py==5.0\n + cachecontrol==0.14.4\n + certifi==2026.10.23\n + cffi==2.1.1\n + charset-normalizer==3.5.2\n + click==8.5.0\n + coverage==7.17.0\n + cryptography==50.0.2\n + cyclonedx-python-lib==11.12.0\n + defusedxml==0.7.1\n + fastapi==0.162.0\n + filelock==4.3.0\n + greenlet==3.5.6\n + h11==0.16.0\n + httpcore==1.0.9\n + httpx==0.28.1\n + hypothesis==6.151.9\n + idna==3.20\n + immutabledict==4.3.1\n + iniconfig==2.3.1\n + license-expression==30.4.4\n + markdown-it-py==4.2.0\n + mdurl==0.1.2\n + msgpack==1.2.4\n + numpy==2.5.4\n + opentelemetry-api==1.45.2\n + ortools==9.15.6755\n + packageurl-python==0.17.6\n + packaging==26.3\n + pandas==3.1.0\n + pip==26.2.2\n + pip-api==0.0.35\n + pip-audit==2.10.1\n + pip-requirements-parser==32.0.1\n + platformdirs==4.13.6\n + pluggy==1.7.0\n + protobuf==6.33.5\n + psycopg==3.2.13\n + psycopg-binary==3.2.13\n + py-serializable==2.1.0\n + pycparser==3.12\n + pydantic==2.14.1\n + pydantic-core==2.50.1\n + pygments==2.21.0\n + pyjwt==2.15.1\n + pyparsing==3.3.3\n + pypdf==6.21.4\n + pyproj==3.7.2\n + pytest==9.1.1\n + pytest-cov==7.1.0\n + python-dateutil==3.0.0\n + requests==2.34.2\n + rich==15.0.0\n + six==1.17.0\n + sortedcontainers==2.4.0\n + sqlalchemy==2.0.55\n + starlette==1.10.0\n + system-lab-airspace-operations==0.3.10rc1 (from file:///home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations)\n + tomli==2.5.0\n + tomli-w==1.2.0\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + tzdata==2026.5\n + urllib3==2.8.0\n + uvicorn==0.54.0\n",
+    "cli_check": {
+      "command": [
+        "/home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations/.venv/bin/python",
+        "-m",
+        "airspace.cli",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"python\": \"3.13.18\",\n  \"database_profile\": \"SQLite portability\",\n  \"schema_version\": 3,\n  \"schema_status\": \"Not Inspected\",\n  \"schema_version_scope\": \"Supported schema; existing database not inspected or migrated\",\n  \"docker\": true,\n  \"pg_dump\": true,\n  \"runtime\": \"/home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations/runtime/isolated-release-check\",\n  \"operational_acceptance\": false,\n  \"storage_paths\": {\n    \"windows_long_paths\": {\n      \"applicable\": false,\n      \"registry_enabled\": null,\n      \"registry_status\": \"Not Applicable\",\n      \"registry_scope\": \"Machine configuration only; process manifest and filesystem support are not verified\"\n    },\n    \"length_unit\": \"UTF-16 code units (Windows characters)\",\n    \"runtime_characters\": 149,\n    \"legacy_limit_characters_including_terminator\": 260,\n    \"representative_layouts\": [\n      {\n        \"name\": \"evidence_blob\",\n        \"component_assumptions\": [\n          {\n            \"name\": \"objects\",\n            \"characters\": 7\n          },\n          {\n            \"name\": \"tenant UUID\",\n            \"characters\": 36\n          },\n          {\n            \"name\": \"SHA-256 filename\",\n            \"characters\": 64\n          }\n        ],\n        \"separators\": 3,\n        \"additional_characters\": 110,\n        \"total_characters\": 259,\n        \"legacy_limit_reached\": false\n      },\n      {\n        \"name\": \"source_snapshot_temporary_file\",\n        \"component_assumptions\": [\n          {\n            \"name\": \"sources\",\n            \"characters\": 7\n          },\n          {\n            \"name\": \"tenant UUID\",\n            \"characters\": 36\n          },\n          {\n            \"name\": \"maximum accepted source identifier\",\n            \"characters\": 100\n          },\n          {\n            \"name\": \"SHA-256 directory\",\n            \"characters\": 64\n          },\n          {\n            \"name\": \"original.bin.tmp- plus 16 hexadecimal characters\",\n            \"characters\": 33\n          }\n        ],\n        \"separators\": 5,\n        \"additional_characters\": 245,\n        \"total_characters\": 394,\n        \"legacy_limit_reached\": true\n      }\n    ],\n    \"assessment\": \"Not Applicable\",\n    \"io_verified\": false,\n    \"configuration_only\": true,\n    \"scope\": \"Explicit path-layout examples, not a complete storage budget or proof that a directory exists, permits access, or supports writes. Other output roots, identifiers, temporary files and tools can require longer paths.\",\n    \"guidance\": \"Choose a shorter private AIRSPACE_RUNTIME and a short isolated test temporary directory when needed. Back up and restore existing data and its audit key before relocating it. See docs/administrator-handbook.md. This command does not change Windows settings or perform a storage write test.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    "empty_service_verification": {
+      "exit_code": 0,
+      "stdout": "Empty release database and authenticated API boundary verified\n",
+      "stderr": "/home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\n"
+    },
+    "test_suite": {
+      "exit_code": 0,
+      "stdout": "........................................................................ [  9%]\n........................................................................ [ 19%]\n........................................................................ [ 29%]\n........................................................................ [ 38%]\n........................................................................ [ 48%]\n........................................................................ [ 58%]\n..sssssssssssssssssss................................................... [ 67%]\n................................................................s....... [ 77%]\n........................................................................ [ 87%]\n........................................................................ [ 97%]\n......................                                                   [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.13/site-packages/fastapi/testclient.py:1\n  /home/runner/work/airspace-operations/airspace-operations/runtime/archive-verification/av-iskejh1z/airspace-operations/.venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\ntests/test_dispatch.py::test_actual_assigned_pilot_and_internal_dispatch_are_distinct\ntests/test_dispatch.py::test_actual_assigned_pilot_and_internal_dispatch_are_distinct\n  <frozen importlib._bootstrap>:488: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n722 passed, 20 skipped, 3 warnings in 85.65s (0:01:25)\n",
+      "stderr": ""
+    },
+    "elapsed_seconds": 91.21622694599998,
+    "success": true,
+    "postgresql_or_container_verified": false
+  },
+  "remote_mutations": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "primary_changed": false,
+  "operational_acceptance": false
+}

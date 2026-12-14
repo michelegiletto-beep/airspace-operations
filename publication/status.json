@@ -1,16 +1,19 @@
 {
   "release": "0.3.10-rc.1",
-  "release_kind": "Engineering development candidate",
-  "at": "2026-12-13T08:19:35.573676+00:00",
-  "source_commit": null,
+  "release_kind": "Published engineering candidate",
+  "at": "2026-12-13T20:45:17.996827+00:00",
+  "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
   "source_base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
   "full_original_specification_accepted": false,
   "stable_release_allowed": false,
   "operational_acceptance": false,
   "states_reached": [
-    "Prepared"
+    "Prepared",
+    "Uploaded",
+    "Published",
+    "Independently Retrieved"
   ],
-  "states_reached_scope": "Prepared applies only to the 0.3.10 development candidate. Destination entries retain their actual earlier public versions.",
+  "states_reached_scope": "GitHub and the three Hugging Face presentations identify 0.3.10 at Independently Retrieved. Site 105 retains independently retrieved 0.3.8; its separate security gate remains held.",
   "history": [
     "publication/history/0.1.0-rc.1.json",
     "publication/history/0.2.0-rc.1.json",
@@ -29,54 +32,73 @@
   "destinations": [
     {
       "destination": "GitHub engineering candidate",
-      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.9-rc.1",
+      "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.10-rc.1",
       "state": "Independently Retrieved",
-      "version": "0.3.9-rc.1",
-      "commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
-      "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
-      "release_id": 478806398,
+      "version": "0.3.10-rc.1",
+      "commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "release_id": 480223864,
       "assets": 9,
-      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-public039-verification-summary-public-safe.json",
-      "previous_verified": {
-        "destination": "GitHub engineering candidate",
-        "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.8-rc.1",
-        "state": "Independently Retrieved",
-        "version": "0.3.8-rc.1",
-        "commit": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
-        "source_commit": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
-        "release_id": 445053869,
-        "assets": 9,
-        "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T091249Z-publication-readonly.json",
-        "previous_verified": {
-          "destination": "GitHub engineering candidate",
-          "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.7-rc.1",
-          "state": "Independently Retrieved",
-          "commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
-          "release_id": 440117067,
-          "assets": 9,
-          "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-public-downloads.json",
-          "version": "0.3.7-rc.1",
-          "source_commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
-          "previous_verified": {
-            "destination": "GitHub engineering candidate",
-            "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.6-rc.1",
-            "state": "Independently Retrieved",
-            "commit": "d36509ef90cdf72d08aa342ef87259d47ab71814",
-            "release_id": 438422602,
-            "assets": 9,
-            "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-public-downloads.json"
-          }
-        },
-        "completion_scope": "Frozen published 0.3.8 assets remain independently verified; no new software release"
-      },
-      "completion_scope": "Nine exact assets, 1249 source hashes and independent default Windows archive installation verified",
       "archive": {
-        "name": "System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
-        "bytes": 17868500,
-        "sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
-        "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.9-rc.1/System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
+        "name": "System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
+        "bytes": 18069576,
+        "sha256": "348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+        "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.10-rc.1/System-Lab-Airspace-Operations-0.3.10-rc.1.zip",
         "http_status": 200,
         "matches_public_digest": true
+      },
+      "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-public0310-independent-public-safe.json",
+      "previous_verified": {
+        "destination": "GitHub engineering candidate",
+        "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.9-rc.1",
+        "state": "Independently Retrieved",
+        "version": "0.3.9-rc.1",
+        "commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "release_id": 478806398,
+        "assets": 9,
+        "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-public039-verification-summary-public-safe.json",
+        "previous_verified": {
+          "destination": "GitHub engineering candidate",
+          "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.8-rc.1",
+          "state": "Independently Retrieved",
+          "version": "0.3.8-rc.1",
+          "commit": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
+          "source_commit": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
+          "release_id": 445053869,
+          "assets": 9,
+          "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T091249Z-publication-readonly.json",
+          "previous_verified": {
+            "destination": "GitHub engineering candidate",
+            "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.7-rc.1",
+            "state": "Independently Retrieved",
+            "commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+            "release_id": 440117067,
+            "assets": 9,
+            "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-public-downloads.json",
+            "version": "0.3.7-rc.1",
+            "source_commit": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+            "previous_verified": {
+              "destination": "GitHub engineering candidate",
+              "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/tag/v0.3.6-rc.1",
+              "state": "Independently Retrieved",
+              "commit": "d36509ef90cdf72d08aa342ef87259d47ab71814",
+              "release_id": 438422602,
+              "assets": 9,
+              "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-public-downloads.json"
+            }
+          },
+          "completion_scope": "Frozen published 0.3.8 assets remain independently verified; no new software release"
+        },
+        "completion_scope": "Nine exact assets, 1249 source hashes and independent default Windows archive installation verified",
+        "archive": {
+          "name": "System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
+          "bytes": 17868500,
+          "sha256": "2950b290188c559d8f01e180d9d223cab718aabd02f6e4803b85cf48a1cedf6a",
+          "url": "https://github.com/michelegiletto-beep/airspace-operations/releases/download/v0.3.9-rc.1/System-Lab-Airspace-Operations-0.3.9-rc.1.zip",
+          "http_status": 200,
+          "matches_public_digest": true
+        }
       }
     },
     {
@@ -134,20 +156,20 @@
       "destination": "Hugging Face model presentation",
       "url": "https://huggingface.co/Magic51/system-lab-airspace-shall-router",
       "state": "Independently Retrieved",
-      "version": "0.3.9-rc.1",
-      "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
-      "revision": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+      "version": "0.3.10-rc.1",
+      "application_source": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "revision": "bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2",
       "unchanged_weights_and_data": true,
-      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-huggingface039-model-independent-public-safe.json",
+      "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-final-display-independent-public-safe.json",
       "previous_verified": {
         "destination": "Hugging Face model presentation",
         "url": "https://huggingface.co/Magic51/system-lab-airspace-shall-router",
         "state": "Independently Retrieved",
-        "version": "0.3.8-rc.1",
-        "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
-        "revision": "71e2db138bd2713535ed89151090467b82535bc9",
+        "version": "0.3.9-rc.1",
+        "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "revision": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
         "unchanged_weights_and_data": true,
-        "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json",
+        "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-huggingface039-model-independent-public-safe.json",
         "previous_verified": {
           "destination": "Hugging Face model presentation",
           "url": "https://huggingface.co/Magic51/system-lab-airspace-shall-router",
@@ -156,122 +178,183 @@
           "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
           "revision": "71e2db138bd2713535ed89151090467b82535bc9",
           "unchanged_weights_and_data": true,
-          "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T091249Z-publication-readonly.json",
+          "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json",
           "previous_verified": {
             "destination": "Hugging Face model presentation",
             "url": "https://huggingface.co/Magic51/system-lab-airspace-shall-router",
             "state": "Independently Retrieved",
-            "revision": "acb87049183b9721de9d7d40a80bda8fb31af4f8",
+            "version": "0.3.8-rc.1",
+            "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
+            "revision": "71e2db138bd2713535ed89151090467b82535bc9",
             "unchanged_weights_and_data": true,
-            "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-huggingface.json",
-            "version": "0.3.7-rc.1",
-            "application_source": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+            "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T091249Z-publication-readonly.json",
             "previous_verified": {
               "destination": "Hugging Face model presentation",
               "url": "https://huggingface.co/Magic51/system-lab-airspace-shall-router",
               "state": "Independently Retrieved",
-              "revision": "99c41ce3f2f25318d8f3e34be22db15b696580a7",
+              "revision": "acb87049183b9721de9d7d40a80bda8fb31af4f8",
               "unchanged_weights_and_data": true,
-              "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-huggingface.json"
+              "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-huggingface.json",
+              "version": "0.3.7-rc.1",
+              "application_source": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+              "previous_verified": {
+                "destination": "Hugging Face model presentation",
+                "url": "https://huggingface.co/Magic51/system-lab-airspace-shall-router",
+                "state": "Independently Retrieved",
+                "revision": "99c41ce3f2f25318d8f3e34be22db15b696580a7",
+                "unchanged_weights_and_data": true,
+                "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-huggingface.json"
+              }
             }
           }
         }
-      }
+      },
+      "prior_retrieval_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-independent-public-safe.json"
     },
     {
       "destination": "Hugging Face dataset presentation",
       "url": "https://huggingface.co/datasets/Magic51/system-lab-airspace-source-annotations",
       "state": "Independently Retrieved",
-      "version": "0.3.9-rc.1",
-      "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
-      "revision": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+      "version": "0.3.10-rc.1",
+      "application_source": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "revision": "d7021023308c0d87925c96affa74ba5821905e80",
       "unchanged_weights_and_data": true,
-      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-huggingface039-dataset-independent-public-safe.json",
+      "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-final-display-independent-public-safe.json",
       "previous_verified": {
         "destination": "Hugging Face dataset presentation",
         "url": "https://huggingface.co/datasets/Magic51/system-lab-airspace-source-annotations",
         "state": "Independently Retrieved",
-        "version": "0.3.8-rc.1",
-        "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
-        "revision": "2cd6f2720097592ab4aaea8fd3944a6607387b38",
+        "version": "0.3.9-rc.1",
+        "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+        "revision": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
         "unchanged_weights_and_data": true,
-        "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json",
+        "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T020619Z-huggingface039-dataset-independent-public-safe.json",
         "previous_verified": {
           "destination": "Hugging Face dataset presentation",
           "url": "https://huggingface.co/datasets/Magic51/system-lab-airspace-source-annotations",
           "state": "Independently Retrieved",
-          "revision": "e8401f7aa61a2f8bef1ee512c89deea5f77d2dbd",
+          "version": "0.3.8-rc.1",
+          "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
+          "revision": "2cd6f2720097592ab4aaea8fd3944a6607387b38",
           "unchanged_weights_and_data": true,
-          "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-huggingface.json",
-          "version": "0.3.7-rc.1",
-          "application_source": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+          "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json",
           "previous_verified": {
             "destination": "Hugging Face dataset presentation",
             "url": "https://huggingface.co/datasets/Magic51/system-lab-airspace-source-annotations",
             "state": "Independently Retrieved",
-            "revision": "258ad532534246203e6d196368212e47fd905938",
+            "revision": "e8401f7aa61a2f8bef1ee512c89deea5f77d2dbd",
             "unchanged_weights_and_data": true,
-            "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-huggingface.json"
+            "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-huggingface.json",
+            "version": "0.3.7-rc.1",
+            "application_source": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+            "previous_verified": {
+              "destination": "Hugging Face dataset presentation",
+              "url": "https://huggingface.co/datasets/Magic51/system-lab-airspace-source-annotations",
+              "state": "Independently Retrieved",
+              "revision": "258ad532534246203e6d196368212e47fd905938",
+              "unchanged_weights_and_data": true,
+              "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-huggingface.json"
+            }
           }
         }
-      }
+      },
+      "prior_retrieval_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-independent-public-safe.json"
     },
     {
       "destination": "Hugging Face space presentation",
       "url": "https://huggingface.co/spaces/Magic51/system-lab-airspace-evaluation",
       "state": "Independently Retrieved",
-      "version": "0.3.9-rc.1",
-      "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
-      "revision": "931794b7a47482267f8ae47bd0044b370c80093b",
+      "version": "0.3.10-rc.1",
+      "application_source": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+      "revision": "446ed70e45ad48c98c9f0f8a58ceb46651660e99",
       "unchanged_weights_and_data": true,
-      "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-space-independent-public-safe.json",
+      "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-final-display-independent-public-safe.json",
       "previous_verified": {
         "destination": "Hugging Face space presentation",
         "url": "https://huggingface.co/spaces/Magic51/system-lab-airspace-evaluation",
         "state": "Independently Retrieved",
-        "version": "0.3.8-rc.1",
-        "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
-        "revision": "073e54c89ec3f5184dc31a412c61a641235f5858",
+        "version": "0.3.10-rc.1",
+        "application_source": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+        "revision": "616e7b6244dbcd42e5b6ffa1049800e50830f1aa",
         "unchanged_weights_and_data": true,
-        "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json",
+        "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-independent-public-safe.json",
         "previous_verified": {
           "destination": "Hugging Face space presentation",
           "url": "https://huggingface.co/spaces/Magic51/system-lab-airspace-evaluation",
           "state": "Independently Retrieved",
-          "revision": "28dd24bf8d84e83a86af2e918f58969dc8d47b8f",
+          "version": "0.3.9-rc.1",
+          "application_source": "77e96825075280e22e5bf5cd69f4082a0e165d69",
+          "revision": "931794b7a47482267f8ae47bd0044b370c80093b",
           "unchanged_weights_and_data": true,
-          "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-huggingface.json",
-          "version": "0.3.7-rc.1",
-          "application_source": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+          "evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-space-independent-public-safe.json",
           "previous_verified": {
             "destination": "Hugging Face space presentation",
             "url": "https://huggingface.co/spaces/Magic51/system-lab-airspace-evaluation",
             "state": "Independently Retrieved",
-            "revision": "0016bc05b24bab5de1760a2a473f7502531c77e1",
+            "version": "0.3.8-rc.1",
+            "application_source": "dc43fa6856fc256ad0c16ca6d9b3ff79353d185e",
+            "revision": "073e54c89ec3f5184dc31a412c61a641235f5858",
             "unchanged_weights_and_data": true,
-            "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-huggingface.json"
-          }
+            "evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-huggingface.json",
+            "previous_verified": {
+              "destination": "Hugging Face space presentation",
+              "url": "https://huggingface.co/spaces/Magic51/system-lab-airspace-evaluation",
+              "state": "Independently Retrieved",
+              "revision": "28dd24bf8d84e83a86af2e918f58969dc8d47b8f",
+              "unchanged_weights_and_data": true,
+              "evidence": "release-evidence/v0.3.7-rc.1/cycle-20261110T143515Z-huggingface.json",
+              "version": "0.3.7-rc.1",
+              "application_source": "62f507d962cedda5c493c7639ecc230b5ef7b089",
+              "previous_verified": {
+                "destination": "Hugging Face space presentation",
+                "url": "https://huggingface.co/spaces/Magic51/system-lab-airspace-evaluation",
+                "state": "Independently Retrieved",
+                "revision": "0016bc05b24bab5de1760a2a473f7502531c77e1",
+                "unchanged_weights_and_data": true,
+                "evidence": "release-evidence/v0.3.6-rc.1/cycle-20261108T173403Z-huggingface.json"
+              }
+            },
+            "rendered_html_verified": true,
+            "rendered_assets_verified": 8,
+            "rendered_evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-public-pages.json"
+          },
+          "rendered_html_verified": true,
+          "rendered_assets_verified": 8,
+          "rendered_evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-public-pages.json",
+          "live_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-space-live-public-safe.json",
+          "authored_root_and_index_exact": true,
+          "referenced_assets_verified": 9,
+          "browser_visual_review_performed": false
         },
-        "rendered_html_verified": true,
-        "rendered_assets_verified": 8,
-        "rendered_evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-public-pages.json"
+        "prior_retrieval_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-independent-public-safe.json"
       },
-      "rendered_html_verified": true,
-      "rendered_assets_verified": 8,
-      "rendered_evidence": "release-evidence/v0.3.8-rc.1/cycle-20261121T151325Z-public-pages.json",
-      "live_evidence": "release-evidence/v0.3.9-rc.1/cycle-20261212T081025Z-huggingface039-space-live-public-safe.json",
-      "authored_root_and_index_exact": true,
-      "referenced_assets_verified": 9,
-      "browser_visual_review_performed": false
+      "prior_retrieval_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-independent-public-safe.json",
+      "preserved_intermediate_published_revision": "c71598dc3ad757341b4b9b3d34d84e7d92149706",
+      "display_correction": {
+        "scope": "Space index only: 22rem figure/image cap and wrapping of long main content; frozen software unchanged",
+        "index_bytes": 37048,
+        "index_sha256": "5e7eff5dbb1a3914f5bdcf42525f21e858e53c1fbf617d6a81771fe71c80e2e9",
+        "prior_published_heads_retained": [
+          "616e7b6244dbcd42e5b6ffa1049800e50830f1aa",
+          "c71598dc3ad757341b4b9b3d34d84e7d92149706"
+        ],
+        "all_space_files_except_index_preserved": true,
+        "strict_http_retrieval": "Passed",
+        "desktop_first_fix_352px_observed": true,
+        "phone_first_fix_document_overflow_observed": true,
+        "final_responsive_browser_verification": "Pending after navigation timeouts and kernel reset",
+        "viewport_reset": "Pending actual browser confirmation",
+        "browser_observation_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-space-display-browser-observations-public-safe.json"
+      }
     }
   ],
   "installed_primary": {
     "version": "0.3.9-rc.1",
     "source_commit": "77e96825075280e22e5bf5cd69f4082a0e165d69",
     "companion_version": "companion/1.4",
-    "state": "Available; controlled recovery verified",
-    "available": true,
-    "current_health_verified": true,
+    "state": "Unavailable in fresh 20:39-cycle checks; historical installation preserved",
+    "available": false,
+    "current_health_verified": false,
     "verified_at": "2026-12-12T20:28:44.156550+00:00",
     "port": 8787,
     "records": 28,
@@ -340,22 +423,30 @@
       "primary_promoted": false
     },
     "primary_promoted": true,
-    "operational_acceptance": false
+    "operational_acceptance": false,
+    "current_availability_scope": "Fresh 20:39-cycle checks: process families absent or differ; loopback HTTP unavailable. Historical installation and promotion evidence is preserved.",
+    "historical_verified_state": "Available; controlled recovery verified",
+    "historical_health_verified": true
   },
   "installed_preview": {
     "version": "0.3.9-rc.1",
-    "available": true,
+    "available": false,
     "loopback_port": 8797,
     "records": 28,
     "tasks": 2,
     "audit_entries": 62,
-    "scope": "Existing development preview, not primary promotion or a new real-record public-archive installation"
+    "scope": "Existing development preview, not primary promotion or a new real-record public-archive installation",
+    "current_availability_scope": "Fresh 20:39-cycle checks: process families absent or differ; loopback HTTP unavailable. Historical installation and promotion evidence is preserved.",
+    "state": "Unavailable in fresh 20:39-cycle checks; historical installation preserved",
+    "current_health_verified": false
   },
   "development_candidate": {
     "version": "0.3.10-rc.1",
-    "state": "Prepared; current development source, not a released or installed version",
+    "state": "Published source; current development runtime unavailable; no clean public-archive installation or primary promotion",
     "source_base": "6ca382ee9fdd711143e9ae97914bff3383761cee",
-    "cycle": "improvement/cycles/2026-12-13T022212Z-task-counts.json"
+    "cycle": "improvement/cycles/2026-12-13T022212Z-task-counts.json",
+    "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "available": false
   },
   "verification": {
     "baseline": {
@@ -426,16 +517,20 @@
   },
   "current_container_verification": {
     "version": "0.3.10-rc.1",
-    "state": "Pending actual frozen candidate CI; prior 0.3.9 results do not verify this candidate"
+    "state": "Verified",
+    "run_id": 49087054369,
+    "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "scope": "Actual release CI container, PostgreSQL, worker and restoration gates; no new local container run.",
+    "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-ci0310-verification-summary-public-safe.json"
   },
   "publication_complete": false,
   "all_five_destinations_complete_at_0310": false,
   "all_five_destinations_complete_at_039": false,
   "local_model_calls_this_cycle": 0,
   "training_runs_this_cycle": 0,
-  "publication_scope": "No 0.3.10 upload, release, archive-installation or independent-retrieval result is claimed. Four public product destinations remain at 0.3.9 and Site 105 remains at 0.3.8.",
-  "next_action": "Finish the frozen source, CI, exact archive, installation and publication gates within this bounded cycle. Actual candidate browser, keyboard and mobile observations have passed; their evidence does not substitute for release gates. Preserve the running 0.3.9 primary and preview, all original records and every prior release. No model call is needed. Retain a precise pending checkpoint if any gate is incomplete. Whole-Site dependency maintenance remains separately scoped.",
-  "current_cycle": "improvement/cycles/2026-12-13T081720Z-release-continuation.json",
+  "publication_scope": "GitHub nine assets and three Hugging Face presentations independently retrieved for frozen 0.3.10. Site105 remains independently retrieved 0.3.8 behind its separate security gate. The one default Windows archive attempt failed its unchanged empty-database API probe deadline; no Windows test-suite or installation acceptance pass is claimed. Final Space responsive browser review remains pending.",
+  "next_action": "Prioritize fresh controlled runtime availability recovery from current identities and the six preserved stores; never use historical recovery mains or PIDs. Retain the failed default Windows gate and read the separate bounded API-probe diagnostic before proposing a distinct fix or another reviewed attempt. Do not extend or waive the frozen 30 second deadline. Then finish final Space responsive review and viewport restoration. Finish metadata handover with its actual main CI and independent retrieval. Maximum 45 active minutes; zero model calls and no training.",
+  "current_cycle": "improvement/cycles/2026-12-13T203911Z-publication-handover.json",
   "source_verification": {
     "frontend_tests": 214,
     "frontend_test_files": 28,
@@ -448,5 +543,77 @@
     "publisher_focused_passed": 143,
     "publisher_focused_skipped": 1
   },
-  "browser_data_verification": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-browser-api-data-public-safe.json"
+  "browser_data_verification": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-development0310-browser-api-data-public-safe.json",
+  "source_tree": "8b1d02ea32af74eed87eb45c264dad23055446c5",
+  "release_pipeline": {
+    "branch": "release/0.3.10-rc.1",
+    "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "run_id": 49087054369,
+    "state": "Completed",
+    "conclusion": "success",
+    "gate_changes": false
+  },
+  "main_source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "windows0310_archive_installation": {
+    "state": "Failed; no waiver",
+    "reason": "One reviewed unmodified default Windows archive attempt failed at the empty isolated SQLite/TestClient API probe after its unchanged 30 second deadline. Dependency installation reached return code 0; the full test suite never started and no standalone result was written. The wrapper follow-on FileNotFoundError is preserved. All six fresh physical and known logical stores, source, keys, policy and ownership pointer matched before and after; storage reserve remained available. This failed Windows gate has no waiver. A separate bounded phase diagnostic is in progress; it is not a verification retry or pass.",
+    "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-default-public-safe.json",
+    "historical_preparation_at": "2026-12-13T08:29:26.442072+00:00",
+    "completed_at": "2026-12-13T21:00:31.858810+00:00",
+    "failure_analysis_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-default-failure-analysis-public-safe.json",
+    "review_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-current-wrapper-independent-review-public-safe.json",
+    "isolation_decision_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime-continuity-isolation-decision-public-safe.json",
+    "historical_preparation_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T081720Z-windows0310-preparation-public-safe.json",
+    "default_attempt_count": 1,
+    "dependency_installation_return_code": 0,
+    "pytest_suite_started": false,
+    "standalone_result_written": false,
+    "failed_gate_waived": false,
+    "diagnostic_scope": "A separate once-only phase diagnostic completed in 13.887 seconds with health 200 and protected-route 401 responses. It ran no pytest suite and was not a default verifier retry or acceptance pass. The original 30 second timeout cause remains unestablished and the default Windows gate remains failed.",
+    "diagnostic_evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-windows0310-isolated-probe-diagnostic-public-safe.json"
+  },
+  "linux0310_exact_archive_installation": {
+    "state": "Verified",
+    "passed": 722,
+    "skipped": 20,
+    "warnings": 3,
+    "test_seconds": 85.65,
+    "complete_seconds": 91.21622694599998
+  },
+  "runtime039_current_cycle_verification": {
+    "state": "Logical stores preserved; runtime services unavailable",
+    "at": "2026-12-13T20:44:40.735783+00:00",
+    "scope": "All six logical stores retain exact HMAC, foreign-key, integrity and table-hash checks. Three runtime process families are absent or differ and fifteen loopback requests failed. Initial physical-file guard failures are retained without assigning a cause to SHM drift. No verifier authentication, model call, task confirmation, service or pointer modification occurred.",
+    "primary_is_0310": false,
+    "evidence": [
+      "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime039-initial-readonly-failure-public-safe.json",
+      "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-development0310-initial-readonly-failure-public-safe.json",
+      "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime-continuity-diagnostic-public-safe.json",
+      "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-runtime-continuity-summary-public-safe.json"
+    ]
+  },
+  "main_handover": {
+    "state": "Metadata draft; not committed or published",
+    "parent_source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "future_metadata_commit_ci": "Pending; no handover commit exists yet",
+    "parent_main_ci_run": 49088002104,
+    "workflow_trigger_scope": "No new workflow trigger is expected for this metadata-only allowlist; verify actual status after commit. Parent main CI does not establish a handover CI pass."
+  },
+  "source_main_ci": {
+    "state": "Verified",
+    "run_id": 49088002104,
+    "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+    "conclusion": "success",
+    "container_postgresql_worker_restoration": "success",
+    "publisher": "skipped",
+    "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-public0310-continuity-corrected-public-safe.json",
+    "scope": "Actual completed main CI for frozen parent source; this does not verify a future metadata handover commit."
+  },
+  "huggingface_final_display_verification": {
+    "state": "Independently Retrieved",
+    "evidence": "release-evidence/v0.3.10-rc.1/cycle-20261213T203911Z-huggingface0310-final-display-independent-public-safe.json",
+    "old_unmodified_files_verified": 53,
+    "referenced_space_media_verified": 10,
+    "final_responsive_browser_verification": "Pending; HTTP proof does not establish layout"
+  }
 }

@@ -1,0 +1,426 @@
+{
+  "at": "2026-12-13T20:42:42.370376+00:00",
+  "scope": "Fresh read-only diagnostic continuation after two retained strict physical-file preservation failures. Anonymous APIs and query-only process handles only. No fresh browser proof.",
+  "checks": {
+    "primary_profile_sha256": {
+      "success": true,
+      "details": true
+    },
+    "development_profile_sha256": {
+      "success": true,
+      "details": true
+    },
+    "development_exact_source_profile_context": {
+      "success": true,
+      "details": null
+    },
+    "current_shell_actor_and_approval_policy": {
+      "success": true,
+      "details": null
+    },
+    "interpreter_metadata_fingerprint": {
+      "success": true,
+      "details": true
+    },
+    "primary_ownership_pointer": {
+      "success": true,
+      "details": true
+    },
+    "primary_ownership_receipt": {
+      "success": true,
+      "details": true
+    },
+    "primary_promoted_manifest": {
+      "success": true,
+      "details": true
+    },
+    "primary_logical_readonly_integrity": {
+      "success": true,
+      "details": {
+        "records": 28,
+        "tasks": 2,
+        "audit_count": 64,
+        "jobs": {
+          "Completed": 8
+        },
+        "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+        "audit_valid": true
+      }
+    },
+    "primary_expected_counts": {
+      "success": true,
+      "details": true
+    },
+    "primary_audit_key_unchanged": {
+      "success": true,
+      "details": true
+    },
+    "primary_objects_and_sources": {
+      "success": true,
+      "details": true
+    },
+    "primary_logical_historical_state_exact": {
+      "success": true,
+      "details": true
+    },
+    "primary_historical_physical_files": {
+      "success": false,
+      "changed_file_names": [
+        "airspace.db-shm"
+      ],
+      "scope": "Physical SQLite/WAL/SHM hashes; logical state separately verified"
+    },
+    "preview_logical_readonly_integrity": {
+      "success": true,
+      "details": {
+        "records": 28,
+        "tasks": 2,
+        "audit_count": 62,
+        "jobs": {
+          "Completed": 8
+        },
+        "all_tables_sha256": "34bb2a3993164905aa318badd22235c1eeb0e6549a284781a93a86e5379d84ab",
+        "audit_valid": true
+      }
+    },
+    "preview_expected_counts": {
+      "success": true,
+      "details": true
+    },
+    "preview_audit_key_unchanged": {
+      "success": true,
+      "details": true
+    },
+    "preview_objects_and_sources": {
+      "success": true,
+      "details": true
+    },
+    "preview_logical_historical_state_exact": {
+      "success": true,
+      "details": true
+    },
+    "preview_historical_physical_files": {
+      "success": false,
+      "changed_file_names": [
+        "airspace.db-shm"
+      ],
+      "scope": "Physical SQLite/WAL/SHM hashes; logical state separately verified"
+    },
+    "original_logical_readonly_integrity": {
+      "success": true,
+      "details": {
+        "records": 20,
+        "tasks": 2,
+        "audit_count": 50,
+        "jobs": {
+          "Completed": 6
+        },
+        "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+        "audit_valid": true
+      }
+    },
+    "original_expected_counts": {
+      "success": true,
+      "details": true
+    },
+    "original_audit_key_unchanged": {
+      "success": true,
+      "details": true
+    },
+    "original_objects_and_sources": {
+      "success": true,
+      "details": true
+    },
+    "original_logical_historical_state_exact": {
+      "success": true,
+      "details": true
+    },
+    "original_historical_physical_files": {
+      "success": true,
+      "changed_file_names": [],
+      "scope": "Physical SQLite/WAL/SHM hashes; logical state separately verified"
+    },
+    "original_backup_logical_readonly_integrity": {
+      "success": true,
+      "details": {
+        "records": 20,
+        "tasks": 2,
+        "audit_count": 50,
+        "jobs": {
+          "Completed": 6
+        },
+        "all_tables_sha256": "adf7314f178eede1a27238884491b069b9d6b7b189384c9795efd45d1f228114",
+        "audit_valid": true
+      }
+    },
+    "original_backup_expected_counts": {
+      "success": true,
+      "details": true
+    },
+    "original_backup_audit_key_unchanged": {
+      "success": true,
+      "details": true
+    },
+    "original_backup_objects_and_sources": {
+      "success": true,
+      "details": true
+    },
+    "current_backup_logical_readonly_integrity": {
+      "success": true,
+      "details": {
+        "records": 28,
+        "tasks": 2,
+        "audit_count": 64,
+        "jobs": {
+          "Completed": 8
+        },
+        "all_tables_sha256": "f73961e30a5c6a4d78031780d8bca68c004c90580e0e7e3a6a10caf115313bdd",
+        "audit_valid": true
+      }
+    },
+    "current_backup_expected_counts": {
+      "success": true,
+      "details": true
+    },
+    "current_backup_audit_key_unchanged": {
+      "success": true,
+      "details": true
+    },
+    "current_backup_objects_and_sources": {
+      "success": true,
+      "details": true
+    },
+    "development_logical_readonly_integrity": {
+      "success": true,
+      "details": {
+        "records": 28,
+        "tasks": 2,
+        "audit_count": 65,
+        "jobs": {
+          "Completed": 8
+        },
+        "all_tables_sha256": "ccee9c73a41ef08ee8f44b2ea02eb729734d6accaeb133055cf59a93b50ab868",
+        "audit_valid": true
+      }
+    },
+    "development_expected_counts": {
+      "success": true,
+      "details": true
+    },
+    "development_audit_key_unchanged": {
+      "success": true,
+      "details": true
+    },
+    "development_objects_and_sources": {
+      "success": true,
+      "details": true
+    },
+    "original_backup_all_tables_exact": {
+      "success": true,
+      "details": true
+    },
+    "current_backup_all_tables_exact": {
+      "success": true,
+      "details": true
+    },
+    "primary_source_files_exact": {
+      "success": true,
+      "details": true,
+      "source_entries": 1249
+    },
+    "primary_companion_policy": {
+      "success": true,
+      "details": true
+    },
+    "development_source_files_exact": {
+      "success": true,
+      "details": true,
+      "source_entries": 50
+    },
+    "development_companion_policy": {
+      "success": true,
+      "details": true
+    },
+    "current_process_and_listener_inventory": {
+      "success": true,
+      "details": {
+        "successfully_read": true
+      }
+    },
+    "primary_current_native_owned_processes": {
+      "success": false,
+      "error_type": "AssertionError",
+      "failed_line": 106,
+      "message": ""
+    },
+    "preview_current_native_owned_processes": {
+      "success": false,
+      "error_type": "AssertionError",
+      "failed_line": 106,
+      "message": ""
+    },
+    "development_current_native_owned_processes": {
+      "success": false,
+      "error_type": "AssertionError",
+      "failed_line": 106,
+      "message": ""
+    },
+    "primary_anonymous_http_/api/v1/health": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "primary_anonymous_http_/api/v1/me": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "primary_anonymous_http_/api/v1/companion/tasks": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "primary_anonymous_http_/api/v1/companion/catalog": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "primary_anonymous_http_/": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "preview_anonymous_http_/api/v1/health": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "preview_anonymous_http_/api/v1/me": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "preview_anonymous_http_/api/v1/companion/tasks": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "preview_anonymous_http_/api/v1/companion/catalog": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "preview_anonymous_http_/": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "development_anonymous_http_/api/v1/health": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "development_anonymous_http_/api/v1/me": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "development_anonymous_http_/api/v1/companion/tasks": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "development_anonymous_http_/api/v1/companion/catalog": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "development_anonymous_http_/": {
+      "success": false,
+      "error_type": "URLError",
+      "failed_line": 1322,
+      "message": null
+    },
+    "primary_logical_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "preview_logical_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "original_logical_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "original_backup_logical_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "current_backup_logical_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "development_logical_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "profiles_unchanged_during_check": {
+      "success": true,
+      "details": true
+    },
+    "pointer_unchanged_at_end": {
+      "success": true,
+      "details": true
+    }
+  },
+  "errors": [
+    "primary_historical_physical_files",
+    "preview_historical_physical_files",
+    "primary_current_native_owned_processes",
+    "preview_current_native_owned_processes",
+    "development_current_native_owned_processes",
+    "primary_anonymous_http_/api/v1/health",
+    "primary_anonymous_http_/api/v1/me",
+    "primary_anonymous_http_/api/v1/companion/tasks",
+    "primary_anonymous_http_/api/v1/companion/catalog",
+    "primary_anonymous_http_/",
+    "preview_anonymous_http_/api/v1/health",
+    "preview_anonymous_http_/api/v1/me",
+    "preview_anonymous_http_/api/v1/companion/tasks",
+    "preview_anonymous_http_/api/v1/companion/catalog",
+    "preview_anonymous_http_/",
+    "development_anonymous_http_/api/v1/health",
+    "development_anonymous_http_/api/v1/me",
+    "development_anonymous_http_/api/v1/companion/tasks",
+    "development_anonymous_http_/api/v1/companion/catalog",
+    "development_anonymous_http_/"
+  ],
+  "model_calls": 0,
+  "authentications": 0,
+  "task_writes": 0,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "metadata_changes": false,
+  "database_writes": false,
+  "operational_acceptance": false,
+  "fresh_browser_review": false,
+  "success": false,
+  "completed_at": "2026-12-13T20:43:26.289261+00:00",
+  "private_paths_process_ids_actor_ids_email_task_titles_tokens_excluded": true
+}

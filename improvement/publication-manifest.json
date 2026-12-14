@@ -23,7 +23,8 @@
     "cycles/2026-12-13T022212Z-task-counts.json",
     "cycles/2026-12-12T141300Z-primary-recovery.json",
     "cycles/2026-12-12T201807Z-recovery-continuation.json",
-    "cycles/2026-12-13T081720Z-release-continuation.json"
+    "cycles/2026-12-13T081720Z-release-continuation.json",
+    "cycles/2026-12-13T203911Z-publication-handover.json"
   ],
   "future_cycles": "Unlisted cycle files are excluded from release payloads until reviewed and deliberately added. Do not list private records, credentials, correspondence or operational customer data."
 }

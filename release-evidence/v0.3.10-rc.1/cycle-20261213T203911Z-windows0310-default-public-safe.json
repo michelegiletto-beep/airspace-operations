@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-13T20:57:58.644831+00:00",
+  "success": false,
+  "version": "0.3.10-rc.1",
+  "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "release_id": 480223864,
+  "run_id": 49087054369,
+  "archive_sha256": "348d3e045d6697e44289ad3de89d05d1008da2e894f83027370f673e9da4cce1",
+  "default_options_used": true,
+  "verifier_modified": false,
+  "work_root_override": false,
+  "old_runtime_availability_required_for_this_isolated_run": false,
+  "old_runtime_offline_before": {
+    "8787": {
+      "available": false,
+      "error": "ConnectionRefusedError",
+      "winerror": 10061
+    },
+    "8797": {
+      "available": false,
+      "error": "ConnectionRefusedError",
+      "winerror": 10061
+    },
+    "8798": {
+      "available": false,
+      "error": "ConnectionRefusedError",
+      "winerror": 10061
+    }
+  },
+  "fresh_current_physical_baseline_captured": true,
+  "historical_physical_failure_waived": false,
+  "initial_free_bytes": 1857126400,
+  "preflight_required_free_bytes": 908991548,
+  "reserve_bytes": 209715200,
+  "model_calls": 0,
+  "service_changes": false,
+  "authentication_performed": false,
+  "primary_promoted": false,
+  "operational_acceptance": false,
+  "current_preservation_baseline_private_sha256": "0d9da6c35d9217676daab73aa2a663aec2f379107e5d569d2bd50509810a6be4",
+  "exit_code": 1,
+  "error_type": "FileNotFoundError",
+  "seconds": 153.1825317000039,
+  "completed_at": "2026-12-13T21:00:31.858810+00:00",
+  "current_preservation_final_private_sha256": "0d9da6c35d9217676daab73aa2a663aec2f379107e5d569d2bd50509810a6be4",
+  "all_old_stores_sources_keys_policy_metadata_and_pointer_unchanged": true,
+  "fresh_current_physical_files_and_known_logical_contents_stable": true,
+  "reserve_still_available_after_run": true
+}

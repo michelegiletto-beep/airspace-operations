@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-13T21:08:44.577507+00:00",
+  "scope": "Declarative metadata archival rule only; existing attribute bytes and every software-specific rule preserved. No source, test, profile or runtime change.",
+  "added_rules": [
+    "/README.md -text",
+    "/publication/history/0.2.0-rc.1-publication-record-before0310.md -text"
+  ],
+  "purpose": "Prevent text normalization from changing the exact archived publication overview or the frozen README bytes embedded in current metadata.",
+  "prior_publication_readme_sha256": "2736b78664d3eef95b8403e87dc6d09ce2f6cde7c2a0ec0aac09b273c1c7c341",
+  "prior_publication_readme_crlf_count": 18,
+  "archived_publication_readme_exact": true,
+  "frozen_readme_exact_bytes_embedded": true,
+  "frozen_readme_crlf_count": 0,
+  "existing_attributes_prefix_exact": true,
+  "specification_and_csv_untouched": true,
+  "model_calls": 0,
+  "remote_writes": 0
+}

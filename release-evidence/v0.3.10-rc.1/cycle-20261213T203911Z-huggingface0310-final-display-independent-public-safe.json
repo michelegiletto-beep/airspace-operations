@@ -1,0 +1,564 @@
+{
+  "at": "2026-12-13T20:58:59.110318+00:00",
+  "success": true,
+  "state": "Independently Retrieved",
+  "version": "0.3.10-rc.1",
+  "source_commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "final_manifest_sha256": "d357b7f8c57f069b03148bf39134ea66524840a5a32329b99596ec70e15ecf05",
+  "repositories": [
+    {
+      "repo_type": "model",
+      "repository": "Magic51/system-lab-airspace-shall-router",
+      "old_head": "545e2bd82345db37960f8274926c2dd0ede8d9d8",
+      "head": "bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2",
+      "success": true,
+      "modified_files": [
+        "README.md"
+      ],
+      "added_files": [
+        "media/0.3.10-rc.1/task-counts-mobile.jpg"
+      ],
+      "old_file_count": 19,
+      "current_file_count": 20,
+      "unchanged_old_file_count": 18,
+      "all_old_file_identities_and_storage_attributes_exact": true,
+      "old_head_retained_in_history": true,
+      "rights_weights_dataset_rows_and_unlisted_files_unchanged": true,
+      "changed_file_checks": [
+        {
+          "path": "README.md",
+          "bytes": 37286,
+          "sha256": "a2f074ee76d7cc04d0cb79344443715e90b36fb3d76023e6ff90cf50981a9696",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "huggingface.co",
+              "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2/README.md"
+            },
+            "redirects": [
+              {
+                "status": 307,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/Magic51/system-lab-airspace-shall-router/resolve/bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2/README.md"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2/README.md"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        },
+        {
+          "path": "media/0.3.10-rc.1/task-counts-mobile.jpg",
+          "bytes": 40127,
+          "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "huggingface.co",
+              "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2/media%2F0.3.10-rc.1%2Ftask-counts-mobile.jpg"
+            },
+            "redirects": [
+              {
+                "status": 307,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/Magic51/system-lab-airspace-shall-router/resolve/bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2/media/0.3.10-rc.1/task-counts-mobile.jpg"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/api/resolve-cache/models/Magic51/system-lab-airspace-shall-router/bdf2fd2ca1e4c30e044a2d063ec3d467305eddb2/media%2F0.3.10-rc.1%2Ftask-counts-mobile.jpg"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        }
+      ]
+    },
+    {
+      "repo_type": "dataset",
+      "repository": "Magic51/system-lab-airspace-source-annotations",
+      "old_head": "4132f8bae8b14edcfdeb0a195c855418889ca67d",
+      "head": "d7021023308c0d87925c96affa74ba5821905e80",
+      "success": true,
+      "modified_files": [
+        "README.md"
+      ],
+      "added_files": [
+        "media/0.3.10-rc.1/task-counts-mobile.jpg"
+      ],
+      "old_file_count": 7,
+      "current_file_count": 8,
+      "unchanged_old_file_count": 6,
+      "all_old_file_identities_and_storage_attributes_exact": true,
+      "old_head_retained_in_history": true,
+      "rights_weights_dataset_rows_and_unlisted_files_unchanged": true,
+      "changed_file_checks": [
+        {
+          "path": "README.md",
+          "bytes": 32736,
+          "sha256": "aff3225964cf57aab13933e7645eaf3eda3aff0f9343a53169b62725b6490659",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "huggingface.co",
+              "path": "/api/resolve-cache/datasets/Magic51/system-lab-airspace-source-annotations/d7021023308c0d87925c96affa74ba5821905e80/README.md"
+            },
+            "redirects": [
+              {
+                "status": 307,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/datasets/Magic51/system-lab-airspace-source-annotations/resolve/d7021023308c0d87925c96affa74ba5821905e80/README.md"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/api/resolve-cache/datasets/Magic51/system-lab-airspace-source-annotations/d7021023308c0d87925c96affa74ba5821905e80/README.md"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        },
+        {
+          "path": "media/0.3.10-rc.1/task-counts-mobile.jpg",
+          "bytes": 40127,
+          "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "us.aws.cdn.hf.co",
+              "path": "/xet-bridge-us/6ae0ede619d3d328810358aa/f2473bd34f893ab137db0cf5bc92c3a7cd41233c0a566cbb84ef08e8ab201580"
+            },
+            "redirects": [
+              {
+                "status": 302,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/datasets/Magic51/system-lab-airspace-source-annotations/resolve/d7021023308c0d87925c96affa74ba5821905e80/media/0.3.10-rc.1/task-counts-mobile.jpg"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "us.aws.cdn.hf.co",
+                  "path": "/xet-bridge-us/6ae0ede619d3d328810358aa/f2473bd34f893ab137db0cf5bc92c3a7cd41233c0a566cbb84ef08e8ab201580"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        }
+      ]
+    },
+    {
+      "repo_type": "space",
+      "repository": "Magic51/system-lab-airspace-evaluation",
+      "old_head": "931794b7a47482267f8ae47bd0044b370c80093b",
+      "head": "446ed70e45ad48c98c9f0f8a58ceb46651660e99",
+      "success": true,
+      "modified_files": [
+        "README.md",
+        "index.html"
+      ],
+      "added_files": [
+        "media/0.3.10-rc.1/task-counts-mobile.jpg"
+      ],
+      "old_file_count": 31,
+      "current_file_count": 32,
+      "unchanged_old_file_count": 29,
+      "all_old_file_identities_and_storage_attributes_exact": true,
+      "old_head_retained_in_history": true,
+      "rights_weights_dataset_rows_and_unlisted_files_unchanged": true,
+      "changed_file_checks": [
+        {
+          "path": "README.md",
+          "bytes": 32481,
+          "sha256": "f6535cc1fa5d0e9fa51e5a7c718cf360e8160ca1b8f8393bb43a962a7c810b8e",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "huggingface.co",
+              "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/446ed70e45ad48c98c9f0f8a58ceb46651660e99/README.md"
+            },
+            "redirects": [
+              {
+                "status": 307,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/spaces/Magic51/system-lab-airspace-evaluation/resolve/446ed70e45ad48c98c9f0f8a58ceb46651660e99/README.md"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/446ed70e45ad48c98c9f0f8a58ceb46651660e99/README.md"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        },
+        {
+          "path": "media/0.3.10-rc.1/task-counts-mobile.jpg",
+          "bytes": 40127,
+          "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "huggingface.co",
+              "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/446ed70e45ad48c98c9f0f8a58ceb46651660e99/media%2F0.3.10-rc.1%2Ftask-counts-mobile.jpg"
+            },
+            "redirects": [
+              {
+                "status": 307,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/spaces/Magic51/system-lab-airspace-evaluation/resolve/446ed70e45ad48c98c9f0f8a58ceb46651660e99/media/0.3.10-rc.1/task-counts-mobile.jpg"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/446ed70e45ad48c98c9f0f8a58ceb46651660e99/media%2F0.3.10-rc.1%2Ftask-counts-mobile.jpg"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        },
+        {
+          "path": "index.html",
+          "bytes": 37048,
+          "sha256": "5e7eff5dbb1a3914f5bdcf42525f21e858e53c1fbf617d6a81771fe71c80e2e9",
+          "exact_final_bytes": true,
+          "transport": {
+            "http_status": 200,
+            "final": {
+              "scheme": "https",
+              "host": "huggingface.co",
+              "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/446ed70e45ad48c98c9f0f8a58ceb46651660e99/index.html"
+            },
+            "redirects": [
+              {
+                "status": 307,
+                "from": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/spaces/Magic51/system-lab-airspace-evaluation/resolve/446ed70e45ad48c98c9f0f8a58ceb46651660e99/index.html"
+                },
+                "to": {
+                  "scheme": "https",
+                  "host": "huggingface.co",
+                  "path": "/api/resolve-cache/spaces/Magic51/system-lab-airspace-evaluation/446ed70e45ad48c98c9f0f8a58ceb46651660e99/index.html"
+                }
+              }
+            ],
+            "has_next_page": false
+          }
+        }
+      ]
+    }
+  ],
+  "new_target_files_verified": 7,
+  "old_rights_weights_dataset_rows_unchanged_via_immutable_tree_ids": true,
+  "old_weight_or_dataset_body_downloads": 0,
+  "space": {
+    "head": "446ed70e45ad48c98c9f0f8a58ceb46651660e99",
+    "official_info_url": "https://huggingface.co/api/spaces/Magic51/system-lab-airspace-evaluation",
+    "official_host": "https://magic51-system-lab-airspace-evaluation.static.hf.space",
+    "sdk": "static",
+    "runtime_stage": "RUNNING",
+    "pages": [
+      {
+        "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/",
+        "bytes": 37557,
+        "raw_sha256": "d3c16091d0180d7c1f882213da03f83315c4581fb0bc923b7d9809c33bc5a274",
+        "authored_sha256": "5e7eff5dbb1a3914f5bdcf42525f21e858e53c1fbf617d6a81771fe71c80e2e9",
+        "authored_bytes_exact": true,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "url": "https://magic51-system-lab-airspace-evaluation.static.hf.space/index.html",
+        "bytes": 37557,
+        "raw_sha256": "d3c16091d0180d7c1f882213da03f83315c4581fb0bc923b7d9809c33bc5a274",
+        "authored_sha256": "5e7eff5dbb1a3914f5bdcf42525f21e858e53c1fbf617d6a81771fe71c80e2e9",
+        "authored_bytes_exact": true,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/index.html"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      }
+    ],
+    "both_root_and_index_authored_bytes_exact": true,
+    "negative_control_extra_script_rejected": true,
+    "referenced_assets_verified": 10,
+    "checks": [
+      {
+        "element": "stylesheet",
+        "path": "styles.css",
+        "bytes": 1800,
+        "sha256": "dc8f46a91a6a685740e6d1a870508ff62d35b0a0ddece22f9fbdd834b6195d16",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/styles.css"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/0.3.10-rc.1/task-counts-mobile.jpg",
+        "bytes": 40127,
+        "sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/0.3.10-rc.1/task-counts-mobile.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "immutable039-reminder-preview-mobile.jpg",
+        "bytes": 45453,
+        "sha256": "6f95653a1227774fd4210e7234abdabcd0800172bff4b76ebbae8c0eb0732c4c",
+        "verified": true,
+        "external_immutable_source": true,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "raw.githubusercontent.com",
+            "path": "/michelegiletto-beep/airspace-operations/77e96825075280e22e5bf5cd69f4082a0e165d69/publication/media/0.3.9-rc.1/reminder-preview-mobile.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/restored-tasks037.jpg",
+        "bytes": 35868,
+        "sha256": "7ddd8b4a761aaa6c7a46da90ae51fe22f0a7be0a2fdb7c623d26ad90e4edb973",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/restored-tasks037.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/confirmation-review.jpg",
+        "bytes": 35457,
+        "sha256": "a74f0ed613b5ac341e93e841d4d7aecb488b573a7da7f2e9598741abe1000426",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/confirmation-review.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/workflow-context-mobile.jpg",
+        "bytes": 32817,
+        "sha256": "c06cc09632b4cadcae7e5e9002143beae98a780a144c6500ad60bc5d743e5102",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/workflow-context-mobile.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/draft-continuity-mobile.jpg",
+        "bytes": 42148,
+        "sha256": "5d63ad75161e20dfa1a56c4051ee7bed7b3b6072fe2df6a3c5007d244c12205e",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/draft-continuity-mobile.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/task-recovery-mobile.jpg",
+        "bytes": 35896,
+        "sha256": "b5e9f44969fcf6db6a6a24ff85922a643e40b957e2884d2741549689e0287a1b",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/task-recovery-mobile.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/application-tasks.png",
+        "bytes": 424587,
+        "sha256": "d9dc642caa8d4c01da331fb5ca91857b9b7664b8d5e901a928889965bba3a4d7",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "us.aws.cdn.hf.co",
+            "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/ac4cb92fb36aa90bc63673ed62cd54cc89a5df3079d8403823842c5de1f51733"
+          },
+          "redirects": [
+            {
+              "status": 302,
+              "from": {
+                "scheme": "https",
+                "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+                "path": "/media/application-tasks.png"
+              },
+              "to": {
+                "scheme": "https",
+                "host": "us.aws.cdn.hf.co",
+                "path": "/xet-bridge-us/6ae1d850aa85985ef6982f0b/ac4cb92fb36aa90bc63673ed62cd54cc89a5df3079d8403823842c5de1f51733"
+              }
+            }
+          ],
+          "has_next_page": false
+        }
+      },
+      {
+        "element": "img",
+        "path": "media/operations-permissions-mobile.jpg",
+        "bytes": 35517,
+        "sha256": "a82143bb86ed1baebff2f0518d27bb2ae826332a0b378c24786d342ab912b581",
+        "verified": true,
+        "external_immutable_source": false,
+        "transport": {
+          "http_status": 200,
+          "final": {
+            "scheme": "https",
+            "host": "magic51-system-lab-airspace-evaluation.static.hf.space",
+            "path": "/media/operations-permissions-mobile.jpg"
+          },
+          "redirects": [],
+          "has_next_page": false
+        }
+      }
+    ],
+    "hosting_comparison_scope": "Only exact previously observed HF script/meta additions may be removed; authored bytes and additional scripts remain strict failures."
+  },
+  "downloaded_bytes_in_memory": 1127318,
+  "maximum_total_get_body_bytes": 3145728,
+  "body_files_cached": 0,
+  "browser_visual_review_performed": false,
+  "remote_writes": 0,
+  "credential_probes": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "operational_acceptance": false,
+  "final_display_fix_scope": "Six original reviewed files exact; Space index uses only the reviewed figure/image sizing and main overflow-wrap attribute insertions.",
+  "original_final_manifest_sha256": "3a8c0c2e1beab08d868791225726b922ff5c4a72a7156445317a66f29727fe99",
+  "final_display_manifest_sha256": "d357b7f8c57f069b03148bf39134ea66524840a5a32329b99596ec70e15ecf05",
+  "previous_actual_space_heads_retained_in_history": [
+    "616e7b6244dbcd42e5b6ffa1049800e50830f1aa",
+    "c71598dc3ad757341b4b9b3d34d84e7d92149706"
+  ],
+  "all_space_files_except_index_identical_to_both_prior_published_heads": true,
+  "both_prior_index_git_blob_identities_match_preserved_reviewed_bytes": true,
+  "old_unmodified_file_count": 53,
+  "final_index_bytes": 37048,
+  "final_index_sha256": "5e7eff5dbb1a3914f5bdcf42525f21e858e53c1fbf617d6a81771fe71c80e2e9",
+  "all_previous_receipts_and_local_preparations_preserved": {
+    "huggingface0310-independent-public-safe.json": "1e317c29faadecb5e01b5dd85866689ee8a7e05dd699cf40eb710a12852384c8",
+    "space-display-fix/index.html": "fb7d6ab0728ddc38205ab19f1409d054e935b23b55d7c0d77e302c5e3c8533ba",
+    "space-display-fix/display-fix-preparation-public-safe.json": "b16afe871c975dfd4e97f8a377395bbd21bb3e51d9570d770f25dd75e9a60495",
+    "space-display-fix-2/index.html": "5e7eff5dbb1a3914f5bdcf42525f21e858e53c1fbf617d6a81771fe71c80e2e9",
+    "space-display-fix-2/display-fix-2-preparation-public-safe.json": "4b32ce6e40055692335d488512985dcd1f28f43aaf0118adcc7c3784654fe9fb"
+  },
+  "final_responsive_browser_verification_performed": false,
+  "final_responsive_browser_verification_status": "Pending actual review; browser navigation timed out after the second commit. Exact HTTP retrieval does not establish responsive layout.",
+  "recorded_previous_mobile_failure_preserved": "First sizing fix displayed a 352px image but the 430px iframe document scrollWidth was555; second wrapping fix requires actual browser recheck.",
+  "remote_writes_by_this_verifier": 0,
+  "preserved_verifier_sha256": "ec0d2180fdcfc2bcab09074f08f370dbad81f5d513edcec82e94e80d8f1c8609",
+  "free_bytes_after_in_memory_verification": 1665351680
+}

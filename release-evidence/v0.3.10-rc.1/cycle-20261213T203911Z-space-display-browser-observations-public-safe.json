@@ -1,0 +1,47 @@
+{
+  "at": "2026-12-13T21:01:24.940162+00:00",
+  "scope": "Actual browser observations reported by the root execution owner; metadata author performed no fresh browser operation. Image bytes remain private.",
+  "initial_space_revision": "616e7b6244dbcd42e5b6ffa1049800e50830f1aa",
+  "first_sizing_fix_revision": "c71598dc3ad757341b4b9b3d34d84e7d92149706",
+  "final_space_revision": "446ed70e45ad48c98c9f0f8a58ceb46651660e99",
+  "before_fix": "The 415px source capture was displayed at approximately 1200px in the Space presentation.",
+  "desktop_first_sizing_fix": {
+    "actual_figure_width_css_px": 352,
+    "cap_css": "22rem",
+    "observed": true
+  },
+  "phone_first_sizing_fix": {
+    "viewport_width_css_px": 430,
+    "image_width_css_px": 352,
+    "document_scroll_width_css_px": 555,
+    "responsive_acceptance": false
+  },
+  "second_fix": "Published Space index additionally wraps long content in main; exact final HTTP retrieval passed.",
+  "final_responsive_browser_verification_performed": false,
+  "final_responsive_browser_verification_status": "Pending: three 30 second browser navigation timeouts and a kernel reset prevented final layout verification.",
+  "viewport_reset_status": "Pending actual browser confirmation",
+  "private_capture_hashes": [
+    {
+      "label": "before_display_fix",
+      "bytes": 79185,
+      "sha256": "1406e7dde0f723d93b796100d7a436e7fe2b66398ed437bc22a17ba23e0150a1"
+    },
+    {
+      "label": "desktop_first_sizing_fix",
+      "bytes": 56925,
+      "sha256": "e8989a3f06340338e14ad07854e27e3580163f0dc7025f83f612443703381020"
+    },
+    {
+      "label": "phone_first_sizing_fix",
+      "bytes": 63571,
+      "sha256": "9a4b9005faeb2c386ea4977c8e47df4ddd4f8739001d5a71f8b0ec731dc61bca"
+    }
+  ],
+  "public_screenshots_added": 0,
+  "software_tag_or_archive_changed": false,
+  "model_calls": 0,
+  "authentications": 0,
+  "training_runs": 0,
+  "runtime_changes": false,
+  "operational_acceptance": false
+}

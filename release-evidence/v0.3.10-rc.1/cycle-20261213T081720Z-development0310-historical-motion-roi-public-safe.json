@@ -1,0 +1,43 @@
+{
+  "roi": {
+    "y": 149,
+    "width": 58,
+    "height": 58,
+    "pixels": 3364,
+    "x": 40
+  },
+  "reduced_motion_injection": false,
+  "resumed_animation_pixel_measurement_performed": false,
+  "new_browser_capture": false,
+  "authentications": 0,
+  "coordinate_binding": "Outward-rounded last full-motion canvas CSS bounds; historical document width equals unscaled JPEG width.",
+  "normal": {
+    "height": 965,
+    "second_sha256": "375997ac3eb20c4218378a9d57db756c944824d37eefd223d9c28efb990d6eea",
+    "width": 415,
+    "first": "task-counts-mobile-normal1.jpg",
+    "decoded_roi_pixels_changed_over_eight_channel_levels": 1560,
+    "first_sha256": "d1e680870c7392442c145558958a49fac50bc4b4ba5ba7727aa58ab651597c5e",
+    "decoded_roi_pixels_changed": 2790,
+    "second": "task-counts-mobile-normal2.jpg"
+  },
+  "paused": {
+    "height": 965,
+    "second_sha256": "89a01b30b6777ec6374b8ffacf8fd3e5fb41287e32fcdb0181a3805a84ee19d4",
+    "width": 415,
+    "first": "task-counts-mobile-paused1.jpg",
+    "decoded_roi_pixels_changed_over_eight_channel_levels": 0,
+    "first_sha256": "89a01b30b6777ec6374b8ffacf8fd3e5fb41287e32fcdb0181a3805a84ee19d4",
+    "decoded_roi_pixels_changed": 0,
+    "second": "task-counts-mobile-paused2.jpg"
+  },
+  "source_changes": false,
+  "at": "2026-12-13T08:24:24.7743667Z",
+  "success": true,
+  "jpeg_difference_scope": "Decoded RGB pixel differences are measurements of saved JPEGs; thresholded count also reported to reduce small compression differences.",
+  "scope": "Read-only System.Drawing comparison of four retained actual mobile JPEG frames from the 02:22 cycle; no new browser capture or application action.",
+  "fallback_injection": false,
+  "model_calls": 0,
+  "paused_frame_bytes_identical": true,
+  "service_changes": false
+}

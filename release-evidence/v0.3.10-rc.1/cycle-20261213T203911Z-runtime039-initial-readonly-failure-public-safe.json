@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-13T20:40:49.087863+00:00",
+  "success": false,
+  "phase": "primary",
+  "port": 8787,
+  "scope": "Fresh anonymous loopback API, read-only SQLite, source hashes, current native process identities and preserved recovery-pointer/backup verification. Dated browser proof is preserved; no fresh browser review or authenticated HTTP capture.",
+  "authenticated_http_network_capture_performed": false,
+  "model_calls": 0,
+  "authentications": 0,
+  "additional_authentications_by_verifier": 0,
+  "fresh_browser_review_performed": false,
+  "historical_browser_proof_preserved": true,
+  "service_changes": false,
+  "pointer_changes": false,
+  "source_changes": false,
+  "database_writes": false,
+  "training_runs": 0,
+  "task_confirmations": 0,
+  "operational_acceptance": false,
+  "errors": [
+    {
+      "error_type": "AssertionError",
+      "message": ""
+    }
+  ],
+  "completed_at": "2026-12-13T20:40:49.358899+00:00",
+  "private_paths_process_ids_actor_ids_email_task_titles_tokens_excluded": true
+}

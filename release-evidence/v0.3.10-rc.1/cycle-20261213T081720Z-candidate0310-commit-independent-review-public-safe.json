@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-13T08:27:11.977783+00:00",
+  "success": true,
+  "scope": "Local read-only exact raw Git commit/tree/parent/index match; no fetch/ref mutation",
+  "commit": "8db16cde7477b0bd6eaf115ee925d454c0692ce6",
+  "tree": "8b1d02ea32af74eed87eb45c264dad23055446c5",
+  "parent": "6ca382ee9fdd711143e9ae97914bff3383761cee",
+  "raw_parent_checked_because_local_checkout_shallow": true,
+  "index_matches_reviewed_commit": true,
+  "review_receipt_sha256": "957f0f64070fb4b2c54637ef913300bf25a8c95f00e12c45505e4a700887d7bd",
+  "source_approval_only": true,
+  "ci_archive_and_publication_completion_claimed": false,
+  "model_calls": 0
+}
